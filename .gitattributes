@@ -1,2 +1,16 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep Windows CRLF line endings for batch scripts so goto/labels never break on git pull
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Treat Office, PDF, and image assets strictly as binary
+*.docx binary
+*.doc binary
+*.xlsx binary
+*.xls binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary

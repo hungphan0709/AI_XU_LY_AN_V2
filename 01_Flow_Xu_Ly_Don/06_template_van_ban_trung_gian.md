@@ -1,6 +1,6 @@
-# 06. TEMPLATE VĂN BẢN TRUNG GIAN & EARLY EXIT (OPTION 7 — SINGLE SOURCE OF TRUTH)
+# 06. TEMPLATE VĂN BẢN TRUNG GIAN & EARLY EXIT (SINGLE SOURCE OF TRUTH)
 
-Tài liệu quy định chuẩn thể thức và cấu trúc dữ liệu cho **4 loại Văn bản trung gian / `Early Exit`** xuất trực tiếp qua [`export_dossier.py`](scripts/export_dossier.py) với cờ `--option 7`.
+Tài liệu quy định chuẩn thể thức và cấu trúc dữ liệu cho **4 loại Văn bản trung gian / `Early Exit`** xuất trực tiếp qua [`export_dossier.py`](scripts/export_dossier.py) với cờ `--option trung_gian` *(tương thích ngược `--option 7`)*.
 
 ## 1. 4 Loại Văn Bản Được Hỗ Trợ (`van_ban_trung_gian.loai_van_ban`)
 

@@ -4,7 +4,7 @@ Thư mục lưu trữ quy chế nghiệp vụ, cẩm nang xử lý đơn và ph�
 
 1. **Quy trình giải quyết đơn tại TANDTC:**
    - Quy chế số 75 về giải quyết đơn đề nghị giám đốc thẩm, tái thẩm tại TANDTC.
-   - Thông báo số 383/TB-TANDTC và Thông báo số 679/TB-TANDTC (quy trình rút gọn: Tờ trình rút gọn + Thông báo giải quyết đơn do Thẩm phán TANDTC duyệt ký trực tiếp; họp Tổ 05 Thẩm phán).
+   - Thông báo số 383/TB-TANDTC và Thông báo số 679/TB-TANDTC (rút gọn tầng nấc duyệt ký đối với hướng Trả lời đơn: Thẩm phán TANDTC / Thẩm phán TAND bậc 3 duyệt ký trực tiếp; nội dung Tờ trình vẫn làm chi tiết, rõ ràng, cụ thể, không bịa nội dung; vụ án kháng nghị/phức tạp họp Tổ 05 Thẩm phán).
    - Tổng hợp chuẩn hóa: [`Quy_trinh_Giai_quyet_Don_TANDTC_QC75_TB383_TB679.md`](Quy_trinh_Giai_quyet_Don_TANDTC_QC75_TB383_TB679.md).
 2. **Cẩm nang nghiệp vụ chuyển tiếp từ 01/7/2025:**
    - [`Cam_nang_Nghiep_vu_GDKT_NQ_01_2025_NQ_HDTP.md`](Cam_nang_Nghiep_vu_GDKT_NQ_01_2025_NQ_HDTP.md) *(đối chiếu cùng toàn văn Nghị quyết tại [`04_Van_ban_phap_ly/NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md`](../04_Van_ban_phap_ly/NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md))*.

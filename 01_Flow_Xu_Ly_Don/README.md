@@ -99,7 +99,7 @@ flowchart TD
 4. **Phân vùng 4 - Động cơ xuất hồ sơ Master, Cấu hình tập trung & Kiểm định (`scripts/`):**
    - `paths_config.py`: Điểm cấu hình đường dẫn tập trung duy nhất cho mọi script khi tái cấu trúc.
    - `verify_system.py`: Bộ kiểm định tự động toàn vẹn hệ thống (link, dung lượng `AGENTS.md`, phôi Word, placeholder ASCII, cú pháp Python, thứ tự ngày tạo).
-   - `export_dossier.py`: Động cơ Master xuất trọn gói mọi loại văn bản (Tờ trình, Kháng nghị, Thông báo, Báo cáo 6 bước) trong < 0.5s chỉ với 1 lệnh CLI duy nhất và tự động xếp số `01_` cho hồ sơ mới nhất.
+   - `export_dossier.py`: Động cơ Master xuất trọn gói mọi loại văn bản (Tờ trình chi tiết, Kháng nghị, Thông báo trả lời đơn, Văn bản trung gian, Báo cáo 6 bước — hỗ trợ đa phương án 2–4+ tách thư mục con `Phuong_an_*`) trong < 1s chỉ với 1 lệnh CLI duy nhất, tự xếp `01_` mới nhất và lưu snapshot Giai đoạn 2.
    - `universal_visual_filler.py`: Động cơ rót dữ liệu vào Phôi Mẫu Word Trực Quan trong < 0.2s.
    - `export_to_trinh.py`, `export_khang_nghi.py`, `export_6step_report.py`: Các công cụ xuất tự động theo phôi XML gốc.
    - Dữ liệu payload JSON tạm và cache ảnh render được lưu gọn trong `scripts/.temp/` và tự động dọn sạch.
