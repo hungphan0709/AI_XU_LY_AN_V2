@@ -202,17 +202,26 @@ def update_output_readme():
         f.write(readme_text)
 
 
-def _format_don_vi_short(don_vi):
-    """Chuẩn hóa tên đơn vị cho dòng 'Lưu:' trong Thông báo (tránh IN HOA giữa câu thường)."""
-    s = str(don_vi or "").strip()
-    if not s:
-        return "Vụ GĐKT II"
-    m = re.match(r"^VỤ\s+GIÁM\s+ĐỐC\s+KIỂM\s+TRA\s+(.+)$", s, flags=re.IGNORECASE)
-    if m:
-        return f"Vụ GĐKT {m.group(1).strip().upper()}"
-    if s.isupper():
-        return s.capitalize()
-    return s
+_format_don_vi_short = du.format_don_vi_short
+
+
+def is_safe_temp_payload(payload_path, snap_path=None):
+    """Chỉ cho phép tự động xóa file JSON nằm trực tiếp trong .temp/ (tuyệt đối không xóa snapshots/ hoặc file gốc)."""
+    if not payload_path:
+        return False
+    abs_payload = os.path.abspath(payload_path)
+    abs_temp = os.path.abspath(cfg.TEMP_DIR)
+    abs_snaps = os.path.abspath(cfg.SNAPSHOTS_DIR)
+    if snap_path and abs_payload == os.path.abspath(snap_path):
+        return False
+    try:
+        if os.path.commonpath([abs_payload, abs_temp]) != abs_temp:
+            return False
+        if os.path.commonpath([abs_payload, abs_snaps]) == abs_snaps:
+            return False
+    except ValueError:
+        return False
+    return abs_payload != abs_temp
 
 
 def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
@@ -248,6 +257,13 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
     da_rut_hs = meta.get("da_rut_ho_so", True)
     ghi_chu_hs_tinh = " (kèm hồ sơ vụ án)" if da_rut_hs else ""
 
+    toa_an_tinh_val = meta.get("toa_an_tinh", toa_an)
+    toa_an_huyen_val = meta.get("toa_an_huyen", meta.get("toa_an_st", "TAND khu vực có thẩm quyền"))
+    same_court_tinh_huyen = (
+        str(toa_an_tinh_val or "").strip().lower() == str(toa_an_huyen_val or "").strip().lower()
+        and bool(str(toa_an_tinh_val or "").strip())
+    )
+
     replacements = {
         "{{SO_THONG_BAO}}": meta.get("so_thong_bao", "        "),
         "{{NGAY}}": meta.get("ngay") or meta.get("ngay_trinh") or "      ",
@@ -261,12 +277,12 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         "{{DOAN_3_LAP_LUAN_BAC_DON}}": d3,
         "{{DOAN_4_THONG_BAO_KET_LUAN}}": d4,
         "{{VU_VKSNDTC}}": meta.get("vu_vksndtc", "Vụ 9 - VKSNDTC"),
-        "{{TOA_AN_TINH}}": meta.get("toa_an_tinh", toa_an),
+        "{{TOA_AN_TINH}}": toa_an_tinh_val,
         "{{GHI_CHU_HO_SO_TINH}}": ghi_chu_hs_tinh,
-        "{{TOA_AN_HUYEN}}": meta.get("toa_an_huyen", meta.get("toa_an_st", "TAND khu vực có thẩm quyền")),
+        "{{TOA_AN_HUYEN}}": toa_an_huyen_val,
         "{{CO_QUAN_THADS}}": meta.get("co_quan_thads", "Cơ quan Thi hành án dân sự có thẩm quyền"),
         "{{TEN_THAM_PHAN}}": meta.get("ho_ten_tham_phan") or "[CẦN ĐIỀN TÊN THẨM PHÁN]",
-        "{{VU_GDKT}}": _format_don_vi_short(meta.get("don_vi_trinh", "Vụ GĐKT II")),
+        "{{VU_GDKT}}": du.format_don_vi_short(meta.get("don_vi_trinh", "Vụ GĐKT II")),
     }
 
     # Hỗ trợ linh hoạt chức danh ký theo TB 383/679: Thẩm phán TANDTC hoặc Thẩm phán TAND bậc 3
@@ -291,11 +307,20 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
                 extra_paras_map[tag] = lines[1:]
 
         tag_anchors = {}
+        paras_to_remove = []
         for p in du.iter_document_paragraphs(doc):
+            if same_court_tinh_huyen and "{{TOA_AN_HUYEN}}" in p.text:
+                paras_to_remove.append(p)
+                continue
             for tag in extra_paras_map:
                 if tag in p.text:
                     tag_anchors[tag] = p
             du.replace_tags_preserve_format(p, replacements)
+
+        for rem_p in paras_to_remove:
+            parent = rem_p._p.getparent()
+            if parent is not None and len(parent.findall(rem_p._p.tag)) > 1:
+                parent.remove(rem_p._p)
 
         # Tách các dòng bổ sung của Đoạn 1–4 thành đoạn văn độc lập chuẩn thụt lề 1.06 cm (tránh soft-break bị giãn chữ)
         for tag, extra_lines in extra_paras_map.items():
@@ -487,7 +512,7 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
     du.clear_cell_paragraphs(cl)
     du.clear_cell_paragraphs(cr)
 
-    noi_nhan = vbtg.get("noi_nhan") or ["- Như trên;", f"- Lưu: VT, {don_vi}."]
+    noi_nhan = vbtg.get("noi_nhan") or ["- Như trên;", f"- Lưu: VT, {du.format_don_vi_short(don_vi)}."]
     export_to_trinh.add_rich_para(cl, [("Nơi nhận:", 12, True, True)], align=WD_ALIGN_PARAGRAPH.LEFT, first_line_cm=0, after_pt=2)
     for nn in noi_nhan:
         export_to_trinh.add_rich_para(cl, [(str(nn), 11, False, False)], align=WD_ALIGN_PARAGRAPH.LEFT, first_line_cm=0, after_pt=1)
@@ -805,7 +830,7 @@ def main():
             and not args.keep_temp
             and not args.dry_run
             and os.path.exists(args.payload)
-            and (not snap_path or os.path.abspath(args.payload) != os.path.abspath(snap_path))
+            and is_safe_temp_payload(args.payload, snap_path)
         ):
             try:
                 os.remove(args.payload)

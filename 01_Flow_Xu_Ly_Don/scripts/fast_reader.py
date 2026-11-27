@@ -32,35 +32,7 @@ def _escape_md_cell(val):
     return str(val or "").replace("\r", "").replace("\n", " ").replace("|", "\\|").strip()
 
 
-def _extract_para_text(p_el):
-    """
-    Trích xuất 100% văn bản trong đoạn <w:p>, bao gồm cả chữ nằm trong <w:smartTag>,
-    <w:hyperlink>, <w:ins>, nhưng loại trừ <w:txbxContent> (đọc riêng) và <w:delText>.
-    Khắc phục triệt để hạn chế của python-docx `p.text` vốn bỏ sót chữ trong SmartTag Word cũ.
-    """
-    from docx.oxml.ns import qn
-
-    parts = []
-    skip_tags = {qn("w:txbxContent"), qn("w:del"), qn("w:delText"), qn("w:instrText")}
-
-    def _walk(node):
-        tag = node.tag
-        if tag in skip_tags:
-            return
-        if tag == qn("w:t") and node.text:
-            parts.append(node.text)
-            return
-        if tag == qn("w:tab"):
-            parts.append("\t")
-            return
-        if tag in (qn("w:br"), qn("w:cr")):
-            parts.append("\n")
-            return
-        for child in node:
-            _walk(child)
-
-    _walk(p_el)
-    return "".join(parts).strip()
+_extract_para_text = du.extract_para_text
 
 
 def _extract_table_markdown(tbl, depth=0):
@@ -99,13 +71,12 @@ def _extract_table_markdown(tbl, depth=0):
 
 
 def _extract_textbox_lines(element):
-    """Trích xuất văn bản bên trong Textbox (w:txbxContent) nếu có."""
+    """Trích xuất văn bản bên trong Textbox (w:txbxContent) nếu có (bỏ delText/instrText)."""
     from docx.oxml.ns import qn
     texts = []
     for txbx in element.findall(".//" + qn("w:txbxContent")):
         for p_el in txbx.findall(".//" + qn("w:p")):
-            t_parts = [t.text for t in p_el.findall(".//" + qn("w:t")) if t.text]
-            joined = "".join(t_parts).strip()
+            joined = du.extract_para_text(p_el, skip_txbx=False)
             if joined:
                 texts.append(joined)
     return texts
@@ -116,26 +87,42 @@ def read_docx(file_path):
     doc = docx.Document(file_path)
     output = [f"# NỘI DUNG TÀI LIỆU WORD: {os.path.basename(file_path)}\n"]
 
-    # 1. Header / Footer (nếu có nội dung)
+    # 1. Header / Footer (đủ 6 loại: mặc định, trang đầu, trang chẵn — kể cả bảng trong header/footer)
     seen_hf = set()
     hf_lines = []
     for sec in doc.sections:
-        for label, hf in (("Header", sec.header), ("Footer", sec.footer)):
+        for label, hf in (
+            ("Header", sec.header),
+            ("Header (Trang đầu)", sec.first_page_header),
+            ("Header (Trang chẵn)", sec.even_page_header),
+            ("Footer", sec.footer),
+            ("Footer (Trang đầu)", sec.first_page_footer),
+            ("Footer (Trang chẵn)", sec.even_page_footer),
+        ):
             if hf is None:
                 continue
-            hf_el = hf._element
+            try:
+                hf_el = hf._element
+            except Exception:
+                continue
             if hf_el in seen_hf:
                 continue
             seen_hf.add(hf_el)
-            txt = " | ".join(p.text.strip() for p in hf.paragraphs if p.text.strip())
-            if txt:
-                hf_lines.append(f"- [{label}]: {txt}")
+            para_txts = [t for t in (_extract_para_text(p._p) for p in hf.paragraphs) if t]
+            tbl_txts = [_extract_table_markdown(ntbl, depth=0) for ntbl in hf.tables]
+            parts = []
+            if para_txts:
+                parts.append(" | ".join(para_txts))
+            if tbl_txts:
+                parts.extend(tbl_txts)
+            if parts:
+                hf_lines.append(f"- [{label}]: " + "\n".join(parts))
     if hf_lines:
         output.append("[ĐẦU TRANG / CHÂN TRANG]")
         output.extend(hf_lines)
         output.append("")
 
-    # 2. Đọc tuần tự đoạn văn, bảng (kể cả bảng lồng) và Textbox
+    # 2. Đọc tuần tự đoạn văn, bảng (kể cả bảng lồng) và Textbox trong cả đoạn văn lẫn bảng
     seen_txbx = set()
     for element in doc.element.body:
         tag = element.tag.split("}")[-1] if "}" in element.tag else element.tag
@@ -150,6 +137,10 @@ def read_docx(file_path):
         elif tag == "tbl":
             tbl = docx.table.Table(element, doc)
             output.append(_extract_table_markdown(tbl, depth=0))
+            for tb_line in _extract_textbox_lines(element):
+                if tb_line not in seen_txbx:
+                    seen_txbx.add(tb_line)
+                    output.append(f"[TEXTBOX] {tb_line}")
 
     return "\n".join(output)
 
@@ -285,6 +276,11 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
 
         if pages_str:
             target_pages = parse_page_ranges(pages_str, total_pages)
+            if not target_pages:
+                return (
+                    f"[WARN] Dải trang '{pages_str}' không hợp lệ hoặc nằm ngoài phạm vi "
+                    f"1..{total_pages} của file: {file_path}"
+                )
         else:
             target_pages = list(range(total_pages))
 

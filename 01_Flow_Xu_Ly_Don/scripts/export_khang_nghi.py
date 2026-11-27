@@ -347,7 +347,7 @@ def build_khang_nghi(data, out_path, dry_run=False, allow_draft=False):
             noi_nhan.append(f"- {meta.get('co_quan_thads') or 'Cơ quan Thi hành án dân sự có thẩm quyền'};")
         noi_nhan.extend([
             "- Các đương sự (theo địa chỉ);",
-            f"- Lưu: VT, {don_vi} (03 bản).",
+            f"- Lưu: VT, {du.format_don_vi_short(don_vi)} (03 bản).",
         ])
     raw_kd = kn_data.get("ky_duyet") or {}
     ky_duyet = {

@@ -74,7 +74,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 ### 🔍 Thành phần 5: Phần `XÉT THẤY:`
 - **Tiêu đề:** **`XÉT THẤY:`** — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 12pt`, `After = 12pt`, `line = 1.0`.
 - **Các đoạn lập luận pháp lý:** Đánh số đoạn theo chuẩn Bản án/Quyết định TANDTC **`[1].`**, **`[2].`**, **`[3].`**, **`[4].`**... — `14pt`, đứng thường, căn đều, `firstLine = 1.0 cm`, `Before = 5pt`, `line = 1.15`.
-- **Câu chuyển kết:** `\tVì các lẽ trên;` — `14pt`, đứng thường, `firstLine = 1.0 cm`, `Before = 5pt`, `line = 1.15`.
+- **Câu chuyển kết:** `Vì các lẽ trên;` *(không chèn thêm tab `\t` vì đoạn đã đặt `firstLine = 1.0 cm`)* — `14pt`, đứng thường, `firstLine = 1.0 cm`, `Before = 5pt`, `line = 1.15`.
 
 ---
 

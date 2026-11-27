@@ -13,7 +13,7 @@
 ## 3. Luật Đất đai qua các thời kỳ (2003 – 2013 – 2024)
 - **Luật Đất đai năm 2003** *(hiệu lực 01/7/2004 – 30/6/2014)*: Điều 106, Điều 127 về điều kiện và trình tự chuyển nhượng quyền sử dụng đất (áp dụng cho giao dịch xác lập trước ngày 01/7/2014).
 - **Luật Đất đai năm 2013** *(hiệu lực 01/7/2014 – 31/7/2024)*: Điều 188 về điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, thừa kế, tặng cho, thế chấp quyền sử dụng đất.
-- **Luật Đất đai năm 2024 (Luật số 31/2024/QH15)** *(hiệu lực từ 01/8/2024)*: Điều 45 về điều kiện thực hiện các quyền của người sử dụng đất; Chương XVI về giải quyết tranh chấp đất đai (Điều 235, 236) và các điều khoản chuyển tiếp tại Chương XVI (Điều 253–260).
+- **Luật Đất đai năm 2024 (Luật số 31/2024/QH15)** *(hiệu lực từ 01/8/2024)*: Điều 45 về điều kiện thực hiện các quyền của người sử dụng đất; Chương XV về giải quyết tranh chấp đất đai (Điều 235, 236) và các điều khoản chuyển tiếp tại Chương XVI (Điều 253–260).
 
 ## 4. Bộ luật Tố tụng dân sự năm 2015 (sửa đổi, bổ sung theo Luật số 85/2025/QH15)
 - **Điều 68, Điều 73:** Tư cách người có quyền lợi, nghĩa vụ liên quan.

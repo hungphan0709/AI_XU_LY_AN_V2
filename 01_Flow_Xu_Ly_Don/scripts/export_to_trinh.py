@@ -365,8 +365,11 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
     for note in m2.get("so_tham_ghi_chu", []):
         add_body_para(doc, str(note), size_pt=14)
 
-    add_body_para(doc, m2.get("phuc_tham_tieu_de", "2. Tòa án cấp phúc thẩm tuyên xử:"), size_pt=14, bold=True)
-    for qd_pt in m2.get("phuc_tham_quyet_dinh", []):
+    pt_tieu_de = m2.get("phuc_tham_tieu_de")
+    pt_quyet_dinh = m2.get("phuc_tham_quyet_dinh", [])
+    if pt_tieu_de or pt_quyet_dinh:
+        add_body_para(doc, pt_tieu_de or "2. Tòa án cấp phúc thẩm tuyên xử:", size_pt=14, bold=True)
+    for qd_pt in pt_quyet_dinh:
         add_body_para(doc, str(qd_pt), size_pt=14, italic=True)
     for ts in m2.get("tien_su_sau_phuc_tham", []):
         add_body_para(doc, str(ts), size_pt=14)

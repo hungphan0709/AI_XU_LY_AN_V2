@@ -40,8 +40,7 @@ def fill_template(template_path, data, output_path, dry_run=False, allow_draft=F
         if isinstance(val, (str, int, float))
     }
 
-    for p in du.iter_document_paragraphs(doc):
-        du.replace_tags_preserve_format(p, replacements)
+    du.expand_multiline_tags_in_doc(doc, replacements)
 
     placeholders, unfilled = du.scan_unfilled_tokens(collect_all_text(doc))
     if placeholders:

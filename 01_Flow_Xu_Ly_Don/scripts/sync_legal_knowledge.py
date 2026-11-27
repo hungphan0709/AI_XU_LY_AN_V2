@@ -31,7 +31,7 @@ du.ensure_utf8_stdout()
 CHECKSUM_FILE = os.path.join(cfg.LEGAL_DOCS_DIR, ".legal_checksums.json")
 EXTRACTOR_VERSION = "v2"
 
-HISTORIC_YEAR_RE = re.compile(r"(?<!\d)(1959|1986|1987|1990|1991|1993|1995|2000|2003|2005|2013)(?!\d)")
+HISTORIC_YEAR_RE = re.compile(r"(?<!\d)(1959|1986|1987|1990|1991|1993|1995|2000|2003|2005|2010|2013|2014)(?!\d)")
 CURRENT_LAW_PATTERNS = (
     ("đất đai", ("2024",)),
     ("dân sự", ("2015",)),
@@ -105,29 +105,51 @@ def convert_doc_to_docx(doc_path):
 
 
 def extract_text_from_docx(docx_path):
-    """Trích xuất text và heading chuẩn từ file .docx."""
+    """Trích xuất text và bảng theo đúng thứ tự tài liệu (hỗ trợ SmartTag & ô gộp ngang)."""
     import docx
     doc = docx.Document(docx_path)
     lines = []
-    for p in doc.paragraphs:
-        txt = p.text.strip()
-        if not txt:
-            continue
-        if re.match(r"^(CHƯƠNG|Chương)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
-            lines.append(f"\n# {txt}\n")
-        elif re.match(r"^(MỤC|Mục)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
-            lines.append(f"\n## {txt}\n")
-        elif re.match(r"^(Điều|ĐIỀU)\s+\d+[\.:\s]", txt):
-            lines.append(f"\n### {txt}\n")
-        else:
-            lines.append(txt)
 
-    for table in doc.tables:
+    def _emit_table(tbl):
         lines.append("\n[BẢNG BIỂU]")
-        for row in table.rows:
-            row_txt = [cell.text.strip().replace("\n", " ").replace("|", "\\|") for cell in row.cells]
-            lines.append("| " + " | ".join(row_txt) + " |")
+        rows_data = []
+        for row in tbl.rows:
+            row_txt = []
+            seen_tcs = set()
+            for cell in row.cells:
+                tc = cell._tc
+                if tc in seen_tcs:
+                    continue
+                seen_tcs.add(tc)
+                cell_paras = [t for t in (du.extract_para_text(p._p) for p in cell.paragraphs) if t]
+                row_txt.append(" ".join(cell_paras).replace("\n", " ").replace("|", "\\|"))
+            if any(row_txt):
+                rows_data.append(row_txt)
+        if rows_data:
+            max_cols = max(len(r) for r in rows_data)
+            norm_rows = [r + [""] * (max_cols - len(r)) for r in rows_data]
+            lines.append("| " + " | ".join(norm_rows[0]) + " |")
+            lines.append("| " + " | ".join(["---"] * max_cols) + " |")
+            for r in norm_rows[1:]:
+                lines.append("| " + " | ".join(r) + " |")
         lines.append("[HẾT BẢNG]\n")
+
+    for element in doc.element.body:
+        tag = element.tag.split("}")[-1] if "}" in element.tag else element.tag
+        if tag == "p":
+            txt = du.extract_para_text(element)
+            if not txt:
+                continue
+            if re.match(r"^(CHƯƠNG|Chương)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
+                lines.append(f"\n# {txt}\n")
+            elif re.match(r"^(MỤC|Mục)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
+                lines.append(f"\n## {txt}\n")
+            elif re.match(r"^(Điều|ĐIỀU)\s+\d+[\.:\s]", txt):
+                lines.append(f"\n### {txt}\n")
+            else:
+                lines.append(txt)
+        elif tag == "tbl":
+            _emit_table(docx.table.Table(element, doc))
 
     return "\n".join(lines)
 

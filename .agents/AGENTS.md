@@ -10,7 +10,7 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 | **Văn Bản Pháp Lý** | [`04_Van_ban_phap_ly/`](../04_Van_ban_phap_ly/) | Luật nội dung/tố tụng, Án lệ (`04_04`), Giải đáp (`04_02`), QĐ GĐT (`04_03`), [NQ 01/2025](../04_Van_ban_phap_ly/NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md). |
 | **Nghiệp Vụ & Quy Chế** | [`05_Quy_trinh_va_Pham_vi_Chuc_danh/`](../05_Quy_trinh_va_Pham_vi_Chuc_danh/) | [Cẩm nang NQ 01/2025](../05_Quy_trinh_va_Pham_vi_Chuc_danh/Cam_nang_Nghiep_vu_GDKT_NQ_01_2025_NQ_HDTP.md); [QC 75 / TB 383 / TB 679](../05_Quy_trinh_va_Pham_vi_Chuc_danh/Quy_trinh_Giai_quyet_Don_TANDTC_QC75_TB383_TB679.md). |
 | **Biểu Mẫu Chuẩn** | [`01_Flow_Xu_Ly_Don/`](../01_Flow_Xu_Ly_Don/) | [Tờ trình](../01_Flow_Xu_Ly_Don/03_template_to_trinh.md), [Kháng nghị](../01_Flow_Xu_Ly_Don/04_template_khang_nghi.md), [Thông báo](../01_Flow_Xu_Ly_Don/05_template_thong_bao.md), [VB Trung gian](../01_Flow_Xu_Ly_Don/06_template_van_ban_trung_gian.md) & [`templates/`](../01_Flow_Xu_Ly_Don/templates/). |
-| **Công Cụ Tech** | [`01_Flow_Xu_Ly_Don/scripts/`](../01_Flow_Xu_Ly_Don/scripts/) | `paths_config.py`, `verify_system.py`, `fast_reader.py`, `export_dossier.py` (Master), `export_to_trinh.py`, `export_khang_nghi.py`, `export_6step_report.py`, `universal_visual_filler.py`. |
+| **Công Cụ Tech** | [`01_Flow_Xu_Ly_Don/scripts/`](../01_Flow_Xu_Ly_Don/scripts/) | `paths_config.py`, `docx_utils.py`, `payload_schema.py`, `sync_legal_knowledge.py`, `verify_system.py`, `fast_reader.py`, `export_dossier.py` (Master), `export_to_trinh.py`, `export_khang_nghi.py`, `export_6step_report.py`, `universal_visual_filler.py`. |
 | **Hồ Sơ & Đầu Ra** | [`02_Ho_so/`](../02_Ho_so/) → [`03_Ket_qua_Xu_ly/`](../03_Ket_qua_Xu_ly/) | Hồ sơ vào → Đầu ra `03_Ket_qua_Xu_ly/<Số>_Vu_<ten_vu>/` *(tự xếp `01_` mới nhất lên trên)*. |
 
 ---
@@ -86,7 +86,7 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 3. **Đề xuất Mục IV Tờ trình (LUÔN CHI TIẾT, RÕ RÀNG, CỤ THỂ, KHÔNG BỊA):**
    - **Mục IV.1:** Áp dụng cho **MỌI phương án** *(kể cả Trả lời đơn — CẤM cắt xén nội dung)*: đủ 2 lớp *(a) Đánh giá toàn diện bản án 2 cấp (Tố tụng–Chứng cứ–Nội dung–Số học/THA)* & *(b) Đối chiếu từng lý do trong đơn*; đủ `(BL ...)` (nếu đã rút HS), điều luật đúng phiên bản, điểm thiếu ghi `[CẦN KIỂM CHỨNG]`.
    - *TB 383 & 679:* Chỉ rút gọn tầng nấc duyệt ký khi Trả lời đơn *(Thẩm phán duyệt ký, phát hành 03 ngày làm việc, gửi 01 bản Vụ trưởng)*. Mặc định giữ đủ mục duyệt cuối Tờ trình (`che_do_rut_gon: false`); chỉ ẩn mục 3–5 khi User yêu cầu.
-   - *NQ 01/2025:* Hủy ST giao **TAND khu vực [tên mới]** (CẤM giao huyện cũ); kháng nghị bản án huyện/khu vực giao **UBTP TAND cấp tỉnh** *(k3 Đ2)*.
+   - *NQ 01/2025:* Hủy ST cấp huyện/khu vực giao **TAND khu vực [tên mới]** *(đ.e k1 Đ5)*, hủy ST TAND tỉnh giao lại **TAND cấp tỉnh** *(k3 Đ4)*; kháng nghị án huyện/khu vực giao **UBTP TAND cấp tỉnh** *(k3 Đ2)*.
    - **Mục IV.2:** Soạn sẵn ngắn gọn *(hoặc để trống theo yêu cầu ở 5.5)*.
 4. **Đề xuất các Phương án xử lý (2, 3, 4... phương án phù hợp vụ án):** Nêu rõ từng phương án khả dĩ *(Kháng nghị các hướng, Trả lời đơn, Trung gian rút HS / xác minh THA / chuyển đơn...)*. **User chọn phương án nào thì đi đúng phương án đó; chọn nhiều phương án (2–4+) thì làm độc lập đủ từng phương án.**
 - **🛑 DỪNG (Checkpoint 5):** Chờ User chốt **01 hoặc nhiều phương án**. **CẤM tự xuất file** — sang Bước 5.5.

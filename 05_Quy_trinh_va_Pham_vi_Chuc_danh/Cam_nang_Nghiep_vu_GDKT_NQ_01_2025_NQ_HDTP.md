@@ -4,7 +4,7 @@
 ---
 
 > **MỤC TIÊU NGHIỆP VỤ:**
-> Cẩm nang chuyên sâu dành cho Thẩm tra viên, Thư ký viên làm công tác Giám đốc kiểm tra tại TANDTC (các Vụ Giám đốc kiểm tra I, II, III). 
+> Cẩm nang chuyên sâu dành cho Thẩm tra viên, Thư ký viên làm công tác Giám đốc kiểm tra tại TANDTC (các Vụ Giám đốc kiểm tra I, II, III, IV). 
 > Nghị quyết số **01/2025/NQ-HĐTP** ngày 27/6/2025 của Hội đồng Thẩm phán TANDTC (có hiệu lực từ **01/7/2025**) là "thước đo pháp lý chuyển tiếp" bắt buộc khi nghiên cứu hồ sơ đơn khiếu nại, soi lỗi thủ tục tố tụng và soạn thảo Tờ trình đề xuất Chánh án TANDTC / Thẩm phán TANDTC kháng nghị GĐT/TT.
 
 ---

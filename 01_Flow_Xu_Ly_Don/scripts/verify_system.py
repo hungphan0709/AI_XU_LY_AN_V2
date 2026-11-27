@@ -20,6 +20,7 @@ import paths_config as cfg
 import docx_utils as du
 
 du.ensure_utf8_stdout()
+_ORIG_STDOUT = sys.stdout
 
 ERRORS = []
 WARNINGS = []
@@ -31,12 +32,12 @@ def ok(msg):
 
 def err(msg):
     ERRORS.append(msg)
-    print(f"  [FAIL] {msg}", file=sys.__stdout__)
+    print(f"  [FAIL] {msg}", file=_ORIG_STDOUT)
 
 
 def warn(msg):
     WARNINGS.append(msg)
-    print(f"  [WARN] {msg}", file=sys.__stdout__)
+    print(f"  [WARN] {msg}", file=_ORIG_STDOUT)
 
 
 def check_1_agents_size():
@@ -216,6 +217,20 @@ def check_5_templates_integrity():
                     local_errs += 1
                 if "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM" not in plain:
                     err(f"Phôi {fn} thiếu Quốc hiệu chuẩn 'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM'!")
+                    local_errs += 1
+            if fn == "demo_phoi_to_trinh_truc_quan.docx":
+                required_tt_markers = (
+                    "II. QUÁ TRÌNH GIẢI QUYẾT",
+                    "III. ĐỀ NGHỊ CỦA ĐƯƠNG SỰ",
+                    "IV. ĐỀ XUẤT GIẢI QUYẾT ĐƠN ĐỀ NGHỊ",
+                    "{{CHUC_DANH_CAN_BO}}",
+                )
+                for marker in required_tt_markers:
+                    if marker not in plain:
+                        err(f"Phôi {fn} thiếu mục/tag chuẩn '{marker}'!")
+                        local_errs += 1
+                if "THẨM TRA VIÊN / THƯ KÝ VIÊN" in plain:
+                    err(f"Phôi {fn} vẫn còn chuỗi hardcode cũ 'THẨM TRA VIÊN / THƯ KÝ VIÊN'!")
                     local_errs += 1
             if fn == "base_thong_bao_tld_tandtc.docx":
                 tb_tags = set(tags)
@@ -544,7 +559,7 @@ def check_7_dry_run_smoke_tests():
             err("Smoke test fast_reader.read_docx thất bại!")
             local_errs += 1
 
-        # d) universal_visual_filler dry-run với allow_draft=True
+        # d) universal_visual_filler dry-run với allow_draft=True + tách đoạn nhiều dòng
         with contextlib.redirect_stdout(sink):
             uvf.fill_template(
                 os.path.join(cfg.TEMPLATES_DIR, "demo_phoi_thong_bao_truc_quan.docx"),
@@ -553,6 +568,68 @@ def check_7_dry_run_smoke_tests():
                 dry_run=True,
                 allow_draft=True,
             )
+        multi_doc = Document()
+        mp = multi_doc.add_paragraph("{{BODY_MULTI}}")
+        mp.runs[0].bold = True
+        du.expand_multiline_tags_in_doc(multi_doc, {"{{BODY_MULTI}}": "Dòng 1\nDòng 2"})
+        if [p.text for p in multi_doc.paragraphs] != ["Dòng 1", "Dòng 2"] or any("\n" in p.text for p in multi_doc.paragraphs):
+            err("Lỗi tách đoạn nhiều dòng trong docx_utils.expand_multiline_tags_in_doc!")
+            local_errs += 1
+
+        # e) Bảo vệ không xóa file gốc ngoài .temp/ & không xóa snapshots/
+        if (
+            export_dossier.is_safe_temp_payload(demo_tt_path)
+            or export_dossier.is_safe_temp_payload(os.path.join(cfg.SNAPSHOTS_DIR, "test.json"))
+            or not export_dossier.is_safe_temp_payload(os.path.join(cfg.TEMP_DIR, "payload_test.json"))
+        ):
+            err("Lỗi bảo vệ phạm vi xóa payload tạm (is_safe_temp_payload) trong export_dossier!")
+            local_errs += 1
+
+        # f) Vụ án chỉ có sơ thẩm (is_st_only): không sinh đề mục PT rỗng & không lặp Tòa trong Nơi nhận Thông báo
+        if "2. Tòa án cấp phúc thẩm" in md_st:
+            err("Lỗi payload_to_6step_markdown: vẫn sinh đề mục phúc thẩm khi is_st_only=True!")
+            local_errs += 1
+        st_tt_tmp = os.path.join(cfg.TEMP_DIR, "_smoke_st_tt.docx")
+        st_tb_tmp = os.path.join(cfg.TEMP_DIR, "_smoke_st_tb.docx")
+        try:
+            st_tb_data = json.loads(json.dumps(st_only))
+            st_tb_data["noi_dung_thong_bao"] = tb_ok_data["noi_dung_thong_bao"]
+            with contextlib.redirect_stdout(sink):
+                export_to_trinh.build_to_trinh(st_only, st_tt_tmp)
+                export_dossier.build_thong_bao(st_tb_data, st_tb_tmp)
+            st_tt_txt = du.collect_all_text(Document(st_tt_tmp))
+            st_tb_txt = du.collect_all_text(Document(st_tb_tmp))
+            if "2. Tòa án cấp phúc thẩm tuyên xử:" in st_tt_txt:
+                err("Lỗi build_to_trinh: vẫn in tiêu đề phúc thẩm rỗng khi is_st_only=True!")
+                local_errs += 1
+            if st_tb_txt.count("Tòa án nhân dân huyện Mỏ Cày Nam") > 1:
+                err("Lỗi build_thong_bao: lặp tên Tòa án sơ thẩm 2 lần trong Nơi nhận khi is_st_only=True!")
+                local_errs += 1
+        finally:
+            for tmp_f in (st_tt_tmp, st_tb_tmp):
+                if os.path.exists(tmp_f):
+                    os.remove(tmp_f)
+
+        # g) build_khang_nghi_payload: bỏ gạch đầu dòng '- ' & không đổ trùng alias noi_dung_khang_nghi
+        kn_alias = json.loads(json.dumps(tt_data))
+        kn_alias["muc_4_de_xuat"] = {
+            "noi_dung_khang_nghi": ["- Đối với hợp đồng ngày 19/5/2020: vi phạm Điều 133 BLDS."],
+            "de_xuat_chot": "Kháng nghị giám đốc thẩm hủy Bản án phúc thẩm.",
+        }
+        kn_built = ps.build_khang_nghi_payload(ps.normalize_payload(kn_alias))
+        if kn_built["xet_thay"][0].startswith("[1]. -") or "[1]. Đối với" not in kn_built["xet_thay"][0]:
+            err(f"Lỗi build_khang_nghi_payload chuẩn hóa gạch đầu dòng: {kn_built['xet_thay'][0]}")
+            local_errs += 1
+        if any("vi phạm Điều 133" in q for q in kn_built["quyet_dinh"]):
+            err("Lỗi build_khang_nghi_payload: đổ trùng alias noi_dung_khang_nghi sang phần QUYẾT ĐỊNH!")
+            local_errs += 1
+
+        # h) Luật lịch sử năm 2010 / 2014 vs Luật HNGĐ 2014 hiện hành
+        s_nhao_2014 = slk.determine_lifecycle_status("04_01/d.docx", "Luật Nhà ở 2014.docx")
+        s_hngd_2014 = slk.determine_lifecycle_status("04_01/e.docx", "16. Luật HNGĐ 2014.docx")
+        if "🟡" not in s_nhao_2014 or "🟢" not in s_hngd_2014:
+            err(f"Lỗi phân loại vòng đời năm 2014: NhaO2014={s_nhao_2014} | HNGD2014={s_hngd_2014}")
+            local_errs += 1
     except Exception as e:
         err(f"Smoke test bổ sung (ST-only / markers / fast_reader / visual_filler) thất bại: {e}")
         local_errs += 1

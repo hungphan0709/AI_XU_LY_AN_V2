@@ -5,6 +5,7 @@ Single Source of Truth giúp loại bỏ lặp code (DRY) giữa:
   export_dossier.py, export_to_trinh.py, export_khang_nghi.py,
   export_6step_report.py, universal_visual_filler.py, fast_reader.py, verify_system.py.
 """
+import copy
 import os
 import re
 import sys
@@ -375,3 +376,155 @@ def slugify_vn(text):
     s = re.sub(r"[^A-Za-z0-9]+", "_", s)
     s = re.sub(r"_+", "_", s).strip("_")
     return s
+
+
+def format_don_vi_short(don_vi):
+    """Chuẩn hóa tên đơn vị cho dòng 'Lưu:' (tránh IN HOA giữa câu thường)."""
+    s = str(don_vi or "").strip()
+    if not s:
+        return "Vụ GĐKT II"
+    m = re.match(r"^VỤ\s+GIÁM\s+ĐỐC\s+KIỂM\s+TRA\s+(.+)$", s, flags=re.IGNORECASE)
+    if m:
+        return f"Vụ GĐKT {m.group(1).strip().upper()}"
+    if s.isupper():
+        return s.capitalize()
+    return s
+
+
+def extract_para_text(p_el, skip_txbx=True):
+    """
+    Trích xuất 100% văn bản trong đoạn <w:p>, bao gồm cả chữ nằm trong <w:smartTag>,
+    <w:hyperlink>, <w:ins>, nhưng loại trừ <w:del>, <w:delText>, <w:instrText>
+    (và <w:txbxContent> khi skip_txbx=True).
+    """
+    parts = []
+    skip_tags = {qn("w:del"), qn("w:delText"), qn("w:instrText")}
+    if skip_txbx:
+        skip_tags.add(qn("w:txbxContent"))
+
+    def _walk(node):
+        tag = node.tag
+        if tag in skip_tags:
+            return
+        if tag == qn("w:t") and node.text:
+            parts.append(node.text)
+            return
+        if tag == qn("w:tab"):
+            parts.append("\t")
+            return
+        if tag in (qn("w:br"), qn("w:cr")):
+            parts.append("\n")
+            return
+        for child in node:
+            _walk(child)
+
+    _walk(p_el)
+    return "".join(parts).strip()
+
+
+def expand_multiline_tags_in_doc(doc, replacements, default_size_pt=None):
+    """
+    Thay thế mọi tag {{...}} trong toàn bộ tài liệu (body, bảng lồng, header/footer):
+    - Nếu giá trị có nhiều dòng ('\\n'), tự động tách thành các đoạn <w:p> độc lập
+      kế thừa định dạng pPr/rPr gốc (tránh lỗi soft-break giãn chữ khi căn đều Justify).
+    - Bảo toàn 100% định dạng nội dòng và các run chứa VML/pict/drawing.
+    """
+    if not replacements:
+        return False
+
+    norm_repl = {str(k): str(v) for k, v in replacements.items() if k}
+    multiline_items = []
+    for tag, val in sorted(norm_repl.items(), key=lambda kv: len(kv[0]), reverse=True):
+        lines = [ln.strip() for ln in val.splitlines() if ln.strip()]
+        if len(lines) > 1:
+            multiline_items.append((tag, lines))
+
+    any_changed = False
+    snapshot_paras = list(iter_document_paragraphs(doc))
+    for p in snapshot_paras:
+        p_text = p.text
+        matched_multi = [(tag, lines) for tag, lines in multiline_items if tag in p_text]
+        if not matched_multi:
+            if replace_tags_preserve_format(p, norm_repl, default_size_pt=default_size_pt):
+                any_changed = True
+            continue
+
+        # Xử lý từng tag nhiều dòng trên đoạn văn gốc
+        pPr_orig = p._p.find(qn("w:pPr"))
+        pPr_template = copy.deepcopy(pPr_orig) if pPr_orig is not None else None
+
+        orig_after_dxa = 0
+        if pPr_orig is not None:
+            sp_orig = pPr_orig.find(qn("w:spacing"))
+            if sp_orig is not None:
+                try:
+                    orig_after_dxa = int(sp_orig.get(qn("w:after"), "0"))
+                except ValueError:
+                    orig_after_dxa = 0
+
+        anchor = p._p
+        for tag, lines in matched_multi:
+            # Ghi nhớ rPr của run đầu tiên chứa tag để nhân bản cho các đoạn bổ sung
+            captured_rPr = None
+            text_runs = [r for r in p.runs if not run_has_media(r._r)]
+            joined = "".join(r.text for r in text_runs)
+            start = joined.find(tag)
+            if start != -1:
+                pos = 0
+                for r in text_runs:
+                    rlen = len(r.text)
+                    if pos <= start < pos + rlen:
+                        rPr_el = r._r.find(qn("w:rPr"))
+                        if rPr_el is not None:
+                            captured_rPr = copy.deepcopy(rPr_el)
+                        break
+                    pos += rlen
+
+            if pPr_orig is not None and orig_after_dxa > 400:
+                sp_orig = pPr_orig.find(qn("w:spacing"))
+                if sp_orig is not None:
+                    sp_orig.set(qn("w:after"), "0")
+
+            if replace_tags_preserve_format(p, {tag: lines[0]}, default_size_pt=default_size_pt):
+                any_changed = True
+
+            extra_lines = lines[1:]
+            for idx_line, extra_line in enumerate(extra_lines):
+                is_last = idx_line == len(extra_lines) - 1
+                new_p = OxmlElement("w:p")
+                if pPr_template is not None:
+                    new_pPr = copy.deepcopy(pPr_template)
+                    if orig_after_dxa > 400:
+                        sp_new = new_pPr.find(qn("w:spacing"))
+                        if sp_new is not None:
+                            sp_new.set(qn("w:after"), str(orig_after_dxa) if is_last else "0")
+                    new_p.append(new_pPr)
+
+                new_r = OxmlElement("w:r")
+                if captured_rPr is not None:
+                    new_r.append(copy.deepcopy(captured_rPr))
+                elif default_size_pt is not None:
+                    rPr_fb = OxmlElement("w:rPr")
+                    rFonts_fb = OxmlElement("w:rFonts")
+                    for attr in ("ascii", "hAnsi", "cs", "eastAsia"):
+                        rFonts_fb.set(qn(f"w:{attr}"), FONT_NAME)
+                    rPr_fb.append(rFonts_fb)
+                    sz_fb = OxmlElement("w:sz")
+                    sz_fb.set(qn("w:val"), str(int(default_size_pt * 2)))
+                    rPr_fb.append(sz_fb)
+                    new_r.append(rPr_fb)
+
+                new_t = OxmlElement("w:t")
+                new_t.set(qn("xml:space"), "preserve")
+                new_t.text = extra_line
+                new_r.append(new_t)
+                new_p.append(new_r)
+                anchor.addnext(new_p)
+                anchor = new_p
+                any_changed = True
+
+        # Thay nốt các tag 1 dòng còn lại trên đoạn văn gốc (nếu có)
+        if replace_tags_preserve_format(p, norm_repl, default_size_pt=default_size_pt):
+            any_changed = True
+
+    return any_changed

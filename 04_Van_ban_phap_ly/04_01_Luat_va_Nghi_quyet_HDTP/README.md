@@ -26,7 +26,7 @@ Thư mục lưu trữ: [`04_01_02_Dat_dai_qua_cac_thoi_ky/`](04_01_02_Dat_dai_qu
 
 | Thời Điểm Phát Sinh Quan Hệ Đất Đai | Văn Bản Luật Áp Dụng | Đặc Điểm Nghiệp Vụ Cần Chú Ý | File Gốc Liên Kết |
 | :--- | :--- | :--- | :--- |
-| **Trước ngày 15/10/1993** | **Luật Đất đai năm 1987** | Đất đai thuộc sở hữu toàn dân, nghiêm cấm mua bán, chuyển nhượng đất đai trái phép | [`15. Luật đất đai 1987..docx`](04_01_02_Dat_dai_qua_cac_thoi_ky/_Ban_goc/15.%20Lu%E1%BA%ADt%20%C4%91%E1%BA%A5t%20%C4%91ai%201987..docx) |
+| **Trước ngày 15/10/1993** | **Luật Đất đai năm 1987** | Đất đai thuộc sở hữu toàn dân, nghiêm cấm mua bán, chuyển nhượng đất đai trái phép | [`15. Luật đất đai 1987.docx`](04_01_02_Dat_dai_qua_cac_thoi_ky/_Ban_goc/15.%20Lu%E1%BA%ADt%20%C4%91%E1%BA%A5t%20%C4%91ai%201987.docx) |
 | **15/10/1993 đến trước 01/7/2004** | **Luật Đất đai năm 1993** (sđbs 1998, 2001) | Bắt đầu cho phép chuyển nhượng QSDĐ; Nghị quyết 02/2004/NQ-HĐTP hướng dẫn công nhận hợp đồng chuyển nhượng QSDĐ bằng giấy viết tay | [`11. Luật đất đai 1993.docx`](04_01_02_Dat_dai_qua_cac_thoi_ky/_Ban_goc/11.%20Lu%E1%BA%ADt%20%C4%91%E1%BA%A5t%20%C4%91ai%201993.docx) |
 | **01/7/2004 đến trước 01/7/2014** | **Luật Đất đai năm 2003** | Quy định điều kiện cấp GCN QSDĐ lần đầu; bắt buộc công chứng/chứng thực hợp đồng chuyển nhượng | [`12. Luật đất đai 2003.docx`](04_01_02_Dat_dai_qua_cac_thoi_ky/_Ban_goc/12.%20Lu%E1%BA%ADt%20%C4%91%E1%BA%A5t%20%C4%91ai%202003.docx) |
 | **01/7/2014 đến trước 01/8/2024** | **Luật Đất đai năm 2013** | Quy định chặt chẽ về đất cấp cho "Hộ gia đình" (phải có sự đồng ý của các thành viên tại thời điểm cấp) | [`13. Luật đất đai 2013.docx`](04_01_02_Dat_dai_qua_cac_thoi_ky/_Ban_goc/13.%20Lu%E1%BA%ADt%20%C4%91%E1%BA%A5t%20%C4%91ai%202013.docx) |
@@ -78,4 +78,4 @@ Thư mục lưu trữ: [`04_01_04_To_tung_va_Chuyen_de_khac/`](04_01_04_To_tung_
 * Chi tiết xem toàn văn và hướng dẫn áp dụng tại: [`NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md`](../NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md).
 * **Quy tắc phân định thẩm quyền Giám đốc thẩm:**
   * Bản án có hiệu lực của **TAND cấp huyện / TAND khu vực**: Thẩm quyền GĐT thuộc về **Ủy ban Thẩm phán TAND cấp tỉnh** *(Khoản 6, Khoản 7 Điều 4)*. Nếu Chánh án TANDTC kháng nghị, phải đề xuất giao UBTP TAND cấp tỉnh xét xử GĐT *(Khoản 3 Điều 2)*.
-  * Bản án hủy để xét xử sơ thẩm lại: Phải giao **TAND khu vực [mới tiếp nhận]**, tuyệt đối không giao TAND cấp huyện cũ đã giải thể.
+  * Bản án hủy để xét xử sơ thẩm lại: Đối với án sơ thẩm của TAND cấp huyện cũ / TAND khu vực thì giao **TAND khu vực [mới tiếp nhận]** *(Điểm e Khoản 1 Điều 5)*, tuyệt đối không giao TAND cấp huyện cũ đã giải thể; đối với án sơ thẩm của TAND cấp tỉnh bị hủy để xét xử sơ thẩm lại thì giao **TAND cấp tỉnh** *(Khoản 3 Điều 4)*.

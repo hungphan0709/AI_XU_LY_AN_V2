@@ -282,12 +282,19 @@ def normalize_payload(raw_data):
     # 3. Mục II (thống nhất các alias lịch sử)
     raw_m2 = data.get("muc_2_qua_trinh") or data.get("muc_2_noi_dung_an") or {}
     if isinstance(raw_m2, dict):
+        pt_quyet_dinh = list(raw_m2.get("phuc_tham_quyet_dinh") or raw_m2.get("phuc_tham_noi_dung") or [])
+        if "phuc_tham_tieu_de" in raw_m2:
+            pt_tieu_de = raw_m2.get("phuc_tham_tieu_de") or ""
+        elif is_st_only_case(meta) and not pt_quyet_dinh:
+            pt_tieu_de = ""
+        else:
+            pt_tieu_de = "2. Tòa án cấp phúc thẩm tuyên xử:"
         data["muc_2_qua_trinh"] = {
             "so_tham_tieu_de": raw_m2.get("so_tham_tieu_de", "1. Tòa án cấp sơ thẩm tuyên xử:"),
             "so_tham_quyet_dinh": list(raw_m2.get("so_tham_quyet_dinh") or raw_m2.get("so_tham_noi_dung") or []),
             "so_tham_ghi_chu": list(raw_m2.get("so_tham_ghi_chu") or []),
-            "phuc_tham_tieu_de": raw_m2.get("phuc_tham_tieu_de", "2. Tòa án cấp phúc thẩm tuyên xử:"),
-            "phuc_tham_quyet_dinh": list(raw_m2.get("phuc_tham_quyet_dinh") or raw_m2.get("phuc_tham_noi_dung") or []),
+            "phuc_tham_tieu_de": pt_tieu_de,
+            "phuc_tham_quyet_dinh": pt_quyet_dinh,
             "tien_su_sau_phuc_tham": list(raw_m2.get("tien_su_sau_phuc_tham") or []),
         }
 
@@ -311,9 +318,11 @@ def normalize_payload(raw_data):
     raw_m4 = data.get("muc_4_de_xuat") or data.get("muc_4_y_kien_de_xuat") or {}
     if isinstance(raw_m4, dict):
         m4_norm = dict(raw_m4)
+        has_pt = bool(raw_m4.get("noi_dung_phan_tich"))
         m4_norm["noi_dung_phan_tich"] = list(
             raw_m4.get("noi_dung_phan_tich") or raw_m4.get("noi_dung_khang_nghi") or []
         )
+        m4_norm["_phan_tich_from_kn"] = (not has_pt) and bool(raw_m4.get("noi_dung_khang_nghi"))
         m4_norm["de_xuat_chot"] = (
             raw_m4.get("de_xuat_chot")
             or raw_m4.get("de_xuat_chinh")
@@ -412,17 +421,23 @@ def build_khang_nghi_payload(norm_data):
         formatted_xt = []
         for idx, raw_para in enumerate([x for x in xt if str(x).strip()], 1):
             s = str(raw_para).strip()
-            # Chuẩn hóa tiền tố đánh số của Tờ trình "1) ..." -> chuẩn QĐ Kháng nghị "[1]. ..."
+            # Chuẩn hóa tiền tố đánh số của Tờ trình "1) ..." hoặc "- ..." -> chuẩn QĐ Kháng nghị "[1]. ..."
             m_tt_num = re.match(r"^(\d+)\)\s+(.*)$", s)
+            m_bullet = re.match(r"^[-•*]\s+(.*)$", s)
             if m_tt_num:
                 s = f"[{m_tt_num.group(1)}]. {m_tt_num.group(2)}"
+            elif m_bullet:
+                s = f"[{idx}]. {m_bullet.group(1)}"
             elif not re.match(r"^\[\d+\]\.", s):
                 s = f"[{idx}]. {s}"
             formatted_xt.append(s)
         kn["xet_thay"] = formatted_xt
 
     if "quyet_dinh" not in kn or not kn["quyet_dinh"]:
-        qd_list = m4.get("noi_dung_khang_nghi") or []
+        if m4.get("_phan_tich_from_kn"):
+            qd_list = m4.get("quyet_dinh_khang_nghi") or []
+        else:
+            qd_list = m4.get("quyet_dinh_khang_nghi") or m4.get("noi_dung_khang_nghi") or []
         if not qd_list and m4.get("de_xuat_chot"):
             so_ba = meta.get("so_ba_pt", "...")
             ngay_ba = meta.get("ngay_ba_pt", "...")
@@ -538,8 +553,11 @@ def payload_to_6step_markdown(raw_data):
             md.append(str(p))
         for note in m2.get("so_tham_ghi_chu", []):
             md.append(str(note))
-        md.append(f"## {m2.get('phuc_tham_tieu_de', '2. Tòa án cấp phúc thẩm')}")
-        for p in m2.get("phuc_tham_quyet_dinh", []):
+        pt_tieu_de = m2.get("phuc_tham_tieu_de")
+        pt_quyet_dinh = m2.get("phuc_tham_quyet_dinh", [])
+        if pt_tieu_de or pt_quyet_dinh:
+            md.append(f"## {pt_tieu_de or '2. Tòa án cấp phúc thẩm'}")
+        for p in pt_quyet_dinh:
             md.append(str(p))
         for ts in m2.get("tien_su_sau_phuc_tham", []):
             md.append(str(ts))
@@ -716,11 +734,11 @@ def validate_payload(norm_data, doc_type, allow_draft=False):
     allow_missing_judgment = (doc_type == "van_ban_trung_gian" and vbtg_loai == "yeu_cau_bo_sung")
     judgment_bucket = warnings if allow_missing_judgment else errors
     if _is_missing(meta.get("so_ba_pt")):
-        judgment_bucket.append("Thiếu số bản án/quyết định phúc thẩm (`metadata.so_ba_pt`).")
+        judgment_bucket.append("Thiếu số bản án/quyết định có hiệu lực (`metadata.so_ba_pt`).")
     if _is_missing(meta.get("ngay_ba_pt")):
-        judgment_bucket.append("Thiếu ngày tuyên bản án/quyết định phúc thẩm (`metadata.ngay_ba_pt`).")
+        judgment_bucket.append("Thiếu ngày tuyên bản án/quyết định có hiệu lực (`metadata.ngay_ba_pt`).")
     if _is_missing(meta.get("toa_an_pt")):
-        judgment_bucket.append("Thiếu tên Tòa án phúc thẩm (`metadata.toa_an_pt`).")
+        judgment_bucket.append("Thiếu tên Tòa án ban hành bản án/quyết định có hiệu lực (`metadata.toa_an_pt`).")
 
     total_parties = len(ds.get("nguyen_don", [])) + len(ds.get("bi_don", [])) + len(ds.get("nguoi_lien_quan", []))
     if total_parties == 0:
