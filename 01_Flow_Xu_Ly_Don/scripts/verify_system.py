@@ -181,7 +181,7 @@ def check_5_templates_integrity():
         ("base_khang_nghi_tandtc.docx", 200, True),
         ("base_thong_bao_tld_tandtc.docx", 200, True),
         ("demo_phoi_to_trinh_truc_quan.docx", 200, True),
-        ("demo_phoi_khang_nghi_truc_quan.docx", 200, False),
+        ("demo_phoi_khang_nghi_truc_quan.docx", 200, True),
         ("demo_phoi_thong_bao_truc_quan.docx", 200, True),
     ]
     ascii_tag_re = re.compile(r"^\{\{[A-Z0-9_]+\}\}$")
@@ -209,6 +209,13 @@ def check_5_templates_integrity():
             if bad_tags:
                 err(f"Phôi {fn} có placeholder chứa ký tự có dấu/không chuẩn ASCII: {bad_tags}")
                 local_errs += 1
+            if fn in ("base_thong_bao_tld_tandtc.docx", "demo_phoi_thong_bao_truc_quan.docx"):
+                if "w:smartTag" in xml:
+                    err(f"Phôi {fn} vẫn còn thẻ rác XML <w:smartTag>!")
+                    local_errs += 1
+                if "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM" not in plain:
+                    err(f"Phôi {fn} thiếu Quốc hiệu chuẩn 'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM'!")
+                    local_errs += 1
             if fn == "base_thong_bao_tld_tandtc.docx":
                 tb_tags = set(tags)
 

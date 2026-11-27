@@ -32,6 +32,37 @@ def _escape_md_cell(val):
     return str(val or "").replace("\r", "").replace("\n", " ").replace("|", "\\|").strip()
 
 
+def _extract_para_text(p_el):
+    """
+    Trích xuất 100% văn bản trong đoạn <w:p>, bao gồm cả chữ nằm trong <w:smartTag>,
+    <w:hyperlink>, <w:ins>, nhưng loại trừ <w:txbxContent> (đọc riêng) và <w:delText>.
+    Khắc phục triệt để hạn chế của python-docx `p.text` vốn bỏ sót chữ trong SmartTag Word cũ.
+    """
+    from docx.oxml.ns import qn
+
+    parts = []
+    skip_tags = {qn("w:txbxContent"), qn("w:del"), qn("w:delText"), qn("w:instrText")}
+
+    def _walk(node):
+        tag = node.tag
+        if tag in skip_tags:
+            return
+        if tag == qn("w:t") and node.text:
+            parts.append(node.text)
+            return
+        if tag == qn("w:tab"):
+            parts.append("\t")
+            return
+        if tag in (qn("w:br"), qn("w:cr")):
+            parts.append("\n")
+            return
+        for child in node:
+            _walk(child)
+
+    _walk(p_el)
+    return "".join(parts).strip()
+
+
 def _extract_table_markdown(tbl, depth=0):
     """Trích xuất bảng Word sang Markdown, chống lặp ô gộp ngang và hỗ trợ bảng lồng."""
     lines = ["\n[BẢNG BIỂU]" if depth == 0 else "\n[BẢNG LỒNG]"]
@@ -46,7 +77,7 @@ def _extract_table_markdown(tbl, depth=0):
             if tc in seen_tcs:
                 continue
             seen_tcs.add(tc)
-            cell_paras = [p.text.strip() for p in cell.paragraphs if p.text.strip()]
+            cell_paras = [t for t in (_extract_para_text(p._p) for p in cell.paragraphs) if t]
             row_vals.append(_escape_md_cell(" ".join(cell_paras)))
             for ntbl in cell.tables:
                 nested_blocks.append(_extract_table_markdown(ntbl, depth=depth + 1))
@@ -109,8 +140,7 @@ def read_docx(file_path):
     for element in doc.element.body:
         tag = element.tag.split("}")[-1] if "}" in element.tag else element.tag
         if tag == "p":
-            p = docx.text.paragraph.Paragraph(element, doc)
-            text = p.text.strip()
+            text = _extract_para_text(element)
             if text:
                 output.append(text)
             for tb_line in _extract_textbox_lines(element):

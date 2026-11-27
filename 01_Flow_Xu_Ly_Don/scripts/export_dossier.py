@@ -231,6 +231,9 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         d3 = noi_dung_custom[2] if len(noi_dung_custom) > 2 else "[CẦN SOẠN ĐOẠN 3: LẬP LUẬN CỤ THỂ BÁC TỪNG LÝ DO TRONG ĐƠN]"
         d4 = noi_dung_custom[3] if len(noi_dung_custom) > 3 else "[CẦN SOẠN ĐOẠN 4: KẾT LUẬN KHÔNG CÓ CĂN CỨ KHÁNG NGHỊ & THÔNG BÁO]"
 
+    da_rut_hs = meta.get("da_rut_ho_so", True)
+    ghi_chu_hs_tinh = " (kèm hồ sơ vụ án)" if da_rut_hs else ""
+
     replacements = {
         "{{SO_THONG_BAO}}": meta.get("so_thong_bao", "        "),
         "{{NGAY}}": meta.get("ngay") or meta.get("ngay_trinh") or "      ",
@@ -245,6 +248,7 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         "{{DOAN_4_THONG_BAO_KET_LUAN}}": d4,
         "{{VU_VKSNDTC}}": meta.get("vu_vksndtc", "Vụ 9 - VKSNDTC"),
         "{{TOA_AN_TINH}}": meta.get("toa_an_tinh", toa_an),
+        "{{GHI_CHU_HO_SO_TINH}}": ghi_chu_hs_tinh,
         "{{TOA_AN_HUYEN}}": meta.get("toa_an_huyen", meta.get("toa_an_st", "TAND khu vực có thẩm quyền")),
         "{{CO_QUAN_THADS}}": meta.get("co_quan_thads", "Cơ quan Thi hành án dân sự có thẩm quyền"),
         "{{TEN_THAM_PHAN}}": meta.get("ho_ten_tham_phan") or "[CẦN ĐIỀN TÊN THẨM PHÁN]",

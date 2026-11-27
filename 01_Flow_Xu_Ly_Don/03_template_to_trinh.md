@@ -4,8 +4,8 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 > 🔴 **QUY TẮC BẮT BUỘC (MANDATORY ENGINE):**
 > - Khi xuất Tờ trình `.docx` ở Bước 6 (lưu vào [`03_Ket_qua_Xu_ly/`](../03_Ket_qua_Xu_ly/) theo thư mục con từng vụ án `<Số>_Vu_<ten_vu>/`), hệ thống hỗ trợ 2 chế độ:
->   1. **Chế độ Phôi Mẫu Trực Quan (Khuyên dùng):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu vào [`demo_phoi_to_trinh_truc_quan.docx`](templates/demo_phoi_to_trinh_truc_quan.docx). Thẩm tra viên có thể tự do mở file Word này lên chỉnh sửa kiểu dáng, font chữ, thêm bớt mục bằng chuột mà không cần sửa code.
->   2. **Chế độ Exporter Tự Động:** Sử dụng script [`export_to_trinh.py`](scripts/export_to_trinh.py) nạp phôi XML gốc [`base_to_trinh_tandtc.docx`](templates/base_to_trinh_tandtc.docx) và tự động dựng bảng biểu.
+>   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (gọi [`export_to_trinh.py`](scripts/export_to_trinh.py)) nạp phôi XML gốc [`base_to_trinh_tandtc.docx`](templates/base_to_trinh_tandtc.docx), tự động dựng bảng đương sự, kiểm tra nhất quán và bảo toàn 100% VML.
+>   2. **Chế độ Phôi Mẫu Trực Quan (Tùy chọn):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu phẳng vào [`demo_phoi_to_trinh_truc_quan.docx`](templates/demo_phoi_to_trinh_truc_quan.docx) khi muốn tự tùy biến bố cục bằng Microsoft Word.
 > - **TUYỆT ĐỐI NGHIÊM CẤM** dựng chay từ trang Word trống hoặc dùng PowerShell COM scripting.
 
 ---

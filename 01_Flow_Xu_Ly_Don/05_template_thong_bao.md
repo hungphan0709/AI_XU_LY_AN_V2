@@ -4,8 +4,8 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 > 🔴 **QUY TẮC BẮT BUỘC (MANDATORY ENGINE):**
 > - Khi xuất Thông báo giải quyết đơn `.docx` ở Bước 6 (lưu vào [`03_Ket_qua_Xu_ly/`](../03_Ket_qua_Xu_ly/) theo thư mục con từng vụ án `<Số>_Vu_<ten_vu>/`), hệ thống hỗ trợ 2 chế độ:
->   1. **Chế độ Phôi Mẫu Trực Quan (Visual Template):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu vào [`demo_phoi_thong_bao_truc_quan.docx`](templates/demo_phoi_thong_bao_truc_quan.docx). Thẩm tra viên có thể tự do mở file Word này lên chỉnh sửa kiểu dáng, font chữ, thêm bớt mục bằng chuột mà không cần sửa code.
->   2. **Chế độ Exporter Tự Động Siêu Tốc:** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (lựa chọn **Option 4** hoặc **Option 6**) nạp phôi gốc [`base_thong_bao_tld_tandtc.docx`](templates/base_thong_bao_tld_tandtc.docx) để rót dữ liệu trong `< 0.2 giây`.
+>   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (`--option thong_bao`, `bo_tra_loi_don` hoặc `da_phuong_an`) nạp phôi gốc [`base_thong_bao_tld_tandtc.docx`](templates/base_thong_bao_tld_tandtc.docx) để rót dữ liệu trong `< 0.2 giây`.
+>   2. **Chế độ Phôi Mẫu Trực Quan (Tùy chọn):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu phẳng vào [`demo_phoi_thong_bao_truc_quan.docx`](templates/demo_phoi_thong_bao_truc_quan.docx).
 > - **TUYỆT ĐỐI NGHIÊM CẤM** dựng chay từ trang Word trống hoặc dùng PowerShell COM scripting.
 
 ---
@@ -76,7 +76,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
       - `- Đ/c Chánh án TANDTC (để b/c);`
       - `- Đ/c PCA TANDTC phụ trách (để b/c);`
       - `- {{VU_VKSNDTC}} (để biết);`
-      - `- {{TOA_AN_TINH}} (kèm hồ sơ vụ án);`
+      - `- {{TOA_AN_TINH}}{{GHI_CHU_HO_SO_TINH}};` *(tự điền ` (kèm hồ sơ vụ án)` khi `metadata.da_rut_ho_so` là `true`, bỏ trống khi trả lời đơn không rút hồ sơ)*
       - `- {{TOA_AN_HUYEN}};`
       - `- {{CO_QUAN_THADS}};`
       - `- Lưu: VP, Thẩm phán TANDTC {{TEN_THAM_PHAN}}, {{VU_GDKT}} (03 bản).`
