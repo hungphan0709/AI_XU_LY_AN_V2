@@ -5,14 +5,17 @@ fast_reader.py - Bộ công cụ đọc & trích xuất siêu tốc cho mọi đ
 - Excel (.xlsx): Trích xuất các sheet (có kiểm tra tên sheet & giới hạn --max-rows).
 - PDF có text layer & Hybrid PDF: Trích xuất text siêu tốc, tự động cảnh báo từng trang scan ảnh
   ẩn bên trong PDF gộp (Hybrid PDF) để không bỏ sót chứng cứ viết tay/scan.
-- PDF Scan (ảnh): Ghép trang giữ đúng tỷ lệ (hỗ trợ trộn khổ dọc A4 + sơ đồ ngang A3),
-  lưu cache chống đè tên bằng hash đường dẫn, có cờ --clean-cache.
+- PDF Scan (ảnh): Xuất ảnh màu JPEG chất lượng cao (Q85, nhẹ hơn PNG 5-8 lần, giữ nguyên dấu đỏ/sơ đồ),
+  hỗ trợ tùy chọn --format png --dpi 200 cho trang chữ siêu nhỏ, tái sử dụng cache theo mtime+thông số,
+  và render đa luồng an toàn (mỗi luồng mở handle PyMuPDF độc lập).
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import os
 import shutil
 import sys
+import threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths_config as cfg
@@ -201,10 +204,49 @@ def _compress_page_numbers(one_indexed_pages):
     return ",".join(ranges)
 
 
+def _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, grayscale):
+    """Render 1 trang hoặc ghép nhiều trang giữ đúng tỷ lệ vào 1 file ảnh (JPG/PNG)."""
+    import pymupdf
+
+    cs = pymupdf.csGRAY if grayscale else pymupdf.csRGB
+    if len(chunk) > 1:
+        widths = [doc[pno].rect.width for pno in chunk]
+        heights = [doc[pno].rect.height for pno in chunk]
+        total_w = sum(widths)
+        max_h = max(heights)
+
+        comb_doc = pymupdf.open()
+        try:
+            comb_page = comb_doc.new_page(width=total_w, height=max_h)
+            x_cursor = 0.0
+            for pno, pw, ph in zip(chunk, widths, heights):
+                target_rect = pymupdf.Rect(x_cursor, 0, x_cursor + pw, ph)
+                comb_page.show_pdf_page(target_rect, doc, pno)
+                x_cursor += pw
+            pix = comb_page.get_pixmap(dpi=dpi, colorspace=cs, alpha=False)
+        finally:
+            comb_doc.close()
+    else:
+        pix = doc[chunk[0]].get_pixmap(dpi=dpi, colorspace=cs, alpha=False)
+
+    if img_format == "jpg":
+        pix.save(out_file, jpg_quality=quality)
+    else:
+        pix.save(out_file)
+
+
 def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False,
-             stitch=2, dpi=135, out_dir=None):
-    import fitz  # pymupdf
-    doc = fitz.open(file_path)
+             stitch=2, dpi=135, out_dir=None, img_format="jpg", quality=85,
+             grayscale=False, workers=None, force=False):
+    import pymupdf
+
+    img_format = (img_format or "jpg").strip().lower()
+    if img_format not in ("jpg", "png"):
+        img_format = "jpg"
+    quality = max(50, min(95, int(quality or 85)))
+    stitch = max(1, int(stitch or 2))
+
+    doc = pymupdf.open(file_path)
     try:
         total_pages = len(doc)
         if total_pages == 0:
@@ -276,55 +318,91 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
                 )
             return "\n".join(output)
 
-        # Render ảnh vào .temp/rendered_cache/<safe_name>_<hash8>/ (chống đè tên tuyệt đối)
+        # Render ảnh vào .temp/rendered_cache/<safe_name>_<hash8>/ (hash gồm đường dẫn + size + mtime chống cache cũ)
         if not out_dir:
             base_name = os.path.splitext(os.path.basename(file_path))[0].strip()
             safe_name = du.slugify_vn(base_name)[:32] or "pdf_pages"
-            path_hash = hashlib.md5(os.path.abspath(file_path).lower().encode("utf-8")).hexdigest()[:8]
+            st = os.stat(file_path)
+            sig = f"{os.path.abspath(file_path).lower()}|{st.st_size}|{st.st_mtime_ns}"
+            path_hash = hashlib.md5(sig.encode("utf-8")).hexdigest()[:8]
             out_dir = os.path.join(DEFAULT_CACHE_ROOT, f"{safe_name}_{path_hash}")
         os.makedirs(out_dir, exist_ok=True)
 
         output.append(f"- Thư mục ảnh   : {out_dir}")
-        rendered_files = []
 
-        if stitch > 1:
-            i = 0
-            while i < len(target_pages):
-                chunk = target_pages[i:i + stitch]
-                widths = [doc[pno].rect.width for pno in chunk]
-                heights = [doc[pno].rect.height for pno in chunk]
-                total_w = sum(widths)
-                max_h = max(heights)
+        # Chia nhóm trang & lập danh sách tác vụ (kèm tên file mã hóa tham số render)
+        suffix_parts = [f"d{dpi}"]
+        if img_format == "jpg":
+            suffix_parts.append(f"q{quality}")
+        if grayscale:
+            suffix_parts.append("gray")
+        param_tag = "_".join(suffix_parts)
 
-                comb_doc = fitz.open()
+        jobs = []
+        for idx in range(0, len(target_pages), stitch):
+            chunk = target_pages[idx:idx + stitch]
+            page_labels = [str(pno + 1) for pno in chunk]
+            if len(chunk) > 1:
+                fname = f"pages_{'_'.join(page_labels)}_{param_tag}.{img_format}"
+                label = f"Trang {', '.join(page_labels)}"
+            else:
+                fname = f"page_{chunk[0] + 1:03d}_{param_tag}.{img_format}"
+                label = f"Trang {chunk[0] + 1}"
+            out_file = os.path.join(out_dir, fname)
+            is_cached = (not force) and os.path.exists(out_file) and os.path.getsize(out_file) > 0
+            jobs.append((chunk, out_file, label, is_cached))
+
+        pending = [j for j in jobs if not j[3]]
+        cached_count = len(jobs) - len(pending)
+
+        if pending:
+            if workers is not None:
+                max_workers = max(1, min(int(workers), len(pending)))
+            elif len(pending) >= 12:
+                max_workers = min(4, max(2, os.cpu_count() or 2))
+            else:
+                max_workers = 1
+
+            if max_workers == 1:
+                for chunk, out_file, _label, _cached in pending:
+                    _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, grayscale)
+            else:
+                # Mỗi luồng giữ 01 handle pymupdf.Document độc lập (đảm bảo thread-safe 100%)
+                tls = threading.local()
+                opened_docs = []
+                lock = threading.Lock()
+
+                def _worker(job):
+                    chunk, out_file, _label, _cached = job
+                    w_doc = getattr(tls, "doc", None)
+                    if w_doc is None:
+                        w_doc = pymupdf.open(file_path)
+                        tls.doc = w_doc
+                        with lock:
+                            opened_docs.append(w_doc)
+                    _render_single_chunk(w_doc, chunk, out_file, dpi, img_format, quality, grayscale)
+
                 try:
-                    comb_page = comb_doc.new_page(width=total_w, height=max_h)
-                    page_labels = []
-                    x_cursor = 0.0
-                    for pno, pw, ph in zip(chunk, widths, heights):
-                        target_rect = fitz.Rect(x_cursor, 0, x_cursor + pw, ph)
-                        comb_page.show_pdf_page(target_rect, doc, pno)
-                        x_cursor += pw
-                        page_labels.append(str(pno + 1))
-
-                    pix = comb_page.get_pixmap(dpi=dpi)
-                    tag_name = "_".join(page_labels)
-                    out_file = os.path.join(out_dir, f"pages_{tag_name}.png")
-                    pix.save(out_file)
-                    rendered_files.append((out_file, f"Trang {', '.join(page_labels)}"))
+                    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+                        list(pool.map(_worker, pending))
                 finally:
-                    comb_doc.close()
-                i += stitch
-        else:
-            for pno in target_pages:
-                pix = doc[pno].get_pixmap(dpi=dpi)
-                out_file = os.path.join(out_dir, f"page_{pno + 1:03d}.png")
-                pix.save(out_file)
-                rendered_files.append((out_file, f"Trang {pno + 1}"))
+                    for w_doc in opened_docs:
+                        try:
+                            w_doc.close()
+                        except Exception:
+                            pass
 
-        output.append(f"\n[THÀNH CÔNG] Đã render {len(rendered_files)} file ảnh tối ưu (DPI={dpi}, Ghép {stitch} trang/ảnh):")
-        for fpath, label in rendered_files:
-            output.append(f"  + {label}: {fpath}")
+        total_bytes = sum(os.path.getsize(j[1]) for j in jobs if os.path.exists(j[1]))
+        fmt_desc = f"{img_format.upper()}" + (f" Q{quality}" if img_format == "jpg" else "") + (" xám" if grayscale else " màu")
+        cache_note = f", tái sử dụng cache {cached_count}/{len(jobs)}" if cached_count else ""
+        output.append(
+            f"\n[THÀNH CÔNG] {len(jobs)} file ảnh tối ưu ({fmt_desc}, DPI={dpi}, Ghép {stitch} trang/ảnh, "
+            f"tổng {total_bytes / 1024:.0f} KB{cache_note}):"
+        )
+        for _chunk, fpath, label, is_cached in jobs:
+            sz_kb = os.path.getsize(fpath) / 1024 if os.path.exists(fpath) else 0
+            tag = " [cache]" if is_cached else ""
+            output.append(f"  + {label} ({sz_kb:.0f} KB{tag}): {fpath}")
 
         output.append("\n[GỢI Ý ĐỌC CHO AI AGENT]: Hãy gọi lệnh đọc các file ảnh trên ĐỒNG THỜI trong 1 turn (batch read) để tiết kiệm 80% thời gian!")
         return "\n".join(output)
@@ -349,6 +427,11 @@ def main():
     parser.add_argument("--render", "-r", action="store_true", help="Ép render ảnh cho PDF")
     parser.add_argument("--stitch", type=int, default=2, help="Số trang ghép vào 1 ảnh (mặc định 2)")
     parser.add_argument("--dpi", type=int, default=135, help="Độ phân giải DPI tối ưu (mặc định 135)")
+    parser.add_argument("--format", choices=["jpg", "png"], default="jpg", help="Định dạng ảnh render (mặc định jpg chất lượng cao; dùng png cho sơ đồ chữ siêu nhỏ)")
+    parser.add_argument("--quality", type=int, default=85, help="Chất lượng nén JPEG từ 50-95 (mặc định 85)")
+    parser.add_argument("--grayscale", action="store_true", help="Chuyển ảnh sang thang xám (mặc định giữ nguyên ảnh màu RGB)")
+    parser.add_argument("--workers", type=int, default=None, help="Số luồng render song song (mặc định tự tối ưu theo CPU, tối đa 4)")
+    parser.add_argument("--force", action="store_true", help="Ép render lại kể cả khi đã có file trong cache")
     parser.add_argument("--out-dir", "-o", help="Thư mục lưu ảnh render")
     parser.add_argument("--sheet", help="Tên sheet Excel cần đọc")
     parser.add_argument("--max-rows", type=int, default=500, help="Số dòng tối đa mỗi sheet Excel (mặc định 500)")
@@ -395,6 +478,11 @@ def main():
             stitch=args.stitch,
             dpi=args.dpi,
             out_dir=args.out_dir,
+            img_format=args.format,
+            quality=args.quality,
+            grayscale=args.grayscale,
+            workers=args.workers,
+            force=args.force,
         ))
     else:
         print(f"[INFO] Định dạng {ext} — nếu là file ảnh, hãy mở trực tiếp bằng công cụ đọc ảnh (read_file).")
