@@ -174,11 +174,20 @@ def populate_split_table(doc, meta, duong_su):
     tkv_cell = nested_tbl.cell(0, 0)
     clear_cell_paragraphs(tkv_cell)
 
-    ho_ten_tkv = meta.get("ho_ten_tkv") or "[CẦN ĐIỀN TÊN TKV]"
+    ho_ten_tkv = meta.get("ho_ten_tkv") or "[CẦN ĐIỀN TÊN CÁN BỘ]"
+    chuc_danh_cb = (meta.get("chuc_danh_ky_tkv") or "Thư ký viên").strip()
+    nhan_vt_cb = (meta.get("nhan_viet_tat_can_bo") or "").strip()
+    if not nhan_vt_cb:
+        if "thẩm tra" in chuc_danh_cb.lower():
+            nhan_vt_cb = "TTV"
+        elif "thư ký" in chuc_danh_cb.lower():
+            nhan_vt_cb = "TKV"
+        else:
+            nhan_vt_cb = chuc_danh_cb
     cd_tp = meta.get("chuc_danh_tham_phan") or "Thẩm phán TANDTC"
     ht_tp = meta.get("ho_ten_tham_phan") or "[CẦN ĐIỀN TÊN THẨM PHÁN]"
     tkv_lines = [
-        f"- TKV: {ho_ten_tkv}",
+        f"- {nhan_vt_cb}: {ho_ten_tkv}",
         f"- {cd_tp}: {ht_tp}",
         f"- Ngày báo cáo VT: {meta.get('ngay_bao_cao_vt', '')}".rstrip(),
         f"- Ngày báo cáo PCA: {meta.get('ngay_bao_cao_pca', '')}".rstrip(),
@@ -390,20 +399,21 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
         elif isinstance(item, dict):
             add_body_para(doc, item.get("text", ""), size_pt=14, bold=item.get("bold", False), italic=item.get("italic", False))
 
+    chuc_danh_cb = (meta.get("chuc_danh_ky_tkv") or "Thư ký viên").strip()
     de_xuat_chot = m4.get("de_xuat_chot", "")
     if de_xuat_chot:
         add_rich_para(
             doc,
-            [("Thư ký viên đề xuất", 14, True, False), (f": {de_xuat_chot}", 14, False, False)],
+            [(f"{chuc_danh_cb} đề xuất", 14, True, False), (f": {de_xuat_chot}", 14, False, False)],
             after_pt=0 if not m4.get("kinh_trinh") else 6
         )
     if m4.get("kinh_trinh"):
         add_body_para(doc, m4["kinh_trinh"], size_pt=14, after_pt=0)
 
-    ho_ten_tkv = meta.get("ho_ten_tkv") or "[CẦN ĐIỀN TÊN TKV]"
+    ho_ten_tkv = meta.get("ho_ten_tkv") or "[CẦN ĐIỀN TÊN CÁN BỘ]"
     cd_tp = meta.get("chuc_danh_tham_phan") or "Thẩm phán TANDTC"
     ht_tp = meta.get("ho_ten_tham_phan") or "[CẦN ĐIỀN TÊN THẨM PHÁN]"
-    add_signature_table(doc, ho_ten_tkv, chuc_danh_ky=meta.get("chuc_danh_ky_tkv", "Thư ký viên"))
+    add_signature_table(doc, ho_ten_tkv, chuc_danh_ky=chuc_danh_cb)
 
     nam_y_kien = meta.get("nam_trinh") or "2026"
     tieu_de_tp = f"2. Ý kiến của {cd_tp} {ht_tp} ngày      /     /{nam_y_kien}:"

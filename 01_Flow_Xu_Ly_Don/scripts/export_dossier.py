@@ -175,7 +175,9 @@ def update_output_readme():
         full = os.path.join(OUTPUT_ROOT_DIR, entry)
         if not os.path.isdir(full) or entry.startswith(".__"):
             continue
-        cnt = sum(1 for f in os.listdir(full) if os.path.isfile(os.path.join(full, f)))
+        cnt = 0
+        for _r, _ds, _fs in os.walk(full):
+            cnt += sum(1 for f in _fs if not f.startswith("~$") and f.lower().endswith(".docx"))
         m = re.match(r"^(\d+)_(.+)$", entry)
         stt = m.group(1) if m else "--"
         base = m.group(2) if m else entry
@@ -219,14 +221,15 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
     loai_ba = meta.get("loai_ban_an_pt", "dân sự phúc thẩm")
     thu_tuc = meta.get("thu_tuc", "GIÁM ĐỐC THẨM").upper()
 
-    noi_dung_custom = norm.get("noi_dung_thong_bao", [])
-    if noi_dung_custom and len(noi_dung_custom) >= 4:
+    noi_dung_custom = [str(x).strip() for x in (norm.get("noi_dung_thong_bao") or []) if str(x).strip()]
+    if len(noi_dung_custom) >= 4:
         d1, d2, d3, d4 = noi_dung_custom[0], noi_dung_custom[1], noi_dung_custom[2], noi_dung_custom[3]
     else:
-        d1 = f"Tòa án nhân dân tối cao nhận được đơn của ông/bà đề nghị xem xét theo thủ tục {thu_tuc.lower()} đối với Bản án {loai_ba} số {so_ba} ngày {ngay_ba} của {toa_an}."
-        d2 = "Sau khi nghiên cứu đơn đề nghị và các tài liệu có trong hồ sơ vụ án, Tòa án nhân dân tối cao nhận thấy các tình tiết khách quan và tài liệu chứng cứ trong hồ sơ vụ án đã được Tòa án cấp sơ thẩm và phúc thẩm thu thập, đánh giá đầy đủ, khách quan theo đúng quy định của pháp luật."
-        d3 = f"Các phán quyết của Bản án {loai_ba} số {so_ba} ngày {ngay_ba} của {toa_an} là có căn cứ pháp luật. Nội dung đơn khiếu nại của đương sự không có căn cứ để chấp nhận."
-        d4 = f"Vì vậy, không có căn cứ kháng nghị theo thủ tục {thu_tuc.lower()} đối với Bản án {loai_ba} số {so_ba} nêu trên.\nTòa án nhân dân tối cao thông báo để ông/bà biết."
+        # CẤM tự điền văn mẫu chung chung (chống bịa đặt); chỉ giữ placeholder khi chạy allow_draft=True
+        d1 = noi_dung_custom[0] if len(noi_dung_custom) > 0 else "[CẦN SOẠN ĐOẠN 1: TIẾP NHẬN ĐƠN & BẢN ÁN BỊ KHIẾU NẠI]"
+        d2 = noi_dung_custom[1] if len(noi_dung_custom) > 1 else "[CẦN SOẠN ĐOẠN 2: TÓM TẮT TÌNH TIẾT CỐT LÕI VỤ ÁN THEO HỒ SƠ]"
+        d3 = noi_dung_custom[2] if len(noi_dung_custom) > 2 else "[CẦN SOẠN ĐOẠN 3: LẬP LUẬN CỤ THỂ BÁC TỪNG LÝ DO TRONG ĐƠN]"
+        d4 = noi_dung_custom[3] if len(noi_dung_custom) > 3 else "[CẦN SOẠN ĐOẠN 4: KẾT LUẬN KHÔNG CÓ CĂN CỨ KHÁNG NGHỊ & THÔNG BÁO]"
 
     replacements = {
         "{{SO_THONG_BAO}}": meta.get("so_thong_bao", "        "),
@@ -487,11 +490,132 @@ def _verify_cross_document_consistency(exported_paths, norm_data):
                 print(f"[WARN] Đối chiếu chéo: {os.path.basename(path)} không thấy {label} ('{val_s}').")
 
 
+OPTION_ALIASES = {
+    "1": "to_trinh",
+    "to_trinh": "to_trinh",
+    "2": "khang_nghi",
+    "khang_nghi": "khang_nghi",
+    "3": "bo_khang_nghi",
+    "bo_khang_nghi": "bo_khang_nghi",
+    "4": "thong_bao",
+    "thong_bao": "thong_bao",
+    "5": "bo_tra_loi_don",
+    "bo_tra_loi_don": "bo_tra_loi_don",
+    "6": "da_phuong_an",
+    "all": "da_phuong_an",
+    "ca_hai_phuong_an": "da_phuong_an",
+    "da_phuong_an": "da_phuong_an",
+    "da_phuong_an_to_trinh": "da_phuong_an_to_trinh",
+    "7": "trung_gian",
+    "trung_gian": "trung_gian",
+    "8": "bao_cao_6_buoc",
+    "bao_cao_6_buoc": "bao_cao_6_buoc",
+}
+
+
+def _resolve_multi_option_list(data):
+    """Trả về danh sách các phương án xử lý (2, 3, 4... phương án) để tách thư mục con rõ ràng."""
+    pa_list = data.get("phuong_an_list") or []
+    if pa_list:
+        return pa_list
+
+    synthesized = []
+    if data.get("xet_thay") or data.get("quyet_dinh") or (data.get("muc_4_de_xuat") or {}).get("noi_dung_phan_tich"):
+        synthesized.append({"ma": "A", "ten": "Khang_nghi", "loai": "khang_nghi"})
+    if data.get("noi_dung_thong_bao"):
+        synthesized.append({"ma": "B", "ten": "Tra_loi_don", "loai": "tra_loi_don"})
+    if data.get("van_ban_trung_gian"):
+        synthesized.append({"ma": "C", "ten": "Trung_gian", "loai": "trung_gian"})
+    return synthesized
+
+
+def export_multi_options(data, case_dir, case_slug, only_to_trinh=False, dry_run=False, allow_draft=False):
+    """
+    Xuất song song nhiều phương án (2, 3, 4... phương án bất kỳ theo lựa chọn ở Bước 5).
+    Mỗi phương án được tách riêng 01 thư mục con `Phuong_an_<Ma>_<Ten>/` để không bao giờ đè hoặc lẫn file.
+    """
+    pa_list = _resolve_multi_option_list(data)
+    if not pa_list:
+        raise ValueError(
+            "Chế độ đa phương án yêu cầu khai báo danh sách `phuong_an_list` (hoặc dữ liệu cụ thể từng phương án)."
+        )
+
+    exported = []
+    for idx, pa in enumerate(pa_list, 1):
+        ma = du.slugify_vn(str(pa.get("ma") or chr(64 + idx))) or str(idx)
+        loai = (pa.get("loai") or "khang_nghi").strip().lower()
+        default_ten = {
+            "khang_nghi": "Khang_nghi",
+            "tra_loi_don": "Tra_loi_don",
+            "trung_gian": "Trung_gian",
+        }.get(loai, f"Phuong_an_{ma}")
+        ten_slug = du.slugify_vn(str(pa.get("ten") or default_ten)) or default_ten
+        pa_folder = f"Phuong_an_{ma}_{ten_slug}"
+        pa_dir = os.path.join(case_dir, pa_folder)
+        if not dry_run:
+            os.makedirs(pa_dir, exist_ok=True)
+
+        pa_data = ps.build_option_payload(data, pa)
+        print(f"  >> Đang xử lý {pa_folder} (loại: {loai})...")
+
+        if loai == "khang_nghi":
+            f_tt = os.path.join(pa_dir, f"To_trinh_{ma}_{case_slug}.docx")
+            export_to_trinh.build_to_trinh(pa_data, f_tt, dry_run=dry_run, allow_draft=allow_draft)
+            exported.append(f_tt)
+            if not only_to_trinh:
+                f_kn = os.path.join(pa_dir, f"Quyet_dinh_Khang_nghi_{ma}_{case_slug}.docx")
+                kn_data = ps.build_khang_nghi_payload(pa_data)
+                export_khang_nghi.build_khang_nghi(kn_data, f_kn, dry_run=dry_run, allow_draft=allow_draft)
+                exported.append(f_kn)
+
+        elif loai == "tra_loi_don":
+            f_tt = os.path.join(pa_dir, f"To_trinh_{ma}_{case_slug}.docx")
+            export_to_trinh.build_to_trinh(pa_data, f_tt, dry_run=dry_run, allow_draft=allow_draft)
+            exported.append(f_tt)
+            if not only_to_trinh:
+                f_tb = os.path.join(pa_dir, f"Thong_bao_Giai_quyet_don_{ma}_{case_slug}.docx")
+                build_thong_bao(pa_data, f_tb, dry_run=dry_run, allow_draft=allow_draft)
+                exported.append(f_tb)
+
+        elif loai == "trung_gian":
+            loai_vb = du.slugify_vn((pa_data.get("van_ban_trung_gian") or {}).get("loai_van_ban") or "Van_ban_trung_gian")
+            f_vb = os.path.join(pa_dir, f"{loai_vb}_{ma}_{case_slug}.docx")
+            build_van_ban_trung_gian(pa_data, f_vb, dry_run=dry_run, allow_draft=allow_draft)
+            exported.append(f_vb)
+            if pa.get("kem_to_trinh"):
+                f_tt = os.path.join(pa_dir, f"To_trinh_{ma}_{case_slug}.docx")
+                export_to_trinh.build_to_trinh(pa_data, f_tt, dry_run=dry_run, allow_draft=allow_draft)
+                exported.append(f_tt)
+        else:
+            raise ValueError(f"Loại phương án không hợp lệ ('{loai}') ở {pa_folder}. Chỉ hỗ trợ: khang_nghi, tra_loi_don, trung_gian.")
+
+    return exported
+
+
+def _save_case_snapshot(data, case_slug):
+    """Lưu bản sao dữ liệu đã chốt vào .temp/snapshots/ để tái sử dụng nhanh ở Giai đoạn 2 (sau duyệt Tờ trình)."""
+    snap_dir = os.path.join(TEMP_DIR, "snapshots")
+    os.makedirs(snap_dir, exist_ok=True)
+    snap_path = os.path.join(snap_dir, f"{case_slug}.json")
+    with open(snap_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    return snap_path
+
+
 def main():
     parser = argparse.ArgumentParser(description="Động cơ xuất hồ sơ văn bản toàn diện (All-in-One Judicial Exporter)")
     parser.add_argument("--payload", required=True, help="Đường dẫn file JSON chứa dữ liệu vụ án")
-    parser.add_argument("--option", required=True, choices=["1", "2", "3", "4", "5", "6", "7", "all"], help="Lựa chọn loại văn bản (1-7 hoặc all)")
+    parser.add_argument(
+        "--option",
+        required=True,
+        choices=sorted(OPTION_ALIASES.keys()),
+        help=(
+            "Chế độ xuất văn bản: to_trinh(1), khang_nghi(2), bo_khang_nghi(3), thong_bao(4), "
+            "bo_tra_loi_don(5), da_phuong_an(6/all), da_phuong_an_to_trinh, trung_gian(7), bao_cao_6_buoc(8)"
+        ),
+    )
     parser.add_argument("--case-slug", default="", help="Tên viết tắt vụ việc (dùng đặt tên thư mục con và file)")
+    parser.add_argument("--with-report", action="store_true", help="Xuất kèm Báo cáo toàn diện 6 bước")
     parser.add_argument("--dry-run", action="store_true", help="Chỉ kiểm tra cấu trúc dữ liệu, không ghi file")
     parser.add_argument("--allow-draft", action="store_true", help="Cho phép xuất bản nháp khi còn thẻ [CẦN ĐIỀN...]")
     parser.add_argument("--keep-temp", action="store_true", help="Giữ lại file payload tạm sau khi chạy xong")
@@ -531,33 +655,50 @@ def main():
     loai_vbtg = du.slugify_vn((data.get("van_ban_trung_gian") or {}).get("loai_van_ban") or "Van_ban_trung_gian")
     file_vbtg = os.path.join(case_dir, f"{loai_vbtg}_{case_slug}.docx")
 
-    opt = args.option
+    mode = OPTION_ALIASES[args.option]
     exported_files = []
     export_succeeded = False
+    snap_path = None
 
     try:
-        # Option 1: Tờ trình
-        if opt in ("1", "3", "6", "all"):
-            print("[1] Đang xuất Tờ trình Chánh án TANDTC...")
-            export_to_trinh.build_to_trinh(data, file_to_trinh, dry_run=args.dry_run, allow_draft=args.allow_draft)
-            exported_files.append(file_to_trinh)
+        if mode in ("da_phuong_an", "da_phuong_an_to_trinh") or (
+            mode == "to_trinh" and len(data.get("phuong_an_list") or []) >= 2
+        ):
+            only_tt = (mode in ("da_phuong_an_to_trinh", "to_trinh"))
+            label = "Tờ trình chi tiết từng phương án" if only_tt else "Trọn bộ các phương án đã chọn"
+            print(f"[MULTI] Đang xuất {label}...")
+            exported_files.extend(
+                export_multi_options(
+                    data, case_dir, case_slug,
+                    only_to_trinh=only_tt,
+                    dry_run=args.dry_run,
+                    allow_draft=args.allow_draft,
+                )
+            )
+        else:
+            if mode in ("to_trinh", "bo_khang_nghi", "bo_tra_loi_don"):
+                print("[1] Đang xuất Tờ trình chi tiết...")
+                export_to_trinh.build_to_trinh(data, file_to_trinh, dry_run=args.dry_run, allow_draft=args.allow_draft)
+                exported_files.append(file_to_trinh)
 
-        # Option 2: Quyết định Kháng nghị
-        if opt in ("2", "3", "6", "all"):
-            print("[2] Đang xuất Quyết định Kháng nghị...")
-            kn_data = ps.build_khang_nghi_payload(data)
-            export_khang_nghi.build_khang_nghi(kn_data, file_khang_nghi, dry_run=args.dry_run, allow_draft=args.allow_draft)
-            exported_files.append(file_khang_nghi)
+            if mode in ("khang_nghi", "bo_khang_nghi"):
+                print("[2] Đang xuất Quyết định Kháng nghị...")
+                kn_data = ps.build_khang_nghi_payload(data)
+                export_khang_nghi.build_khang_nghi(kn_data, file_khang_nghi, dry_run=args.dry_run, allow_draft=args.allow_draft)
+                exported_files.append(file_khang_nghi)
 
-        # Option 4: Thông báo trả lời đơn
-        if opt in ("4", "6", "all"):
-            print("[3] Đang xuất Thông báo giải quyết đơn...")
-            build_thong_bao(data, file_thong_bao, dry_run=args.dry_run, allow_draft=args.allow_draft)
-            exported_files.append(file_thong_bao)
+            if mode in ("thong_bao", "bo_tra_loi_don"):
+                print("[3] Đang xuất Thông báo giải quyết đơn (Trả lời đơn)...")
+                build_thong_bao(data, file_thong_bao, dry_run=args.dry_run, allow_draft=args.allow_draft)
+                exported_files.append(file_thong_bao)
 
-        # Option 5: Báo cáo 6 bước
-        if opt in ("5", "6", "all"):
-            print("[4] Đang xuất Báo cáo toàn diện 6 bước...")
+            if mode == "trung_gian":
+                print("[4] Đang xuất Văn bản trung gian / Early Exit...")
+                build_van_ban_trung_gian(data, file_vbtg, dry_run=args.dry_run, allow_draft=args.allow_draft)
+                exported_files.append(file_vbtg)
+
+        if mode == "bao_cao_6_buoc" or args.with_report:
+            print("[R] Đang xuất Báo cáo toàn diện 6 bước...")
             full_md = ps.payload_to_6step_markdown(data)
             export_6step_report.build_doc_from_markdown(
                 full_md,
@@ -570,15 +711,10 @@ def main():
             )
             exported_files.append(file_6step)
 
-        # Option 7: Văn bản trung gian / Early Exit (Phiếu chuyển đơn / Rút hồ sơ / Yêu cầu bổ sung / Báo cáo CQ chuyển đơn)
-        if opt == "7" or (opt in ("6", "all") and data.get("van_ban_trung_gian")):
-            print("[5] Đang xuất Văn bản trung gian / Early Exit...")
-            build_van_ban_trung_gian(data, file_vbtg, dry_run=args.dry_run, allow_draft=args.allow_draft)
-            exported_files.append(file_vbtg)
-
         if not args.dry_run:
             _verify_cross_document_consistency(exported_files, data)
             update_output_readme()
+            snap_path = _save_case_snapshot(data, case_slug)
 
         export_succeeded = True
         mode_label = "DRY-RUN HỢP LỆ" if args.dry_run else "HOÀN TẤT THÀNH CÔNG"
@@ -586,11 +722,18 @@ def main():
         print(f"[{mode_label}] {len(exported_files)} văn bản Word (.docx) tại {case_dir}:")
         for f in exported_files:
             print(f"  - {f}")
+        if snap_path:
+            print(f"[SNAPSHOT] Đã lưu bản sao dữ liệu cho Giai đoạn 2 tại: {snap_path}")
         print("=" * 50)
 
     finally:
-        # CHỈ xóa file payload tạm khi xuất THÀNH CÔNG (giữ nguyên để debug/chạy lại nếu gặp lỗi)
-        if export_succeeded and not args.keep_temp and not args.dry_run and os.path.exists(args.payload):
+        if (
+            export_succeeded
+            and not args.keep_temp
+            and not args.dry_run
+            and os.path.exists(args.payload)
+            and (not snap_path or os.path.abspath(args.payload) != os.path.abspath(snap_path))
+        ):
             try:
                 os.remove(args.payload)
                 print(f"[CLEANUP] Đã xóa an toàn file payload tạm: {args.payload}")

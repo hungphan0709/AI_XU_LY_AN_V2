@@ -83,44 +83,71 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 *(In khối `[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]`).*
 1. **Bảng đánh giá căn cứ & mức độ vi phạm** cho từng vấn đề *(cả 4 trụ cột ngoài đơn & các lý do trong đơn)*: *Vi phạm nghiêm trọng – Kháng nghị GĐT / Tình tiết mới – Kháng nghị TT / Sai sót nhỏ – Không kháng nghị / Không có căn cứ / Cần rút HS – xác minh*.
 2. **Phản biện ngược (Kiểm tra độ bền lập luận — BẮT BUỘC):** Tự nêu lập luận phản biện mạnh nhất chống lại phương án dự kiến để thử độ vững trước **Tổ 05 Thẩm phán** *(đề xuất Kháng nghị → lý lẽ bảo vệ bản án PT & kiểm ngưỡng "vi phạm nghiêm trọng" Đ326 BLTTDS; đề xuất Trả lời đơn → rủi ro sai sót tiềm ẩn dễ bị chất vấn)*.
-3. **Đề xuất Chính thức (điền Mục IV Tờ trình):**
-   - **Mục IV.1 (Ý kiến Thư ký viên):** Gồm rõ 2 lớp *(a) Đánh giá toàn diện bản án 2 cấp (Tố tụng – Chứng cứ – Nội dung)* và *(b) Đối chiếu từng lý do trong đơn*; đủ `(BL ...)` (nếu đã rút HS), điều luật đúng phiên bản, câu chốt rõ:
-     - *TB 383 & 679:* **Trả lời đơn** → **Tờ trình rút gọn** (`che_do_rut_gon: true`, bỏ mục 3–5 Lãnh đạo) + dự thảo Thông báo để Thẩm phán (`TANDTC`/`TAND bậc 3`) duyệt ký trực tiếp *(TTV ký nháy, phát hành trong 03 ngày làm việc, gửi 01 bản Vụ trưởng)*. **Kháng nghị** / vụ phức tạp → **Tờ trình toàn diện** (`che_do_rut_gon: false`) + QĐ Kháng nghị trình **Tổ 05 Thẩm phán**.
-     - *NQ 01/2025:* Hủy án ST giao **TAND khu vực [tên mới]** (CẤM giao TAND huyện cũ); Chánh án TANDTC kháng nghị bản án huyện/khu vực phải đề xuất giao **UBTP TAND cấp tỉnh** *(k3 Đ2)*.
-   - **Mục IV.2 (Dự thảo Ý kiến Thẩm phán):** Soạn sẵn ngắn gọn *(hoặc để trống theo yêu cầu ở Bước 5.5)*.
-4. **Phương án trung gian/khẩn cấp:** Tạm đình chỉ THA, Đề xuất rút hồ sơ, Yêu cầu bổ sung tài liệu, Phiếu chuyển đơn, Báo cáo cơ quan chuyển đơn *(xuất qua Option `7`)*.
-- **🛑 DỪNG (Checkpoint 5):** Chờ User chốt phương án. **CẤM tự xuất file** — chuyển sang Bước 5.5.
+3. **Đề xuất Mục IV Tờ trình (LUÔN CHI TIẾT, RÕ RÀNG, CỤ THỂ, KHÔNG BỊA):**
+   - **Mục IV.1:** Áp dụng cho **MỌI phương án** *(kể cả Trả lời đơn — CẤM cắt xén nội dung)*: đủ 2 lớp *(a) Đánh giá toàn diện bản án 2 cấp (Tố tụng–Chứng cứ–Nội dung–Số học/THA)* & *(b) Đối chiếu từng lý do trong đơn*; đủ `(BL ...)` (nếu đã rút HS), điều luật đúng phiên bản, điểm thiếu ghi `[CẦN KIỂM CHỨNG]`.
+   - *TB 383 & 679:* Chỉ rút gọn tầng nấc duyệt ký khi Trả lời đơn *(Thẩm phán duyệt ký, phát hành 03 ngày làm việc, gửi 01 bản Vụ trưởng)*. Mặc định giữ đủ mục duyệt cuối Tờ trình (`che_do_rut_gon: false`); chỉ ẩn mục 3–5 khi User yêu cầu.
+   - *NQ 01/2025:* Hủy ST giao **TAND khu vực [tên mới]** (CẤM giao huyện cũ); kháng nghị bản án huyện/khu vực giao **UBTP TAND cấp tỉnh** *(k3 Đ2)*.
+   - **Mục IV.2:** Soạn sẵn ngắn gọn *(hoặc để trống theo yêu cầu ở 5.5)*.
+4. **Đề xuất các Phương án xử lý (2, 3, 4... phương án phù hợp vụ án):** Nêu rõ từng phương án khả dĩ *(Kháng nghị các hướng, Trả lời đơn, Trung gian rút HS / xác minh THA / chuyển đơn...)*. **User chọn phương án nào thì đi đúng phương án đó; chọn nhiều phương án (2–4+) thì làm độc lập đủ từng phương án.**
+- **🛑 DỪNG (Checkpoint 5):** Chờ User chốt **01 hoặc nhiều phương án**. **CẤM tự xuất file** — sang Bước 5.5.
 
-### 🔹 Bước 5.5: Bảng Rà Soát Tiếng Việt & Menu Chọn Văn Bản Cần Xuất
+### 🔹 Bước 5.5: Bảng Rà Soát Tiếng Việt & Menu Động Theo Phương Án Đã Chọn
 *(In khối `[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]`).*
-- **CẤM in `JSON`, dấu `{}`, tên biến hay thuật ngữ kỹ thuật (`Payload`, `Metadata`...) ra chat.** Trình bày 100% bằng **Bảng Markdown tiếng Việt**.
-1. **Bảng Rà Soát 6 nhóm:** *(1)* Thông tin đơn, chế độ HS & nguồn chuyển đơn; *(2)* Danh sách đương sự; *(3)* Bản án ST/PT & tình trạng THA; *(4)* Hướng chốt, chế độ Tờ trình (Rút gọn/Toàn diện) & biện pháp kèm theo; *(5)* Trình duyệt, chức danh Thẩm phán (`TANDTC`/`TAND bậc 3`), người ký, Mục IV.2 (`Có`/`Để trống`), nơi nhận; *(6)* Tên file `.docx`/`.xlsx` dự kiến.
+- **CẤM in `JSON`, dấu `{}`, tên biến hay thuật ngữ kỹ thuật ra chat.** Trình bày 100% bằng **Bảng Markdown tiếng Việt**.
+1. **Bảng Rà Soát 6 nhóm:** *(1)* Đơn, chế độ HS & nguồn chuyển; *(2)* Đương sự; *(3)* BA ST/PT & THA; *(4)* Phương án đã chốt ở Bước 5 *(1 hay nhiều)*; *(5)* Chức danh (`Thẩm tra viên`/`Thư ký viên`), Thẩm phán (`TANDTC`/`TAND bậc 3`), người ký, khung duyệt cuối Tờ trình *(Đủ mục 2–5 / Chỉ dừng Mục 2)*, Mục IV.2, nơi nhận; *(6)* File `.docx` dự kiến.
 2. Báo cáo ngắn kết quả tự soát nhất quán (ngày ST/PT, họ tên, số bản án, số học).
-3. **BẮT BUỘC IN NGUYÊN VĂN KHUNG CHỌN SAU:**
-   ```text
-   🛑 CHECKPOINT 5.5 — XIN THẨM TRA VIÊN CHỌN LOẠI VĂN BẢN CẦN XUẤT (lưu chung theo thư mục con vụ án trong 03_Ket_qua_Xu_ly/):
-   1. Tờ trình Chánh án TANDTC (Tờ trình toàn diện hoặc Tờ trình rút gọn theo TB 383/679)
-   2. Quyết định Kháng nghị Giám đốc thẩm / Tái thẩm
-   3. ĐỒNG THỜI CẢ HAI (Tờ trình và Quyết định Kháng nghị)
-   4. Thông báo giải quyết đơn (Mẫu Thẩm phán TANDTC / Thẩm phán TAND bậc 3 duyệt ký theo TB 383/679)
-   5. Báo cáo Toàn diện Nghiên cứu 6 Bước
-   6. Xuất TẤT CẢ các văn bản trên (Bộ hồ sơ đầy đủ bao gồm cả 2 phương án + Báo cáo 6 bước + Thông báo)
-   7. Văn bản trung gian / Early Exit (Phiếu chuyển đơn / Đề xuất rút hồ sơ / Yêu cầu bổ sung tài liệu / Báo cáo cơ quan chuyển đơn)
-
-   👉 Kính mời Thẩm tra viên phản hồi số lựa chọn (Ví dụ: "1", "2", "3", "4", "5", "6" hoặc "7") để hệ thống xuất đúng văn bản theo yêu cầu!
-   ```
-- **🛑 DỪNG (Checkpoint 5.5):** Chờ User chọn rõ số `1–7`. Nếu chỉ gõ `"OK"` chưa nêu số, CẤM xuất — hỏi lại ngay.
+3. **BẮT BUỘC IN ĐÚNG 01 KHUNG MENU PHÙ HỢP PHƯƠNG ÁN ĐÃ CHỐT:**
+   - **01 phương án `KHÁNG NGHỊ`:**
+     ```text
+     🛑 CHECKPOINT 5.5 — CHỌN VĂN BẢN CẦN XUẤT (Phương án: KHÁNG NGHỊ):
+     1. Chỉ Tờ trình chi tiết (đề xuất Kháng nghị — trình duyệt trước)
+     2. Chỉ Quyết định Kháng nghị (khi Tờ trình đã được chấp thuận)
+     3. Trọn bộ Phương án Kháng nghị (Tờ trình chi tiết + Quyết định Kháng nghị)
+     4. Chỉ Báo cáo 6 Bước (có thể ghép: "1+4", "3+4")
+     👉 Mời chọn số (1, 2, 3, 4 hoặc "1+4", "3+4").
+     ```
+   - **01 phương án `TRẢ LỜI ĐƠN`:**
+     ```text
+     🛑 CHECKPOINT 5.5 — CHỌN VĂN BẢN CẦN XUẤT (Phương án: TRẢ LỜI ĐƠN):
+     1. Chỉ Tờ trình chi tiết (đề xuất Trả lời đơn — trình duyệt trước)
+     2. Chỉ Thông báo giải quyết đơn / Trả lời đơn (khi Tờ trình đã được chấp thuận)
+     3. Trọn bộ Phương án Trả lời đơn (Tờ trình chi tiết + Thông báo giải quyết đơn)
+     4. Chỉ Báo cáo 6 Bước (có thể ghép: "1+4", "3+4")
+     👉 Mời chọn số (1, 2, 3, 4 hoặc "1+4", "3+4").
+     ```
+   - **`NHIỀU PHƯƠNG ÁN` (2, 3, 4... phương án):**
+     ```text
+     🛑 CHECKPOINT 5.5 — CHỌN VĂN BẢN CẦN XUẤT (ĐA PHƯƠNG ÁN — tách thư mục con từng phương án):
+     1. Chỉ Tờ trình chi tiết (và/hoặc VB trung gian) cho TỪNG phương án đã chọn
+     2. Trọn bộ cho TẤT CẢ các phương án đã chọn (đủ Tờ trình + QĐ Kháng nghị / Thông báo / VB trung gian)
+     3. Trọn bộ tất cả phương án đã chọn + Báo cáo 6 Bước
+     4. Chỉ Báo cáo 6 Bước (tổng hợp đủ các phương án)
+     👉 Mời chọn số (1, 2, 3 hoặc 4).
+     ```
+   - **`Early Exit` (Bước 2) hoặc 01 phương án `TRUNG GIAN`:**
+     ```text
+     🛑 CHECKPOINT 5.5 — CHỌN VĂN BẢN CẦN XUẤT (VĂN BẢN TRUNG GIAN / EARLY EXIT):
+     1. Văn bản trung gian (Chuyển đơn / Rút hồ sơ / Yêu cầu bổ sung / Báo cáo CQ chuyển đơn)
+     2. Văn bản trung gian + Báo cáo 6 Bước
+     👉 Mời chọn số (1 hoặc 2).
+     ```
+- **🛑 DỪNG (Checkpoint 5.5):** Chờ User chọn rõ số. Nếu chỉ gõ `"OK"`, CẤM xuất — hỏi lại ngay.
 
 ### 🔹 Bước 6: Xuất File Word (.docx) Qua Động Cơ Master (< 3 Giây, 01 Turn)
 *(In khối `[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]`).*
 1. Không đọc lại file demo; CẤM tự viết script Python mới.
-2. Thực thi trong **01 turn** đúng 2 thao tác:
-   - `write_file` lưu dữ liệu ngầm vào `01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json`.
+2. Ánh xạ lựa chọn 5.5 → `--option` của `export_dossier.py`:
+   - *Kháng nghị:* `1`→`to_trinh`, `2`→`khang_nghi`, `3`→`bo_khang_nghi`, `4`→`bao_cao_6_buoc` *(+4 thêm `--with-report`)*.
+   - *Trả lời đơn:* `1`→`to_trinh`, `2`→`thong_bao`, `3`→`bo_tra_loi_don`, `4`→`bao_cao_6_buoc` *(+4 thêm `--with-report`; BẮT BUỘC điền đủ 4 đoạn lập luận cụ thể vào `noi_dung_thong_bao`)*.
+   - *Đa phương án (2–4+):* điền `phuong_an_list` độc lập từng phương án; `1`→`da_phuong_an_to_trinh`, `2`→`da_phuong_an`, `3`→`da_phuong_an --with-report`, `4`→`bao_cao_6_buoc`.
+   - *Trung gian / Early Exit:* `1`→`trung_gian`, `2`→`trung_gian --with-report`.
+3. Thực thi trong **01 turn** đúng 2 thao tác:
+   - `write_file` lưu dữ liệu vào `01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json` *(hoặc tái nạp snapshot `.temp/snapshots/<ten_slug>.json` khi xuất Giai đoạn 2)*.
    - `run_command` gọi duy nhất:
      ```bash
-     python 01_Flow_Xu_Ly_Don/scripts/export_dossier.py --payload "01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json" --option <1|2|3|4|5|6|7> --case-slug "<ten_slug>"
+     python 01_Flow_Xu_Ly_Don/scripts/export_dossier.py --payload "01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json" --option <che_do> --case-slug "<ten_slug>" [--with-report]
      ```
-3. `export_dossier.py` tự kiểm tra file-lock, xếp `01_Vu_<ten_slug>/`, cập nhật mục lục và xóa file tạm. Báo cáo hoàn tất kèm link trực tiếp tới từng file.
+4. `export_dossier.py` kiểm tra file-lock, xếp `01_Vu_<ten_slug>/` *(tách `Phuong_an_*` nếu đa phương án)*, lưu snapshot Giai đoạn 2, cập nhật mục lục và xóa payload tạm. Báo cáo kèm link từng file.
 
 ---
 
@@ -130,7 +157,7 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 - ❌ Đọc lại `demo_*payload.json` ở Bước 6 hoặc xả rác file tạm trong `01_Flow_Xu_Ly_Don/scripts/`.
 - ❌ In JSON / `{}` / tên biến lập trình ra chat ở Bước 5.5.
 - ❌ Đọc mù PDF scan từng trang lẻ qua nhiều turn (phải định vị + `--stitch 2` + Batch Read 1 turn).
-- ❌ Gộp bước, vượt Checkpoint, tự ý `Early Exit`, hoặc xuất file khi User chưa chọn rõ số `1–7` ở Checkpoint 5.5.
+- ❌ Gộp bước, vượt Checkpoint, tự ý `Early Exit`, hoặc xuất file khi User chưa chọn rõ số ở Checkpoint 5.5.
 - ❌ Đọc `02_Ho_so/` trước 1A hoặc đọc lan sang hồ sơ khác ngoài phạm vi chỉ định.
 - ❌ Quên khối `[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]` từ Bước 2 đến Bước 6.
 - ❌ Áp sai mốc hiệu lực luật, nhầm GĐT/Tái thẩm, bỏ sót đánh giá toàn diện 4 trụ cột ngoài đơn ở Bước 4 hoặc phản biện ngược ở Bước 5.

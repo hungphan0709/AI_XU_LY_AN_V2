@@ -89,15 +89,15 @@ flowchart TD
 
 ## PHẦN IV: CẬP NHẬT TRỰC TIẾP VÀO WORKFLOW 6 BƯỚC CỦA HỆ THỐNG AI
 
-Từ nay, hệ thống AI sẽ tự động điều chỉnh hành vi tại các bước theo đúng **Thông báo 383 & 679**:
+Hệ thống AI vận hành kết hợp chặt chẽ giữa **chất lượng phân tích hồ sơ chi tiết (0% bịa đặt)** và **cơ chế rút gọn tầng nấc duyệt ký theo Thông báo 383 & 679**:
 
-1. **Tại Bước 5 (Đề xuất ý kiến):**
-   - Nếu chốt **"Hướng B: Trả lời đơn không có căn cứ kháng nghị"**:
-     $\rightarrow$ AI tự động chuyển sang chế độ **"Tờ trình rút gọn"** và chuẩn bị sẵn cấu trúc **Dự thảo Thông báo trả lời đơn cho Thẩm phán duyệt ký trực tiếp** (loại bỏ yêu cầu duyệt Lãnh đạo Vụ để tiết kiệm thời gian cho Thẩm tra viên).
-   - Nếu chốt **"Hướng A: Kháng nghị giám đốc thẩm / Tái thẩm"**:
-     $\rightarrow$ AI tự động chuyển sang chế độ **"Tờ trình toàn diện"** (đầy đủ bút lục, đối chiếu điều luật, rà soát vi phạm ngoài đơn) phục vụ cho phiên họp **Tổ 05 Thẩm phán** của Phó Chánh án.
+1. **Nguyên tắc soạn Tờ trình tại Bước 5 (áp dụng cho MỌI phương án):**
+   - **Không cắt xén, viết sơ sài nội dung Tờ trình:** Dù đề xuất **Kháng nghị**, **Trả lời đơn (Không kháng nghị)** hay **nhiều phương án song song (2, 3, 4... phương án)**, nội dung Tờ trình vẫn phải phân tích **chi tiết, rõ ràng, cụ thể, bám sát 100% tài liệu trong hồ sơ**, không tự suy diễn/bịa nội dung.
+   - Chế độ rút gọn theo TB 383/679 chỉ áp dụng cho **tầng nấc duyệt ký** (tùy chọn ẩn Mục 3–5 Lãnh đạo ở cuối Tờ trình khi trình trực tiếp Thẩm phán duyệt ký Thông báo trả lời đơn; mặc định giữ đầy đủ mục duyệt trừ khi User yêu cầu).
+   - User chọn phương án nào tại Bước 5 thì hệ thống đi đúng phương án đó; chọn 2, 3 hay 4 phương án cùng lúc thì soạn lập luận độc lập cho từng phương án.
 
-2. **Tại Bước 5.5 & 6 (Xuất văn bản):**
-   - Khi chọn xuất **Tờ trình**: Nếu là Hướng B, xuất Tờ trình rút gọn kèm Thông báo trả lời đơn.
-   - Nếu là Hướng A, xuất Tờ trình toàn diện + Dự thảo Quyết định Kháng nghị.
-   - Luôn ghi đúng chức danh ký nháy và ký duyệt: `THẨM PHÁN TANDTC` hoặc `THẨM PHÁN TAND BẬC 3`.
+2. **Tại Bước 5.5 & 6 (Menu động theo phương án đã chốt & Xuất văn bản):**
+   - **Nhánh Kháng nghị:** Cho phép xuất chỉ `Tờ trình chi tiết` (trình duyệt trước), chỉ `Quyết định Kháng nghị` (khi Tờ trình được chấp thuận), hoặc trọn bộ `Tờ trình + Quyết định Kháng nghị` (+ tùy chọn Báo cáo 6 bước).
+   - **Nhánh Trả lời đơn:** Cho phép xuất chỉ `Tờ trình chi tiết` (trình duyệt trước), chỉ `Thông báo giải quyết đơn` (khi Tờ trình được chấp thuận), hoặc trọn bộ `Tờ trình + Thông báo giải quyết đơn` (+ tùy chọn Báo cáo 6 bước).
+   - **Nhánh Đa phương án (2, 3, 4... phương án):** Tự động tách riêng từng thư mục con `Phuong_an_<Ma>_<Ten>/` bên trong thư mục vụ án để tránh đè hoặc lẫn file; hỗ trợ xuất chỉ Tờ trình từng phương án (để trình chọn hướng trước) hoặc trọn bộ tất cả các phương án đã chọn.
+   - Luôn ghi đúng chức danh cán bộ (`Thẩm tra viên` / `Thư ký viên`) và chức danh ký duyệt (`THẨM PHÁN TANDTC` hoặc `THẨM PHÁN TAND BẬC 3`).

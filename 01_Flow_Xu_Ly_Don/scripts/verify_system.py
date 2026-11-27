@@ -324,14 +324,29 @@ def check_7_dry_run_smoke_tests():
             err(f"Smoke test tương thích chéo Schema thất bại: {e}")
             local_errs += 1
 
-        # 7.4 Thông báo giải quyết đơn + xác minh KHÔNG tự bịa bi_don[0] khi thiếu nguoi_de_nghi
+        # 7.4 Thông báo giải quyết đơn + xác minh Zero Hallucination (chặn thiếu nguoi_de_nghi & chặn thiếu lập luận cụ thể)
+        tb_ok_data = json.loads(json.dumps(tt_data))
+        tb_ok_data["noi_dung_thong_bao"] = [
+            "Tòa án nhân dân tối cao nhận được đơn của ông Lê Điền Phi đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 233/2024/DS-PT ngày 25/3/2024 của Tòa án nhân dân tỉnh Bến Tre.",
+            "Nội dung tranh chấp liên quan đến thửa đất số 110, tờ bản đồ số 15 tại huyện Mỏ Cày Nam, tỉnh Bến Tre.",
+            "Tòa án cấp sơ thẩm và phúc thẩm đã đánh giá đầy đủ chứng cứ theo quy định của pháp luật; lý do trong đơn không có căn cứ chấp nhận.",
+            "Vì vậy, không có căn cứ kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên. Tòa án nhân dân tối cao thông báo để ông được biết.",
+        ]
         try:
-            export_dossier.build_thong_bao(tt_data, "_smoke_tb.docx", dry_run=True)
+            export_dossier.build_thong_bao(tb_ok_data, "_smoke_tb.docx", dry_run=True)
         except Exception as e:
             err(f"Smoke test Thông báo thất bại: {e}")
             local_errs += 1
 
-        no_sender = json.loads(json.dumps(tt_data))
+        # Phải CHẶN khi thiếu noi_dung_thong_bao (cấm tự điền văn mẫu chung chung)
+        try:
+            export_dossier.build_thong_bao(tt_data, "_smoke_tb_no_body.docx", dry_run=True)
+            err("Lỗi Zero Hallucination: Thông báo không chặn khi thiếu noi_dung_thong_bao!")
+            local_errs += 1
+        except ValueError:
+            pass  # Kỳ vọng phải chặn đúng!
+
+        no_sender = json.loads(json.dumps(tb_ok_data))
         no_sender["duong_su"].pop("nguoi_de_nghi", None)
         try:
             export_dossier.build_thong_bao(no_sender, "_smoke_tb_fail.docx", dry_run=True)
@@ -339,6 +354,56 @@ def check_7_dry_run_smoke_tests():
             local_errs += 1
         except ValueError:
             pass  # Kỳ vọng phải chặn đúng!
+
+        # 7.4b Kiểm thử đồng bộ chức danh Thẩm tra viên (- TTV: & Thẩm tra viên đề xuất) & xuất ĐA PHƯƠNG ÁN (3 phương án A/B/C)
+        try:
+            tt_ttv = json.loads(json.dumps(tt_data))
+            tt_ttv["metadata"]["chuc_danh_ky_tkv"] = "Thẩm tra viên"
+            export_to_trinh.build_to_trinh(tt_ttv, "_smoke_tt_ttv.docx", dry_run=True)
+
+            multi_data = json.loads(json.dumps(tb_ok_data))
+            multi_data["phuong_an_list"] = [
+                {
+                    "ma": "A",
+                    "ten": "Khang_nghi_Huy_ST_PT",
+                    "loai": "khang_nghi",
+                    "mo_ta": "Kháng nghị hủy BA PT và BA ST",
+                    "ky_duyet": {"chuc_danh_lines": ["KT. CHÁNH ÁN", "PHÓ CHÁNH ÁN"], "ho_ten_nguoi_ky": "Lãnh đạo TANDTC"},
+                    "xet_thay": ["[1]. Tòa án hai cấp chưa áp dụng đúng khoản 2 Điều 133 BLDS 2015."],
+                    "quyet_dinh": [
+                        "1. Kháng nghị Bản án dân sự phúc thẩm số 233/2024/DS-PT ngày 25/3/2024 của Tòa án nhân dân tỉnh Bến Tre.",
+                        "2. Đề nghị Hội đồng Thẩm phán TANDTC xét xử giám đốc thẩm, hủy Bản án phúc thẩm và Bản án sơ thẩm.",
+                    ],
+                },
+                {
+                    "ma": "B",
+                    "ten": "Tra_loi_don",
+                    "loai": "tra_loi_don",
+                    "mo_ta": "Không có căn cứ kháng nghị",
+                    "noi_dung_thong_bao": tb_ok_data["noi_dung_thong_bao"],
+                },
+                {
+                    "ma": "C",
+                    "ten": "Rut_ho_so",
+                    "loai": "trung_gian",
+                    "mo_ta": "Đề xuất rút hồ sơ gốc",
+                    "van_ban_trung_gian": {
+                        "loai_van_ban": "de_xuat_rut_ho_so",
+                        "kinh_gui": ["Lãnh đạo Vụ Giám đốc kiểm tra II"],
+                        "noi_dung": ["Đề xuất rút toàn bộ hồ sơ vụ án để nghiên cứu."],
+                        "nguoi_ky": "Cán bộ nghiên cứu",
+                    },
+                },
+            ]
+            norm_multi = ps.normalize_payload(multi_data)
+            res_tt_only = export_dossier.export_multi_options(norm_multi, "_smoke_multi", "Test_Multi", only_to_trinh=True, dry_run=True)
+            res_full = export_dossier.export_multi_options(norm_multi, "_smoke_multi", "Test_Multi", only_to_trinh=False, dry_run=True)
+            if len(res_tt_only) != 3 or len(res_full) != 5:
+                err(f"Smoke test đa phương án (3 phương án A/B/C) sai số lượng file kỳ vọng: only_tt={len(res_tt_only)}, full={len(res_full)}")
+                local_errs += 1
+        except Exception as e:
+            err(f"Smoke test đồng bộ TTV / Đa phương án thất bại: {e}")
+            local_errs += 1
 
         # 7.5 Báo cáo 6 bước từ JSON chuẩn hóa (kèm 4 trụ cột toàn diện, số học & phản biện ngược)
         try:

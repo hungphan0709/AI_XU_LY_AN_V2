@@ -294,7 +294,48 @@ def normalize_payload(raw_data):
         m4_norm["cac_muc_phan_tich"] = list(raw_m4.get("cac_muc_phan_tich") or [])
         data["muc_4_de_xuat"] = m4_norm
 
+    # 6. Danh sách đa phương án (hỗ trợ 1, 2, 3, 4... phương án linh hoạt theo lựa chọn tại Bước 5)
+    raw_pa_list = data.get("phuong_an_list") or data.get("cac_phuong_an") or []
+    if isinstance(raw_pa_list, list):
+        data["phuong_an_list"] = [pa for pa in raw_pa_list if isinstance(pa, dict)]
+    else:
+        data["phuong_an_list"] = []
+
     return data
+
+
+def build_option_payload(norm_data, pa_item):
+    """
+    Tạo bản sao payload chuẩn hóa cho 01 phương án cụ thể trong `phuong_an_list`,
+    giữ nguyên sự thật khách quan (Mục I, II, III, đương sự) và chỉ ghi đè phần riêng của phương án đó.
+    """
+    opt_data = copy.deepcopy(norm_data)
+    if not isinstance(pa_item, dict):
+        return opt_data
+
+    meta = opt_data.setdefault("metadata", {})
+    if isinstance(pa_item.get("metadata"), dict):
+        meta.update(pa_item["metadata"])
+    for meta_key in ("che_do_rut_gon", "so_quyet_dinh", "so_thong_bao", "ly_do_trinh", "thu_tuc", "tieu_de_2"):
+        if meta_key in pa_item and pa_item[meta_key] is not None:
+            meta[meta_key] = pa_item[meta_key]
+
+    for field in (
+        "muc_4_de_xuat",
+        "muc_4_y_kien_de_xuat",
+        "nhan_thay",
+        "xet_thay",
+        "quyet_dinh",
+        "noi_nhan",
+        "ky_duyet",
+        "noi_dung_thong_bao",
+        "van_ban_trung_gian",
+    ):
+        if field in pa_item and pa_item[field] is not None:
+            opt_data[field] = copy.deepcopy(pa_item[field])
+
+    opt_data.pop("phuong_an_list", None)
+    return normalize_payload(opt_data)
 
 
 def default_khang_nghi_can_cu(thu_tuc="GIÁM ĐỐC THẨM"):
@@ -573,11 +614,29 @@ def payload_to_6step_markdown(raw_data):
 
     de_xuat = m4.get("de_xuat_chot", "")
     if de_xuat:
-        md.append(f"## Quan điểm đề xuất của Thư ký viên\n{de_xuat}")
+        cd_cb = (meta.get("chuc_danh_ky_tkv") or "Thư ký viên").strip()
+        md.append(f"## Quan điểm đề xuất của {cd_cb}\n{de_xuat}")
     if m4.get("du_thao_y_kien_tham_phan"):
         md.append("## Dự thảo ý kiến Thẩm phán")
         for tp in m4["du_thao_y_kien_tham_phan"]:
             md.append(str(tp))
+
+    pa_list = data.get("phuong_an_list") or []
+    if pa_list:
+        md.append("## Tổng hợp các phương án xử lý đã chọn")
+        for idx, pa in enumerate(pa_list, 1):
+            ma = pa.get("ma") or str(idx)
+            loai = (pa.get("loai") or "").strip().lower()
+            loai_lbl = {
+                "khang_nghi": "Kháng nghị",
+                "tra_loi_don": "Trả lời đơn (Không kháng nghị)",
+                "trung_gian": "Văn bản trung gian",
+            }.get(loai, loai or "Phương án")
+            mo_ta = pa.get("mo_ta") or pa.get("ten") or ""
+            md.append(f"### Phương án {ma} ({loai_lbl}): {mo_ta}")
+            pa_m4 = pa.get("muc_4_de_xuat") or {}
+            if pa_m4.get("de_xuat_chot"):
+                md.append(f"- **Đề xuất chốt:** {pa_m4['de_xuat_chot']}")
 
     return "\n".join(md)
 
@@ -634,6 +693,12 @@ def validate_payload(norm_data, doc_type, allow_draft=False):
             )
         if _is_missing(meta.get("ho_ten_tham_phan")):
             (warnings if allow_draft else errors).append("Thiếu tên Thẩm phán ký Thông báo (`metadata.ho_ten_tham_phan`).")
+        nd_tb = norm_data.get("noi_dung_thong_bao") or []
+        valid_paras = [str(x).strip() for x in nd_tb if str(x).strip()]
+        if len(valid_paras) < 4:
+            (warnings if allow_draft else errors).append(
+                "Thiếu nội dung lập luận cụ thể theo hồ sơ cho Thông báo trả lời đơn (`noi_dung_thong_bao`, yêu cầu đủ 4 đoạn) — cấm tự điền văn mẫu chung chung."
+            )
 
     elif doc_type == "van_ban_trung_gian":
         vbtg = norm_data.get("van_ban_trung_gian") or {}

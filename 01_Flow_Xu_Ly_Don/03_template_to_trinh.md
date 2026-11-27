@@ -127,23 +127,23 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
   - Nội dung phân tích pháp lý: **`14pt`, đứng thường**, căn đều, thụt `1.25 cm`, `After = 6pt`, trích dẫn đầy đủ `(BL ...)` (nếu đã rút hồ sơ) và điều luật đúng phiên bản đã khóa ở Bước 1. **Trình bày rõ 2 lớp nhận định:** *(a) Đánh giá toàn diện việc giải quyết vụ án của Tòa án hai cấp (Tố tụng – Chứng cứ – Nội dung – Số học/THA, không phụ thuộc lý do trong đơn)* và *(b) Đánh giá, đối chiếu cụ thể từng lý do đương sự nêu trong đơn*.
     - Nếu đánh số `1)`, `2)`, `3)`...: số **`1)` IN ĐẬM**, nội dung đứng thường.
     - Nếu tách tiểu ý `- Đối với ...:`: cụm dẫn *`Đối với ...`* **IN NGHIÊNG**, nội dung đứng thường.
-  - Đoạn chốt đề xuất: **`Thư ký viên đề xuất`** (**`14pt`, IN ĐẬM**) + `: {{DE_XUAT_CHOT}}` (`14pt`, đứng thường), `After = 0pt`.
-  - *(Tùy chọn cho hướng Trả lời đơn)*: `Kính trình Thẩm phán Tòa án nhân dân tối cao xem xét, quyết định.` (`14pt`, đứng thường, `After = 0pt`).
-  - **Bảng 3 — Bảng Chữ Ký Thư Ký Viên *(BẮT BUỘC cho cả 2 hướng Kháng nghị & Trả lời đơn)*:**
+  - Đoạn chốt đề xuất: **`{{CHUC_DANH_CAN_BO}} đề xuất`** *(tự đồng bộ theo `metadata.chuc_danh_ky_tkv`: `Thẩm tra viên đề xuất` hoặc `Thư ký viên đề xuất` — **`14pt`, IN ĐẬM**)* + `: {{DE_XUAT_CHOT}}` (`14pt`, đứng thường), `After = 0pt`.
+  - *(Tùy chọn cho hướng Trả lời đơn)*: `Kính trình {{CHUC_DANH_THAM_PHAN}} xem xét, quyết định.` (`14pt`, đứng thường, `After = 0pt`).
+  - **Bảng 3 — Bảng Chữ Ký Cán Bộ Nghiên Cứu *(BẮT BUỘC cho mọi phương án)*:**
     - Bảng 2 cột × 1 hàng, **KHÔNG VIỀN (`none`)**, tổng rộng `15.98 cm` (`9060 dxa`), mỗi cột **`7.99 cm`** (`4530 dxa`), `vAlign = center`.
     - Cột trái: Để trống.
     - Cột phải (căn giữa, `firstLine = 0`, `14pt`, **IN ĐẬM**):
-      - Dòng 1: **`Thư ký viên`**
+      - Dòng 1: **`{{CHUC_DANH_CAN_BO}}`** *(Thẩm tra viên / Thư ký viên; đồng thời khung tiến độ Bảng 2 tự động hiển thị `- TTV:` hoặc `- TKV:` tương ứng)*
       - 3 dòng trống ký tên
       - Dòng 5: **`{{HO_TEN_TKV}}`**
 - **`2. Ý kiến của {{CHUC_DANH_THAM_PHAN}} {{HO_TEN_THAM_PHAN}} ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt`.
   - Nội dung: Điền sẵn **Dự thảo Đề xuất Ý kiến của Thẩm phán** (do AI soạn ở Bước 5 và User duyệt ở Bước 5.5 — `14pt`, đứng thường, căn đều, thụt `1.25 cm`) HOẶC để 3 dòng trống nếu User chọn để Thẩm phán tự ghi tay.
-- **2 Chế độ phân cấp duyệt cuối Tờ trình (theo TB 383 & TB 679):**
-  - **Chế độ Rút gọn (`che_do_rut_gon: true` — Hướng Trả lời đơn):** Tự động **lược bỏ các mục 3, 4, 5**, dừng ngay tại Mục 2 để Thẩm phán duyệt ký trực tiếp Thông báo giải quyết đơn.
-  - **Chế độ Toàn diện (`che_do_rut_gon: false` — Mặc định cho Hướng Kháng nghị / Vụ phức tạp họp Tổ 05 Thẩm phán):** Tự động in đầy đủ các mục Ý kiến Lãnh đạo cấp trên:
+- **2 Tùy chọn khung ý kiến phê duyệt cuối Tờ trình *(Lưu ý: NỘI DUNG Tờ trình luôn chi tiết, đầy đủ ở cả 2 chế độ — KHÔNG cắt xén)*:**
+  - **Mặc định đầy đủ (`che_do_rut_gon: false`):** In đầy đủ các mục Ý kiến Lãnh đạo cấp trên:
     - **`3. Ý kiến của Lãnh đạo Vụ (Vụ trưởng / Phó Vụ trưởng) ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
     - **`4. Ý kiến của Phó Chánh án Tòa án nhân dân tối cao ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
     - **`5. Ý kiến của Chánh án Tòa án nhân dân tối cao ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
+  - **Tùy chọn dừng ở Thẩm phán (`che_do_rut_gon: true` — khi User yêu cầu theo TB 383/679):** Ẩn các mục 3, 4, 5, dừng ngay tại Mục 2 để Thẩm phán duyệt ký trực tiếp Thông báo giải quyết đơn.
 
 ---
 
