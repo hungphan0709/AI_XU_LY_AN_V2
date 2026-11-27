@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN  02_2021_TANDTC-PC
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn  02_2021_TANDTC-PC.pdf`](_Ban_goc/Công văn  02_2021_TANDTC-PC.pdf)  
+> **Đường dẫn file gốc:** [`Công văn  02_2021_TANDTC-PC.pdf`](_Ban_goc/C%C3%B4ng%20v%C4%83n%20%2002_2021_TANDTC-PC.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `Công văn  02_2021_TANDTC-PC.pdf` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_02_Giai_dap_Nghiep_vu_TANDTC\Công văn  02_2021_TANDTC-PC.pdf"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Công văn  02_2021_TANDTC-PC.pdf"`

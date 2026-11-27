@@ -29,6 +29,7 @@ import docx_utils as du
 du.ensure_utf8_stdout()
 
 CHECKSUM_FILE = os.path.join(cfg.LEGAL_DOCS_DIR, ".legal_checksums.json")
+EXTRACTOR_VERSION = "v2"
 
 HISTORIC_YEAR_RE = re.compile(r"(?<!\d)(1959|1986|1987|1990|1991|1993|1995|2000|2003|2005|2013)(?!\d)")
 CURRENT_LAW_PATTERNS = (
@@ -227,7 +228,7 @@ def generate_2tier_markdown(rel_path, filename, raw_text, status_tag, in_ban_goc
     return "\n".join(tier1) + "\n" + raw_text
 
 
-def sync_file(file_path, dry_run=False, checksums=None):
+def sync_file(file_path, dry_run=False, checksums=None, force=False):
     """Xử lý đồng bộ 1 file văn bản sang .md (nhận dict checksums dùng chung để tối ưu I/O)."""
     filename = os.path.basename(file_path)
     base_name, ext = os.path.splitext(filename)
@@ -258,8 +259,9 @@ def sync_file(file_path, dry_run=False, checksums=None):
     status_tag = determine_lifecycle_status(rel_path, filename)
 
     current_md5 = get_file_md5(file_path)
+    checksum_token = f"{EXTRACTOR_VERSION}:{current_md5}"
 
-    if os.path.exists(md_path) and checksums.get(rel_path) == current_md5:
+    if not force and os.path.exists(md_path) and checksums.get(rel_path) == checksum_token:
         return md_path, "Đã đồng bộ (không thay đổi)", rel_path
 
     if dry_run:
@@ -287,13 +289,13 @@ def sync_file(file_path, dry_run=False, checksums=None):
     with open(md_path, "w", encoding="utf-8") as f:
         f.write(md_content)
 
-    checksums[rel_path] = current_md5
+    checksums[rel_path] = checksum_token
     if standalone:
         save_checksums(checksums)
     return md_path, f"[THÀNH CÔNG] Đã tạo/cập nhật {os.path.basename(md_path)}", rel_path
 
 
-def scan_and_sync(dry_run=False):
+def scan_and_sync(dry_run=False, force=False):
     """Quét toàn bộ thư mục 04_Van_ban_phap_ly và đồng bộ (nạp/lưu checksum 1 lần duy nhất)."""
     print("=" * 70)
     mode_str = "KIỂM TRA TRẠNG THÁI (DRY-RUN)" if dry_run else "THỰC THI ĐỒNG BỘ TOÀN BỘ (SYNC)"
@@ -323,7 +325,7 @@ def scan_and_sync(dry_run=False):
 
         for _, fn in sorted(file_map.items()):
             full_path = os.path.join(root, fn)
-            _, msg, rel_path = sync_file(full_path, dry_run=dry_run, checksums=checksums)
+            _, msg, rel_path = sync_file(full_path, dry_run=dry_run, checksums=checksums, force=force)
             if rel_path:
                 seen_rel_paths.add(rel_path)
             rel_fn = os.path.relpath(full_path, cfg.LEGAL_DOCS_DIR)
@@ -370,18 +372,19 @@ def main():
     parser.add_argument("--check", action="store_true", help="Kiểm tra trạng thái (dry-run)")
     parser.add_argument("--sync", action="store_true", help="Thực thi đồng bộ toàn bộ file mới/sửa đổi")
     parser.add_argument("--file", type=str, help="Chỉ định 1 file cụ thể để đồng bộ")
+    parser.add_argument("--force", action="store_true", help="Ép tái sinh lại toàn bộ file Markdown kể cả khi checksum không đổi")
     args = parser.parse_args()
 
     if args.file:
         if not os.path.exists(args.file):
             print(f"[LỖI] Không tìm thấy file: {args.file}")
             sys.exit(1)
-        _, msg, _ = sync_file(args.file, dry_run=False)
+        _, msg, _ = sync_file(args.file, dry_run=False, force=args.force)
         print(f"Kết quả: {msg}")
     elif args.sync:
-        scan_and_sync(dry_run=False)
+        scan_and_sync(dry_run=False, force=args.force)
     else:
-        scan_and_sync(dry_run=True)
+        scan_and_sync(dry_run=True, force=args.force)
 
 
 if __name__ == "__main__":

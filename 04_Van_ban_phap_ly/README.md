@@ -1,6 +1,6 @@
 # 🏛️ HỆ THỐNG KHO VĂN BẢN PHÁP LÝ & ÁN LỆ TANDTC
 > **Thư viện Nguồn Pháp luật, Nghị quyết HĐTP, Giải đáp Nghiệp vụ & Quyết định Giám đốc thẩm**  
-> *Được chuẩn hóa tên thư mục phân cấp cha-con (04_01, 04_02, 04_03) – 100% Relative Path – Phục vụ tra cứu siêu tốc cho Quy trình Xử lý Đơn Giám đốc thẩm / Tái thẩm TANDTC.*
+> *Được chuẩn hóa tên thư mục phân cấp cha-con (04_01, 04_02, 04_03, 04_04) – 100% Relative Path – Phục vụ tra cứu siêu tốc cho Quy trình Xử lý Đơn Giám đốc thẩm / Tái thẩm TANDTC.*
 
 ---
 
@@ -17,7 +17,7 @@ Toàn bộ kho tài liệu pháp lý phục vụ công tác nghiên cứu hồ s
 │   └── 04_01_04_To_tung_va_Chuyen_de_khac/   <-- Cấp 2: BLTTDS 2015 (sđbs 2025), NQ Bồi thường, Lãi suất, Nợ xấu
 │
 ├── 04_02_Giai_dap_Nghiep_vu_TANDTC/          <-- Cấp 1: Giải đáp, Thông báo, Công văn hướng dẫn TANDTC (2016-2026)
-│   ├── 2. TH Giai dap Dan su,TTDS.2016-2022.doc
+│   ├── 2. TH Giai dap Dan su,TTDS.2016-2022.docx
 │   ├── Công văn 01/2016, 01/2018, 02/2018, 64, 79, 89, 206, 212, 02/2021, 196/2023, 163/2024, 250/2026...
 │   └── Nghị quyết 03/2012, 05/2012, 04/2017...
 │
@@ -60,7 +60,7 @@ Toàn bộ kho tài liệu pháp lý phục vụ công tác nghiên cứu hồ s
 | 18 | NQ 03/2018/NQ-HĐTP (15/05/2018) | Hướng dẫn giải quyết tranh chấp xử lý nợ xấu | [`Nghị quyết 03-2018-NQ-HĐTP...pdf`](04_01_Luat_va_Nghi_quyet_HDTP/04_01_04_To_tung_va_Chuyen_de_khac/_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2003-2018-NQ-H%C4%90TP%2015-05-2018%20x%E1%BB%AD%20l%C3%BD%20n%E1%BB%A3%20x%E1%BA%A5u.pdf) |
 | 19 | NQ 02/2022/NQ-HĐTP (06/09/2022) | Bồi thường thiệt hại ngoài hợp đồng (thay thế NQ 03/2006) | [`Nghị quyết 02-2022-NQ-HĐTP...pdf`](04_01_Luat_va_Nghi_quyet_HDTP/04_01_04_To_tung_va_Chuyen_de_khac/_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2002-2022-NQ-H%C4%90TP%2006-09-2022%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20q%C4%91%20BTTH%20ngo%C3%A0i%20H%C4%90.pdf) |
 | 20 | NQ 01/2024/NQ-HĐTP (16/05/2024) | Hướng dẫn một số quy định về giải quyết vụ án HNGĐ | [`Nghị quyết 01-2024-NQ-HĐTP...pdf`](04_01_Luat_va_Nghi_quyet_HDTP/04_01_03_Hon_nhan_Gia_dinh_va_Thua_ke/_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2001-2024-NQ-H%C4%90TP%2016-05-2024%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%201%20s%E1%BB%91%20q%C4%91%20v%E1%BB%81%20v%E1%BB%A5%20%C3%A1n%20HNG%C4%90.pdf) |
-| 21 | NQ 01/2025/NQ-HĐTP (14/02/2025) | Tiếp nhận nhiệm vụ, thẩm quyền TAND khi giải thể cấp huyện | [`NQ_01_2025_NQ_HDTP...md`](NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md) |
+| 21 | NQ 01/2025/NQ-HĐTP (27/06/2025) | Tiếp nhận nhiệm vụ, thẩm quyền TAND khi giải thể cấp huyện | [`NQ_01_2025_NQ_HDTP...md`](NQ_01_2025_NQ_HDTP_Tiep_nhan_nhiem_vu_Tham_quyen_TAND.md) |
 
 ---
 
@@ -69,8 +69,8 @@ Toàn bộ kho tài liệu pháp lý phục vụ công tác nghiên cứu hồ s
 
 | STT | Số & Ký Hiệu Văn Bản | Nội Dung / Chuyên Đề Giải Đáp Nghiệp Vụ | File Gốc Liên Kết |
 | :---: | :--- | :--- | :--- |
-| 1 | Bản Tổng hợp 2016 – 2022 | Tuyển tập toàn bộ giải đáp án Dân sự và Tố tụng dân sự 6 năm | [`2. TH Giai dap Dan su,TTDS.2016-2022.doc`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/2.%20TH%20Giai%20dap%20Dan%20su,TTDS.2016-2022.docx) |
-| 2 | Công văn 01/2016/GĐ-TANDTC | Giải đáp nghiệp vụ Dân sự, Hôn nhân gia đình, Thừa kế, Đất đai | [`Công văn 01_2016_GĐ-TANDTC...doc`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/C%C3%B4ng%20v%C4%83n%2001_2016_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.docx) |
+| 1 | Bản Tổng hợp 2016 – 2022 | Tuyển tập toàn bộ giải đáp án Dân sự và Tố tụng dân sự 6 năm | [`2. TH Giai dap Dan su,TTDS.2016-2022.docx`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/2.%20TH%20Giai%20dap%20Dan%20su,TTDS.2016-2022.docx) |
+| 2 | Công văn 01/2016/GĐ-TANDTC | Giải đáp nghiệp vụ Dân sự, Hôn nhân gia đình, Thừa kế, Đất đai | [`Công văn 01_2016_GĐ-TANDTC...docx`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/C%C3%B4ng%20v%C4%83n%2001_2016_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.docx) |
 | 3 | Giải đáp 02/2016/PC-TANDTC | Giải đáp vướng mắc các quy định pháp luật nội dung và tố tụng | [`Giải đáp 02_2016_PC-TANDTC.pdf`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Gi%E1%BA%A3i%20%C4%91%C3%A1p%2002_2016_PC-TANDTC.pdf) |
 | 4 | Công văn 01/2018/GĐ-TANDTC | Giải đáp nghiệp vụ Dân sự, KDTM, Tố tụng dân sự | [`Công văn 01_2018_GĐ-TANDTC...PDF`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/C%C3%B4ng%20v%C4%83n%2001_2018_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.PDF) |
 | 5 | Công văn 02/2018/GĐ-TANDTC | Giải đáp nghiệp vụ về Tố tụng Hành chính (khiếu kiện QĐ hành chính, QSDĐ) | [`Công văn 02_2018_GĐ-TANDTC...pdf`](04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/C%C3%B4ng%20v%C4%83n%2002_2018_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20nghi%E1%BB%87p%20v%E1%BB%A5%20v%E1%BB%81%20t%E1%BB%91%20t%E1%BB%A5ng%20h%C3%A0nh%20ch%C3%ADnh.pdf) |
@@ -119,7 +119,7 @@ Toàn bộ kho tài liệu pháp lý phục vụ công tác nghiên cứu hồ s
      * *Văn bản hướng dẫn nghiệp vụ:* Mục ... Công văn số 163/TANDTC-PC năm 2024 (hoặc Công văn số 01/2018/GĐ-TANDTC).
      * *Đường lối tương tự:* Quyết định Giám đốc thẩm số .../2024/DS-GĐT ngày ... của Hội đồng Thẩm phán TANDTC.
 3. **Đọc lại file gốc chính xác 100%:**
-   - Mọi file `.doc`, `.docx`, `.pdf` đều có thể gọi lệnh đọc siêu tốc qua công cụ:
+   - Mọi file `.docx`, `.xlsx`, `.pdf` đều có thể gọi lệnh đọc siêu tốc qua công cụ *(file `.doc` cũ cần lưu sang `.docx` trước)*:
      ```bash
      python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/<duong_dan_tuong_doi>"
      ```

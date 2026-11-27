@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT 03-2006-NQ-HĐTP 08-07-2006 HƯỚNG DẪN GQ TC BTTH NGOÀI HĐ
-> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN TANDTC - ÁP DỤNG TRỌNG TÂM]  
-> **Đường dẫn file gốc:** [`Nghị quyết 03-2006-NQ-HĐTP 08-07-2006 hướng dẫn gq tc BTTH ngoài HĐ.pdf`](_Ban_goc/Nghị quyết 03-2006-NQ-HĐTP 08-07-2006 hướng dẫn gq tc BTTH ngoài HĐ.pdf)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết 03-2006-NQ-HĐTP 08-07-2006 hướng dẫn gq tc BTTH ngoài HĐ.pdf`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2003-2006-NQ-H%C4%90TP%2008-07-2006%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20gq%20tc%20BTTH%20ngo%C3%A0i%20H%C4%90.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

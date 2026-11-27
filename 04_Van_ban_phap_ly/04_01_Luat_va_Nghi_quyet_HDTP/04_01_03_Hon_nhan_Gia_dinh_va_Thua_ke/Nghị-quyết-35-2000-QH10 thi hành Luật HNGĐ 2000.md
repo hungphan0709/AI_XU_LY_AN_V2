@@ -1,6 +1,6 @@
 # 📖 NGHỊ-QUYẾT-35-2000-QH10 THI HÀNH LUẬT HNGĐ 2000
-> **Trạng thái:** 🟡 [ĐÃ HẾT HIỆU LỰC HIỆN HÀNH - DÙNG CHO GIAO DỊCH/HÀNH VI GIAI ĐOẠN 2000]  
-> **Đường dẫn file gốc:** [`Nghị-quyết-35-2000-QH10 thi hành Luật HNGĐ 2000.docx`](_Ban_goc/Nghị-quyết-35-2000-QH10 thi hành Luật HNGĐ 2000.docx)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị-quyết-35-2000-QH10 thi hành Luật HNGĐ 2000.docx`](_Ban_goc/Ngh%E1%BB%8B-quy%E1%BA%BFt-35-2000-QH10%20thi%20h%C3%A0nh%20Lu%E1%BA%ADt%20HNG%C4%90%202000.docx)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

@@ -28,7 +28,7 @@ Tài liệu quy định chuẩn thể thức và cấu trúc dữ liệu cho **4
     "kinh_gui": ["Tòa án nhân dân tỉnh ..."],
     "noi_dung": [
       "Tòa án nhân dân tối cao nhận được đơn của ... đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án số ... ngày ... của Tòa án nhân dân ...",
-      "Căn cứ khoản 6, khoản 7 Điều 4 Nghị quyết số 01/2025/NQ-HĐTP ngày 14/02/2025 của Hội đồng Thẩm phán TANDTC, Tòa án nhân dân tối cao chuyển đơn cùng tài liệu kèm theo đến Tòa án nhân dân tỉnh ... để xem xét, giải quyết theo thẩm quyền."
+      "Căn cứ khoản 6, khoản 7 Điều 4 Nghị quyết số 01/2025/NQ-HĐTP ngày 27/6/2025 của Hội đồng Thẩm phán TANDTC, Tòa án nhân dân tối cao chuyển đơn cùng tài liệu kèm theo đến Tòa án nhân dân tỉnh ... để xem xét, giải quyết theo thẩm quyền."
     ],
     "noi_nhan": [
       "- Như trên (kèm đơn và tài liệu);",

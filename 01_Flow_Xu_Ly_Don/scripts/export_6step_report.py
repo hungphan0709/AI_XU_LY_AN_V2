@@ -369,7 +369,7 @@ def main():
             full_md,
             args.output,
             title_case=args.title or meta.get("tieu_de_vu_an") or meta.get("quan_he_tranh_chap", ""),
-            subtitle=args.subtitle or f"Bản án phúc thẩm số: {meta.get('so_ba_pt', '')}",
+            subtitle=args.subtitle or ps.format_ban_an_subtitle(meta),
             dry_run=args.dry_run,
             don_vi_trinh=meta.get("don_vi_trinh", ps.DEFAULT_DON_VI),
             thu_tuc=meta.get("thu_tuc", "GIÁM ĐỐC THẨM"),

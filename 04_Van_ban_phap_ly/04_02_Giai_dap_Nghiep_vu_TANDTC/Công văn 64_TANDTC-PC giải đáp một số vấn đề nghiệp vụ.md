@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN 64_TANDTC-PC GIẢI ĐÁP MỘT SỐ VẤN ĐỀ NGHIỆP VỤ
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf`](_Ban_goc/Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf)  
+> **Đường dẫn file gốc:** [`Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf`](_Ban_goc/C%C3%B4ng%20v%C4%83n%2064_TANDTC-PC%20gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_02_Giai_dap_Nghiep_vu_TANDTC\Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Công văn 64_TANDTC-PC giải đáp một số vấn đề nghiệp vụ.pdf"`

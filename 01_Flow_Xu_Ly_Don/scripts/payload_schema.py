@@ -177,6 +177,28 @@ def lookup_party_address(duong_su, person_name):
     return ""
 
 
+def is_st_only_case(meta):
+    """Nhận diện vụ án chỉ có Bản án sơ thẩm có hiệu lực (không qua cấp phúc thẩm)."""
+    if not isinstance(meta, dict):
+        return False
+    if meta.get("is_st_only"):
+        return True
+    so_pt = str(meta.get("so_ba_pt") or "").strip()
+    so_st = str(meta.get("so_ba_st") or "").strip()
+    loai_pt = str(meta.get("loai_ban_an_pt") or "").lower()
+    return bool(so_pt and ((so_st and so_pt == so_st) or "sơ thẩm" in loai_pt))
+
+
+def format_ban_an_subtitle(meta):
+    """Tạo phụ đề bản án chuẩn xác (phân biệt Bản án sơ thẩm có hiệu lực vs. Bản án phúc thẩm)."""
+    so_ba = str((meta or {}).get("so_ba_pt") or (meta or {}).get("so_ba_st") or "").strip()
+    if not so_ba:
+        return ""
+    if is_st_only_case(meta):
+        return f"Bản án sơ thẩm số: {so_ba}"
+    return f"Bản án phúc thẩm số: {so_ba}"
+
+
 def normalize_payload(raw_data):
     """
     Tạo bản sao sâu và chuẩn hóa toàn bộ payload JSON về 1 schema thống nhất.
@@ -199,6 +221,7 @@ def normalize_payload(raw_data):
     meta["ngay_ba_st"] = meta.get("ngay_ba_st") or meta.get("ngay_tuyen_st") or ""
     if not str(meta.get("so_ba_pt") or "").strip() and str(meta.get("so_ba_st") or "").strip():
         meta["so_ba_pt"] = meta["so_ba_st"]
+        meta["is_st_only"] = True
         if not str(meta.get("ngay_ba_pt") or "").strip() and str(meta.get("ngay_ba_st") or "").strip():
             meta["ngay_ba_pt"] = meta["ngay_ba_st"]
         if not str(meta.get("toa_an_pt") or "").strip() and str(meta.get("toa_an_st") or "").strip():
@@ -457,15 +480,31 @@ def payload_to_6step_markdown(raw_data):
         for line in trang_thai:
             md.append(f"> {line}")
     else:
-        ba_str = f"Phúc thẩm số {so_ba_pt} ngày {ngay_ba_pt} ({toa_an_pt})"
-        if so_ba_st or toa_an_st:
-            ba_str = f"Sơ thẩm số {so_ba_st} ngày {ngay_ba_st} ({toa_an_st}); " + ba_str
+        if not so_ba_pt and not so_ba_st and not toa_an_pt and not toa_an_st:
+            ba_str = "[Chưa cung cấp bản án / quyết định]"
+        elif is_st_only_case(meta):
+            ba_str = f"Sơ thẩm số {so_ba_pt} ngày {ngay_ba_pt} ({toa_an_pt})"
+        else:
+            ba_str = f"Phúc thẩm số {so_ba_pt} ngày {ngay_ba_pt} ({toa_an_pt})"
+            if so_ba_st or toa_an_st:
+                ba_str = f"Sơ thẩm số {so_ba_st} ngày {ngay_ba_st} ({toa_an_st}); " + ba_str
+        che_do_hs = "Đã rút HS gốc" if meta.get("da_rut_ho_so", True) else "Chưa rút HS (Đơn + BA)"
+        tha_raw = bc6.get("buoc_2_tinh_trang_tha")
+        if isinstance(tha_raw, list) and tha_raw:
+            tha_short = str(tha_raw[0]).strip()
+        elif isinstance(tha_raw, str) and tha_raw.strip():
+            tha_short = tha_raw.strip()
+        else:
+            tha_short = meta.get("tinh_trang_tha") or "Chưa rõ"
+        luat_khoa = meta.get("luat_da_khoa") or "Xem chi tiết tại Bước 1 bên dưới"
         md.extend([
             "> **[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]**",
-            f"> - **Vụ việc / Đương sự gửi đơn:** {vu_viec} | **Người gửi đơn:** {ng_gui}",
+            f"> - **Vụ việc / Người gửi đơn:** {vu_viec} | **Người gửi đơn:** {ng_gui}",
+            f"> - **Chế độ HS & Tình trạng THA:** {che_do_hs} | {tha_short}",
             f"> - **Bản án / QĐ bị khiếu nại:** {ba_str}",
-            f"> - **Thủ tục xem xét:** {thu_tuc}",
-            f"> - **Cán bộ nghiên cứu / Thẩm phán:** {meta.get('ho_ten_tkv', '')} / {meta.get('ho_ten_tham_phan', '')}",
+            f"> - **Thủ tục & Cán bộ / Thẩm phán:** {thu_tuc} | {meta.get('ho_ten_tkv', '')} / {meta.get('ho_ten_tham_phan', '')}",
+            f"> - **Luật đã khóa:** {luat_khoa}",
+            "> - **Tiến độ:** Hoàn tất Bước 6 – Xuất Báo cáo toàn diện 6 bước",
         ])
     md.append("")
 
@@ -673,12 +712,15 @@ def validate_payload(norm_data, doc_type, allow_draft=False):
         s = str(val or "").strip()
         return (not s) or s in ("...", "TAND...", "Tòa án nhân dân...") or ("[CẦN ĐIỀN" in s)
 
+    vbtg_loai = ((norm_data.get("van_ban_trung_gian") or {}).get("loai_van_ban") or "").strip().lower()
+    allow_missing_judgment = (doc_type == "van_ban_trung_gian" and vbtg_loai == "yeu_cau_bo_sung")
+    judgment_bucket = warnings if allow_missing_judgment else errors
     if _is_missing(meta.get("so_ba_pt")):
-        errors.append("Thiếu số bản án/quyết định phúc thẩm (`metadata.so_ba_pt`).")
+        judgment_bucket.append("Thiếu số bản án/quyết định phúc thẩm (`metadata.so_ba_pt`).")
     if _is_missing(meta.get("ngay_ba_pt")):
-        errors.append("Thiếu ngày tuyên bản án/quyết định phúc thẩm (`metadata.ngay_ba_pt`).")
+        judgment_bucket.append("Thiếu ngày tuyên bản án/quyết định phúc thẩm (`metadata.ngay_ba_pt`).")
     if _is_missing(meta.get("toa_an_pt")):
-        errors.append("Thiếu tên Tòa án phúc thẩm (`metadata.toa_an_pt`).")
+        judgment_bucket.append("Thiếu tên Tòa án phúc thẩm (`metadata.toa_an_pt`).")
 
     total_parties = len(ds.get("nguyen_don", [])) + len(ds.get("bi_don", [])) + len(ds.get("nguoi_lien_quan", []))
     if total_parties == 0:

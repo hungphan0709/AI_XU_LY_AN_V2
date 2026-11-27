@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT 04-2005-NQ-HĐTP 17-09-2005 VỀ QĐ VỀ CHỨNG MINH VÀ CHỨNG CỨ
-> **Trạng thái:** 🟡 [ĐÃ HẾT HIỆU LỰC HIỆN HÀNH - DÙNG CHO GIAO DỊCH/HÀNH VI GIAI ĐOẠN 2005]  
-> **Đường dẫn file gốc:** [`Nghị quyết 04-2005-NQ-HĐTP 17-09-2005 về qđ về chứng minh và chứng cứ.pdf`](_Ban_goc/Nghị quyết 04-2005-NQ-HĐTP 17-09-2005 về qđ về chứng minh và chứng cứ.pdf)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết 04-2005-NQ-HĐTP 17-09-2005 về qđ về chứng minh và chứng cứ.pdf`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2004-2005-NQ-H%C4%90TP%2017-09-2005%20v%E1%BB%81%20q%C4%91%20v%E1%BB%81%20ch%E1%BB%A9ng%20minh%20v%C3%A0%20ch%E1%BB%A9ng%20c%E1%BB%A9.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

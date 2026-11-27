@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN 212_TANDTC-PC VỀ GIẢI ĐÁP NGHIỆP VỤ TRONG XÉT XỬ
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn 212_TANDTC-PC về giải đáp nghiệp vụ trong xét xử.pdf`](_Ban_goc/Công văn 212_TANDTC-PC về giải đáp nghiệp vụ trong xét xử.pdf)  
+> **Đường dẫn file gốc:** [`Công văn 212_TANDTC-PC về giải đáp nghiệp vụ trong xét xử.pdf`](_Ban_goc/C%C3%B4ng%20v%C4%83n%20212_TANDTC-PC%20v%E1%BB%81%20gi%E1%BA%A3i%20%C4%91%C3%A1p%20nghi%E1%BB%87p%20v%E1%BB%A5%20trong%20x%C3%A9t%20x%E1%BB%AD.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

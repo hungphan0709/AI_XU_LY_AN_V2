@@ -389,6 +389,8 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
     m4 = norm.get("muc_4_de_xuat") or {}
 
     add_body_para(doc, "1. Ý kiến đề xuất của cán bộ nghiên cứu:", size_pt=14, bold=True)
+    if m4.get("nhan_dinh_chung"):
+        add_body_para(doc, str(m4["nhan_dinh_chung"]), size_pt=14)
     for item in m4.get("noi_dung_phan_tich", []):
         if isinstance(item, str):
             m_num = re.match(r"^(\d+\))\s+(.*)$", item)
@@ -406,6 +408,12 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
                 add_body_para(doc, item, size_pt=14)
         elif isinstance(item, dict):
             add_body_para(doc, item.get("text", ""), size_pt=14, bold=item.get("bold", False), italic=item.get("italic", False))
+    for sub in m4.get("cac_muc_phan_tich", []):
+        if isinstance(sub, dict):
+            if sub.get("tieu_de"):
+                add_body_para(doc, str(sub["tieu_de"]), size_pt=14, italic=True)
+            for p_txt in sub.get("doan_van", []):
+                add_body_para(doc, str(p_txt), size_pt=14)
 
     chuc_danh_cb = (meta.get("chuc_danh_ky_tkv") or "Thư ký viên").strip()
     de_xuat_chot = m4.get("de_xuat_chot", "")

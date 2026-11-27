@@ -91,7 +91,8 @@ def check_3_stale_refs_and_hardcoded_paths():
     print("\n[3] Kiểm tra tên thư mục cũ & đường dẫn ổ đĩa cứng (Portable 3 máy)")
     stale_re = re.compile(
         r"\b(03_To_trinh|04_Don_khang_nghi|07_Tra_loi_don|05_van_ban_phap_ly|06_Quy_trinh"
-        r"|01_Dan_su_va_Hop_dong|03_Hon_nhan_Gia_dinh_va_Thua_ke)\b"
+        r"|05_Quy_trinh_Chuc_danh|01_Dan_su_va_Hop_dong|03_Hon_nhan_Gia_dinh_va_Thua_ke)\b"
+        r"|01/2025/NQ-HĐTP[^\n]{0,20}14/02/2025"
     )
     drive_re = re.compile(r"[A-Za-z]:[\\/](AI_XU_LY_AN|Users|Documents|Desktop|OneDrive|Downloads)")
 
@@ -335,12 +336,15 @@ def check_7_dry_run_smoke_tests():
         tb_ok_data = json.loads(json.dumps(tt_data))
         tb_ok_data["noi_dung_thong_bao"] = [
             "Tòa án nhân dân tối cao nhận được đơn của ông Lê Điền Phi đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 233/2024/DS-PT ngày 25/3/2024 của Tòa án nhân dân tỉnh Bến Tre.",
-            "Nội dung tranh chấp liên quan đến thửa đất số 110, tờ bản đồ số 15 tại huyện Mỏ Cày Nam, tỉnh Bến Tre.",
+            "Nội dung tranh chấp liên quan đến thửa đất số 110, tờ bản đồ số 15 tại huyện Mỏ Cày Nam, tỉnh Bến Tre.\nQuá trình giải quyết vụ án đã được Tòa án hai cấp thu thập đầy đủ chứng cứ.",
             "Tòa án cấp sơ thẩm và phúc thẩm đã đánh giá đầy đủ chứng cứ theo quy định của pháp luật; lý do trong đơn không có căn cứ chấp nhận.",
-            "Vì vậy, không có căn cứ kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên. Tòa án nhân dân tối cao thông báo để ông được biết.",
+            "Vì vậy, không có căn cứ kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên.\nTòa án nhân dân tối cao thông báo để ông được biết.",
         ]
         try:
             export_dossier.build_thong_bao(tb_ok_data, "_smoke_tb.docx", dry_run=True)
+            if export_dossier._format_don_vi_short("VỤ GIÁM ĐỐC KIỂM TRA II") != "Vụ GĐKT II":
+                err("Lỗi chuẩn hóa tên đơn vị ngắn trong build_thong_bao!")
+                local_errs += 1
         except Exception as e:
             err(f"Smoke test Thông báo thất bại: {e}")
             local_errs += 1
@@ -366,6 +370,10 @@ def check_7_dry_run_smoke_tests():
         try:
             tt_ttv = json.loads(json.dumps(tt_data))
             tt_ttv["metadata"]["chuc_danh_ky_tkv"] = "Thẩm tra viên"
+            tt_ttv["muc_4_de_xuat"]["nhan_dinh_chung"] = "Nhận định tổng quát 4 trụ cột theo hồ sơ vụ án."
+            tt_ttv["muc_4_de_xuat"]["cac_muc_phan_tich"] = [
+                {"tieu_de": "Đánh giá về nội dung giao dịch:", "doan_van": ["Tòa án hai cấp áp dụng chưa đúng Điều 133 BLDS 2015."]}
+            ]
             export_to_trinh.build_to_trinh(tt_ttv, "_smoke_tt_ttv.docx", dry_run=True)
 
             multi_data = json.loads(json.dumps(tb_ok_data))
@@ -440,7 +448,7 @@ def check_7_dry_run_smoke_tests():
             err(f"Smoke test Báo cáo 6 bước thất bại: {e}")
             local_errs += 1
 
-        # 7.5b Văn bản trung gian / Early Exit (Option 7)
+        # 7.5b Văn bản trung gian / Early Exit (--option trung_gian, gồm cả trường hợp yêu cầu bổ sung thiếu bản án)
         try:
             vbtg_data = json.loads(json.dumps(tt_data))
             vbtg_data["van_ban_trung_gian"] = {
@@ -450,8 +458,24 @@ def check_7_dry_run_smoke_tests():
                 "nguoi_ky": "Lãnh đạo Vụ",
             }
             export_dossier.build_van_ban_trung_gian(vbtg_data, "_smoke_vbtg.docx", dry_run=True)
+
+            vbtg_bs = json.loads(json.dumps(tt_data))
+            vbtg_bs["metadata"]["so_ba_pt"] = ""
+            vbtg_bs["metadata"]["ngay_ba_pt"] = ""
+            vbtg_bs["metadata"]["toa_an_pt"] = ""
+            vbtg_bs["van_ban_trung_gian"] = {
+                "loai_van_ban": "yeu_cau_bo_sung",
+                "kinh_gui": ["Ông Lê Điền Phi"],
+                "noi_dung": ["Đề nghị bổ sung bản sao Bản án sơ thẩm, phúc thẩm có hiệu lực pháp luật."],
+                "nguoi_ky": "Lãnh đạo Vụ",
+            }
+            export_dossier.build_van_ban_trung_gian(vbtg_bs, "_smoke_vbtg_bs.docx", dry_run=True)
+            md_bs = ps.payload_to_6step_markdown(vbtg_bs)
+            if "[Chưa cung cấp bản án / quyết định]" not in md_bs or "Phúc thẩm số  ngày" in md_bs:
+                err("Lỗi hiển thị fallback trạng thái khóa khi thiếu bản án (yeu_cau_bo_sung)!")
+                local_errs += 1
         except Exception as e:
-            err(f"Smoke test Văn bản trung gian (Option 7) thất bại: {e}")
+            err(f"Smoke test Văn bản trung gian (--option trung_gian) thất bại: {e}")
             local_errs += 1
 
     # 7.6 Kiểm thử thay tag bảo toàn định dạng nội dòng (kể cả khi tag bị Word tách nhiều run)
@@ -496,7 +520,14 @@ def check_7_dry_run_smoke_tests():
         st_only["metadata"]["ngay_ba_st"] = "05/10/2023"
         st_only["metadata"]["toa_an_st"] = "Tòa án nhân dân huyện Mỏ Cày Nam"
         norm_st = ps.normalize_payload(st_only)
-        if norm_st["metadata"]["so_ba_pt"] != "146/2023/DS-ST" or "sơ thẩm" not in norm_st["metadata"]["loai_ban_an_pt"].lower():
+        md_st = ps.payload_to_6step_markdown(st_only)
+        sub_st = ps.format_ban_an_subtitle(norm_st["metadata"])
+        if (
+            norm_st["metadata"]["so_ba_pt"] != "146/2023/DS-ST"
+            or "sơ thẩm" not in norm_st["metadata"]["loai_ban_an_pt"].lower()
+            or "Phúc thẩm số 146/2023/DS-ST" in md_st
+            or sub_st != "Bản án sơ thẩm số: 146/2023/DS-ST"
+        ):
             err("Lỗi fallback bản án sơ thẩm có hiệu lực trong payload_schema!")
             local_errs += 1
 

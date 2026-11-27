@@ -1,6 +1,6 @@
 # 📖 GDT KDTM 2020
-> **Trạng thái:** ⚪ [VĂN BẢN PHÁP LÝ NGHIỆP VỤ]  
-> **Đường dẫn file gốc:** [`GDT KDTM 2020.pdf`](_Ban_goc/GDT KDTM 2020.pdf)  
+> **Trạng thái:** ⚖️ [QUYẾT ĐỊNH GIÁM ĐỐC THẨM HĐTP TANDTC - ÁN TƯƠNG TỰ]  
+> **Đường dẫn file gốc:** [`GDT KDTM 2020.pdf`](_Ban_goc/GDT%20KDTM%202020.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `GDT KDTM 2020.pdf` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_03_Tuyen_tap_Giam_doc_tham_HDTP\04_03_02_Kinh_doanh_Thuong_mai\GDT KDTM 2020.pdf"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_03_Tuyen_tap_Giam_doc_tham_HDTP/04_03_02_Kinh_doanh_Thuong_mai/_Ban_goc/GDT KDTM 2020.pdf"`

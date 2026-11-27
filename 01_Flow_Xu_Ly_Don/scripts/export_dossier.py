@@ -3,7 +3,8 @@
 export_dossier.py - Động cơ xuất hồ sơ văn bản toàn diện (All-in-One Judicial Exporter)
 Chức năng:
 - Nhận payload JSON tổng hợp từ Bước 5.5, chuẩn hóa qua payload_schema (Single Contract).
-- Thực thi xuất file tương ứng theo Option 1, 2, 3, 4, 5, 6 trong < 0.5 giây.
+- Thực thi xuất file theo các chế độ (`to_trinh`, `khang_nghi`, `bo_khang_nghi`, `thong_bao`,
+  `bo_tra_loi_don`, `da_phuong_an`, `da_phuong_an_to_trinh`, `trung_gian`, `bao_cao_6_buoc`) trong < 0.5 giây.
 - Tự động gom toàn bộ văn bản của cùng 1 hồ sơ vào 03_Ket_qua_Xu_ly/<Số>_Vu_<case_slug>/ (01_ = mới nhất)
   với cơ chế đổi tên có Rollback an toàn khi file/thư mục đang mở.
 - Tích hợp --dry-run, File-lock check, kiểm tra sót placeholder/[CẦN ĐIỀN], đối chiếu chéo đa văn bản
@@ -201,6 +202,19 @@ def update_output_readme():
         f.write(readme_text)
 
 
+def _format_don_vi_short(don_vi):
+    """Chuẩn hóa tên đơn vị cho dòng 'Lưu:' trong Thông báo (tránh IN HOA giữa câu thường)."""
+    s = str(don_vi or "").strip()
+    if not s:
+        return "Vụ GĐKT II"
+    m = re.match(r"^VỤ\s+GIÁM\s+ĐỐC\s+KIỂM\s+TRA\s+(.+)$", s, flags=re.IGNORECASE)
+    if m:
+        return f"Vụ GĐKT {m.group(1).strip().upper()}"
+    if s.isupper():
+        return s.capitalize()
+    return s
+
+
 def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
     """Xuất Thông báo giải quyết đơn theo chuẩn Thẩm phán TANDTC duyệt ký (TB 383/679)."""
     template_path = cfg.BASE_THONG_BAO_TEMPLATE
@@ -252,7 +266,7 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         "{{TOA_AN_HUYEN}}": meta.get("toa_an_huyen", meta.get("toa_an_st", "TAND khu vực có thẩm quyền")),
         "{{CO_QUAN_THADS}}": meta.get("co_quan_thads", "Cơ quan Thi hành án dân sự có thẩm quyền"),
         "{{TEN_THAM_PHAN}}": meta.get("ho_ten_tham_phan") or "[CẦN ĐIỀN TÊN THẨM PHÁN]",
-        "{{VU_GDKT}}": meta.get("don_vi_trinh", "Vụ GĐKT II"),
+        "{{VU_GDKT}}": _format_don_vi_short(meta.get("don_vi_trinh", "Vụ GĐKT II")),
     }
 
     # Hỗ trợ linh hoạt chức danh ký theo TB 383/679: Thẩm phán TANDTC hoặc Thẩm phán TAND bậc 3
@@ -263,21 +277,33 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
 
     if os.path.exists(template_path):
         doc = docx.Document(template_path)
-        d4_lines = [ln.strip() for ln in str(d4).splitlines() if ln.strip()]
-        d4_first = d4_lines[0] if d4_lines else str(d4)
-        d4_extra = d4_lines[1:] if len(d4_lines) > 1 else []
-        replacements["{{DOAN_4_THONG_BAO_KET_LUAN}}"] = d4_first
+        body_tags = [
+            ("{{DOAN_1_TIEP_NHAN_DON}}", d1),
+            ("{{DOAN_2_TINH_TIET_VU_AN}}", d2),
+            ("{{DOAN_3_LAP_LUAN_BAC_DON}}", d3),
+            ("{{DOAN_4_THONG_BAO_KET_LUAN}}", d4),
+        ]
+        extra_paras_map = {}
+        for tag, raw_val in body_tags:
+            lines = [ln.strip() for ln in str(raw_val).splitlines() if ln.strip()]
+            replacements[tag] = lines[0] if lines else str(raw_val)
+            if len(lines) > 1:
+                extra_paras_map[tag] = lines[1:]
 
-        d4_para = None
+        tag_anchors = {}
         for p in du.iter_document_paragraphs(doc):
-            if d4_extra and "{{DOAN_4_THONG_BAO_KET_LUAN}}" in p.text:
-                d4_para = p
+            for tag in extra_paras_map:
+                if tag in p.text:
+                    tag_anchors[tag] = p
             du.replace_tags_preserve_format(p, replacements)
 
-        # Tách các dòng bổ sung của Đoạn 4 thành đoạn văn độc lập chuẩn thụt lề 1.06 cm
-        if d4_para is not None and d4_extra:
-            anchor = d4_para._p
-            for extra_line in d4_extra:
+        # Tách các dòng bổ sung của Đoạn 1–4 thành đoạn văn độc lập chuẩn thụt lề 1.06 cm (tránh soft-break bị giãn chữ)
+        for tag, extra_lines in extra_paras_map.items():
+            anchor_p = tag_anchors.get(tag)
+            if anchor_p is None:
+                continue
+            anchor = anchor_p._p
+            for extra_line in extra_lines:
                 new_p = doc.add_paragraph()
                 du.format_para(
                     new_p,
@@ -362,7 +388,7 @@ VBTG_TITLES = {
 
 
 def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=False):
-    """Xuất Văn bản trung gian / Early Exit (Option 7) chuẩn thể thức hành chính tư pháp TANDTC."""
+    """Xuất Văn bản trung gian / Early Exit (--option trung_gian) chuẩn thể thức hành chính tư pháp TANDTC."""
     norm = ps.normalize_payload(payload)
     errors, warnings = ps.validate_payload(norm, "van_ban_trung_gian", allow_draft=allow_draft)
 
@@ -691,14 +717,15 @@ def main():
     case_base_name = _strip_num_prefix(case_slug)
     if not case_base_name.startswith("Vu_"):
         case_base_name = f"Vu_{case_base_name}"
+    file_slug = re.sub(r"^Vu_", "", case_base_name) or "Vu_an"
     case_dir = sync_case_folder_order(case_base_name, dry_run=args.dry_run)
 
-    file_to_trinh = os.path.join(case_dir, f"To_trinh_{case_slug}.docx")
-    file_khang_nghi = os.path.join(case_dir, f"Quyet_dinh_Khang_nghi_{case_slug}.docx")
-    file_thong_bao = os.path.join(case_dir, f"Thong_bao_Giai_quyet_don_{case_slug}.docx")
-    file_6step = os.path.join(case_dir, f"Bao_cao_Nghien_cuu_6_buoc_{case_slug}.docx")
+    file_to_trinh = os.path.join(case_dir, f"To_trinh_{file_slug}.docx")
+    file_khang_nghi = os.path.join(case_dir, f"Quyet_dinh_Khang_nghi_{file_slug}.docx")
+    file_thong_bao = os.path.join(case_dir, f"Thong_bao_Giai_quyet_don_{file_slug}.docx")
+    file_6step = os.path.join(case_dir, f"Bao_cao_Nghien_cuu_6_buoc_{file_slug}.docx")
     loai_vbtg = du.slugify_vn((data.get("van_ban_trung_gian") or {}).get("loai_van_ban") or "Van_ban_trung_gian")
-    file_vbtg = os.path.join(case_dir, f"{loai_vbtg}_{case_slug}.docx")
+    file_vbtg = os.path.join(case_dir, f"{loai_vbtg}_{file_slug}.docx")
 
     mode = OPTION_ALIASES[args.option]
     exported_files = []
@@ -714,7 +741,7 @@ def main():
             print(f"[MULTI] Đang xuất {label}...")
             exported_files.extend(
                 export_multi_options(
-                    data, case_dir, case_slug,
+                    data, case_dir, file_slug,
                     only_to_trinh=only_tt,
                     dry_run=args.dry_run,
                     allow_draft=args.allow_draft,
@@ -749,7 +776,7 @@ def main():
                 full_md,
                 file_6step,
                 title_case=meta.get("tieu_de_vu_an") or meta.get("quan_he_tranh_chap", "BÁO CÁO TOÀN DIỆN 6 BƯỚC"),
-                subtitle=f"Bản án phúc thẩm số: {meta.get('so_ba_pt', '')}",
+                subtitle=ps.format_ban_an_subtitle(meta),
                 dry_run=args.dry_run,
                 don_vi_trinh=meta.get("don_vi_trinh", ps.DEFAULT_DON_VI),
                 thu_tuc=meta.get("thu_tuc", "GIÁM ĐỐC THẨM"),
@@ -760,7 +787,7 @@ def main():
         if not args.dry_run:
             _verify_cross_document_consistency(exported_files, data)
             update_output_readme()
-            snap_path = _save_case_snapshot(data, case_slug)
+            snap_path = _save_case_snapshot(data, file_slug)
 
         export_succeeded = True
         mode_label = "DRY-RUN HỢP LỆ" if args.dry_run else "HOÀN TẤT THÀNH CÔNG"

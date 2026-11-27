@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN 01_2018_GĐ-TANDTC GIẢI ĐÁP MỘT SỐ VẤN ĐỀ NGHIỆP VỤ
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF`](_Ban_goc/Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF)  
+> **Đường dẫn file gốc:** [`Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF`](_Ban_goc/C%C3%B4ng%20v%C4%83n%2001_2018_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.PDF)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_02_Giai_dap_Nghiep_vu_TANDTC\Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Công văn 01_2018_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.PDF"`

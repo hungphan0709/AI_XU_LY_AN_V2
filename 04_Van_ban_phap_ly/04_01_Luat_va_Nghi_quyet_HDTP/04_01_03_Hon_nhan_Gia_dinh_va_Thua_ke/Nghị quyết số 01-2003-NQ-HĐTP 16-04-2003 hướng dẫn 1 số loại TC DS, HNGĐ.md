@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT SỐ 01-2003-NQ-HĐTP 16-04-2003 HƯỚNG DẪN 1 SỐ LOẠI TC DS, HNGĐ
-> **Trạng thái:** 🟡 [ĐÃ HẾT HIỆU LỰC HIỆN HÀNH - DÙNG CHO GIAO DỊCH/HÀNH VI GIAI ĐOẠN 2003]  
-> **Đường dẫn file gốc:** [`Nghị quyết số 01-2003-NQ-HĐTP 16-04-2003 hướng dẫn 1 số loại TC DS, HNGĐ.pdf`](_Ban_goc/Nghị quyết số 01-2003-NQ-HĐTP 16-04-2003 hướng dẫn 1 số loại TC DS, HNGĐ.pdf)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết số 01-2003-NQ-HĐTP 16-04-2003 hướng dẫn 1 số loại TC DS, HNGĐ.pdf`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%20s%E1%BB%91%2001-2003-NQ-H%C4%90TP%2016-04-2003%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%201%20s%E1%BB%91%20lo%E1%BA%A1i%20TC%20DS%2C%20HNG%C4%90.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

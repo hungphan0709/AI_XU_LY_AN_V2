@@ -1,6 +1,6 @@
 # 📖 GĐT KDTM 2019
 > **Trạng thái:** ⚖️ [QUYẾT ĐỊNH GIÁM ĐỐC THẨM HĐTP TANDTC - ÁN TƯƠNG TỰ]  
-> **Đường dẫn file gốc:** [`GĐT KDTM 2019.pdf`](_Ban_goc/GĐT KDTM 2019.pdf)  
+> **Đường dẫn file gốc:** [`GĐT KDTM 2019.pdf`](_Ban_goc/G%C4%90T%20KDTM%202019.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT 01-2004-NQ-HĐTP 28-04-2004 HƯỚNG DẪN QĐ BTTH NGOÀI HĐ
-> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN TANDTC - ÁP DỤNG TRỌNG TÂM]  
-> **Đường dẫn file gốc:** [`Nghị quyết 01-2004-NQ-HĐTP 28-04-2004 hướng dẫn qđ BTTH ngoài HĐ.pdf`](_Ban_goc/Nghị quyết 01-2004-NQ-HĐTP 28-04-2004 hướng dẫn qđ BTTH ngoài HĐ.pdf)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết 01-2004-NQ-HĐTP 28-04-2004 hướng dẫn qđ BTTH ngoài HĐ.pdf`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2001-2004-NQ-H%C4%90TP%2028-04-2004%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20q%C4%91%20BTTH%20ngo%C3%A0i%20H%C4%90.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

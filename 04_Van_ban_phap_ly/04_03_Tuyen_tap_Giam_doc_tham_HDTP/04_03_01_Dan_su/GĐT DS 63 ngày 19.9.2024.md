@@ -1,6 +1,6 @@
 # 📖 GĐT DS 63 NGÀY 19.9.2024
 > **Trạng thái:** ⚖️ [QUYẾT ĐỊNH GIÁM ĐỐC THẨM HĐTP TANDTC - ÁN TƯƠNG TỰ]  
-> **Đường dẫn file gốc:** [`GĐT DS 63 ngày 19.9.2024.pdf`](_Ban_goc/GĐT DS 63 ngày 19.9.2024.pdf)  
+> **Đường dẫn file gốc:** [`GĐT DS 63 ngày 19.9.2024.pdf`](_Ban_goc/G%C4%90T%20DS%2063%20ng%C3%A0y%2019.9.2024.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `GĐT DS 63 ngày 19.9.2024.pdf` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_03_Tuyen_tap_Giam_doc_tham_HDTP\04_03_01_Dan_su\GĐT DS 63 ngày 19.9.2024.pdf"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_03_Tuyen_tap_Giam_doc_tham_HDTP/04_03_01_Dan_su/_Ban_goc/GĐT DS 63 ngày 19.9.2024.pdf"`

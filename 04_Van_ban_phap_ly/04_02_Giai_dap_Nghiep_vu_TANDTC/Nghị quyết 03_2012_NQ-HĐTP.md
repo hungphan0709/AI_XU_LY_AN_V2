@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT 03_2012_NQ-HĐTP
-> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN TANDTC - ÁP DỤNG TRỌNG TÂM]  
-> **Đường dẫn file gốc:** [`Nghị quyết 03_2012_NQ-HĐTP.docx`](_Ban_goc/Nghị quyết 03_2012_NQ-HĐTP.docx)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết 03_2012_NQ-HĐTP.docx`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2003_2012_NQ-H%C4%90TP.docx)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

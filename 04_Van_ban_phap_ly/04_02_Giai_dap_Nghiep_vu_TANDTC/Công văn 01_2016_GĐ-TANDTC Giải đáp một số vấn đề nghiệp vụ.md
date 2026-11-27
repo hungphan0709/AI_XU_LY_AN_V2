@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN 01_2016_GĐ-TANDTC GIẢI ĐÁP MỘT SỐ VẤN ĐỀ NGHIỆP VỤ
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn 01_2016_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.docx`](_Ban_goc/Công văn 01_2016_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.docx)  
+> **Đường dẫn file gốc:** [`Công văn 01_2016_GĐ-TANDTC Giải đáp một số vấn đề nghiệp vụ.docx`](_Ban_goc/C%C3%B4ng%20v%C4%83n%2001_2016_G%C4%90-TANDTC%20Gi%E1%BA%A3i%20%C4%91%C3%A1p%20m%E1%BB%99t%20s%E1%BB%91%20v%E1%BA%A5n%20%C4%91%E1%BB%81%20nghi%E1%BB%87p%20v%E1%BB%A5.docx)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

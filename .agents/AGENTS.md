@@ -56,7 +56,7 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 1. **Tiền sử & Chế độ hồ sơ:** Xác định đơn mới/bổ sung/trùng lặp/khiếu nại lại TB cũ; gắn cờ **công văn chuyển đơn** (hạn trả lời, nơi báo cáo). Phân rõ: *(a) Đã rút HS gốc (đủ `BL ...`)* vs. *(b) Chưa rút HS (chỉ Đơn + BA)* — nếu *(b)*, KHÔNG đòi hỏi `(BL ...)`, đánh giá ngay khả năng *Trả lời đơn không cần rút HS* hay *Đề xuất rút HS* (QC 75).
 2. **Chủ thể, Thời hiệu & Chốt chặn Thẩm quyền (Đ2, Đ4 NQ 01/2025):**
    - *Thuộc TANDTC:* BA/QĐ có hiệu lực của TAND cấp tỉnh, TANDCC (cũ), Tòa Phúc thẩm TANDTC.
-   - *Thuộc TAND cấp tỉnh (UBTP):* BA/QĐ của **TAND cấp huyện / TAND khu vực** *(k6, k7 Đ4)* → **BẮT BUỘC cảnh báo** chọn: *(1)* Chuyển đơn về TAND cấp tỉnh (`Early Exit` → Option `7`), hoặc *(2)* Báo cáo rút lên TANDTC khi *"xét thấy cần thiết"* *(k3 Đ2)*.
+   - *Thuộc TAND cấp tỉnh (UBTP):* BA/QĐ của **TAND cấp huyện / TAND khu vực** *(k6, k7 Đ4)* → **BẮT BUỘC cảnh báo** chọn: *(1)* Chuyển đơn về TAND cấp tỉnh (`Early Exit` → Văn bản trung gian), hoặc *(2)* Báo cáo rút lên TANDTC khi *"xét thấy cần thiết"* *(k3 Đ2)*.
 3. **Phân tách GĐT vs. Tái thẩm & Tình trạng THA:** Đánh giá GĐT / TT / Cả hai (nếu có tài liệu mới phải kiểm đủ **3 tiêu chí**: *Tính mới*, *Tính hợp pháp*, *Giá trị chứng minh*). Kiểm tra **tình trạng THA & người thứ ba ngay tình**: đã thi hành/bán đấu giá/sang tên chưa, có cần **Tạm đình chỉ THA** khẩn cấp không?
 4. **Đánh giá `Early Exit` & Q&A:** Nêu căn cứ `Early Exit` (nếu thuộc Mục I.4); liệt kê tài liệu thiếu, mâu thuẫn Đơn–ST–PT và đặt câu hỏi `Q1, Q2...` kèm giả định.
 - **🛑 DỪNG (Checkpoint 2):** Chờ User trả lời Q&A và chốt **Tiếp Bước 3** hay **`Early Exit` sang Bước 5.5**.

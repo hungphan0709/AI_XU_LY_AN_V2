@@ -69,7 +69,7 @@
     <rect x="635" y="150" width="265" height="155" class="card-bg"/>
     <rect x="650" y="165" width="95" height="22" rx="4" fill="#004d26"/>
     <text x="697" y="180" class="tag" fill="#00d26a" text-anchor="middle">NGHIỆP VỤ TANDTC</text>
-    <text x="650" y="210" class="card-title">⚖️ 05_Quy_trinh_Chuc_danh/</text>
+    <text x="650" y="210" class="card-title">⚖️ 05_Quy_trinh_va_Pham_vi_Chuc_danh/</text>
     <text x="650" y="235" class="card-desc">• Cẩm nang nghiệp vụ GĐKT 01/2025</text>
     <text x="650" y="255" class="card-desc">• Quy chế 75, TB 383, TB 679 TANDTC</text>
     <text x="650" y="275" class="card-desc">• Phân cấp thẩm quyền TANDTC / Tỉnh</text>
@@ -86,28 +86,28 @@
     <rect x="980" y="150" width="280" height="155" class="card-bg" stroke="#00d26a" stroke-width="1.8"/>
     <rect x="995" y="165" width="115" height="22" rx="4" fill="#004d26"/>
     <text x="1052" y="180" class="tag" fill="#00d26a" text-anchor="middle">PHÔI TRỰC QUAN</text>
-    <text x="995" y="210" class="card-title">📄 templates/demo_phoi_*.docx</text>
-    <text x="995" y="235" class="card-desc">• demo_phoi_to_trinh_truc_quan.docx</text>
-    <text x="995" y="255" class="card-desc">• demo_phoi_khang_nghi_truc_quan.docx</text>
-    <text x="995" y="275" class="card-desc" fill="#00d26a" font-weight="700">★ Sửa trực tiếp bằng Word cực dễ!</text>
+    <text x="995" y="210" class="card-title">📄 templates/base_* &amp; demo_phoi_*</text>
+    <text x="995" y="235" class="card-desc">• base_to_trinh, base_khang_nghi, base_thong_bao</text>
+    <text x="995" y="255" class="card-desc">• 3 Phôi Trực Quan (Tờ trình, KN, Thông báo)</text>
+    <text x="995" y="275" class="card-desc" fill="#00d26a" font-weight="700">★ Bảo toàn 100% VML &amp; Sửa dễ trên Word!</text>
 
     <!-- Card 3.2 -->
     <rect x="1280" y="150" width="275" height="155" class="card-bg"/>
     <rect x="1295" y="165" width="80" height="22" rx="4" fill="#1f3d3d"/>
     <text x="1335" y="180" class="tag" fill="#33cccc" text-anchor="middle">QUY CHUẨN THỂ THỨC</text>
-    <text x="1295" y="210" class="card-title">📑 03 &amp; 04_template_*.md</text>
-    <text x="1295" y="235" class="card-desc">• 03_template_to_trinh.md</text>
-    <text x="1295" y="255" class="card-desc">• 04_template_khang_nghi.md</text>
-    <text x="1295" y="275" class="card-desc">• Thông số chi tiết cm, dxa, font chữ</text>
+    <text x="1295" y="210" class="card-title">📑 03–06_template_*.md</text>
+    <text x="1295" y="235" class="card-desc">• 03_to_trinh &amp; 04_khang_nghi</text>
+    <text x="1295" y="255" class="card-desc">• 05_thong_bao &amp; 06_van_ban_trung_gian</text>
+    <text x="1295" y="275" class="card-desc">• Chuẩn cm, dxa, font &amp; case_registry.json</text>
 
     <!-- Card 3.3 -->
     <rect x="1575" y="150" width="275" height="155" class="card-bg"/>
     <rect x="1590" y="165" width="90" height="22" rx="4" fill="#4d1f24"/>
     <text x="1635" y="180" class="tag" fill="#ff6666" text-anchor="middle">KHUÔN SCHEMA</text>
-    <text x="1590" y="210" class="card-title">🧩 demo_*_payload.json</text>
-    <text x="1590" y="235" class="card-desc">• demo_payload.json (Tờ trình)</text>
-    <text x="1590" y="255" class="card-desc">• demo_khang_nghi_payload.json</text>
-    <text x="1590" y="275" class="card-desc">• Khuôn mẫu chuẩn trường, chống lỗi</text>
+    <text x="1590" y="210" class="card-title">🧩 payload_schema.py &amp; demo</text>
+    <text x="1590" y="235" class="card-desc">• payload_schema.py (Single Contract)</text>
+    <text x="1590" y="255" class="card-desc">• docx_utils.py &amp; paths_config.py</text>
+    <text x="1590" y="275" class="card-desc">• verify_system.py kiểm định 100%</text>
   </g>
 
   <!-- ========================================== -->
@@ -131,21 +131,21 @@
     <rect x="680" y="440" width="560" height="175" class="card-bg" stroke="#4da3ff" stroke-width="2"/>
     <rect x="700" y="455" width="140" height="22" rx="4" fill="#004d26"/>
     <text x="770" y="470" class="tag" fill="#00d26a" text-anchor="middle">KHUNG ĐIỀU HÀNH TỐI CAO</text>
-    <text x="700" y="500" class="card-title">🧠 .agents/AGENTS.md (Quy trình 6 Bước + 7 Checkpoints)</text>
+    <text x="700" y="500" class="card-title">🧠 .agents/AGENTS.md (Quy trình 6 Bước + 8 Checkpoints)</text>
     <text x="700" y="525" class="card-desc">• Bước 1: Khởi tạo, xác nhận văn bản pháp lý &amp; Khóa hiệu lực luật</text>
-    <text x="700" y="545" class="card-desc">• Bước 2: Kiểm tra tiền sử đơn, điều kiện thụ lý &amp; Q&amp;A Thẩm tra viên</text>
-    <text x="700" y="565" class="card-desc">• Bước 3: Dòng thời gian (Timeline) &amp; Phân rã 100% yêu cầu khiếu nại</text>
-    <text x="700" y="585" class="card-desc">• Bước 4: Ma trận đối chiếu Chứng cứ - Điều luật &amp; Soi lỗi ngoài đơn</text>
-    <text x="700" y="605" class="card-desc">• Bước 5: Đề xuất 2 phương án | Bước 5.5: Menu 6 Option bắt buộc</text>
+    <text x="700" y="545" class="card-desc">• Bước 2: Tiền sử đơn, chế độ HS, thẩm quyền NQ 01, THA &amp; Early Exit</text>
+    <text x="700" y="565" class="card-desc">• Bước 3: Timeline, Cây vấn đề cốt lõi &amp; Phân rã 100% yêu cầu đơn</text>
+    <text x="700" y="585" class="card-desc">• Bước 4: Đánh giá toàn diện 4 trụ cột (Số học) &amp; Ma trận đối chiếu</text>
+    <text x="700" y="605" class="card-desc">• Bước 5: Phản biện ngược &amp; Đa phương án | 5.5: Menu động theo hướng</text>
 
     <!-- Card 2.3 -->
     <rect x="1270" y="440" width="370" height="175" class="card-bg" stroke="#ffaa00" stroke-width="1.8"/>
     <rect x="1290" y="455" width="130" height="22" rx="4" fill="#4d3300"/>
     <text x="1355" y="470" class="tag" fill="#ffcc00" text-anchor="middle">CHỐT CHẶN BƯỚC 5.5</text>
-    <text x="1290" y="500" class="card-title">🔒 scripts/.temp/ (Auto Cleanup)</text>
-    <text x="1290" y="525" class="card-desc">• Bắt buộc hiển thị Menu 6 Option lựa chọn</text>
-    <text x="1290" y="545" class="card-desc">• DỪNG LẠI chờ Thẩm tra viên chọn số Option</text>
-    <text x="1290" y="565" class="card-desc">• Khóa chống tự ý sinh file nếu chưa chọn Option</text>
+    <text x="1290" y="500" class="card-title">🔒 scripts/.temp/ &amp; snapshots/</text>
+    <text x="1290" y="525" class="card-desc">• Hiển thị Menu động theo phương án đã chốt ở Bước 5</text>
+    <text x="1290" y="545" class="card-desc">• DỪNG LẠI chờ Thẩm tra viên chọn rõ số xuất file</text>
+    <text x="1290" y="565" class="card-desc">• Lưu snapshot tái sử dụng Giai đoạn 2 sau duyệt Tờ trình</text>
     <text x="1290" y="585" class="card-desc">• Sinh payload JSON tạm &amp; Tự động xóa sạch sau xuất</text>
   </g>
 
@@ -158,30 +158,30 @@
 
     <!-- Card 4.1 -->
     <rect x="210" y="745" width="480" height="135" class="card-bg" stroke="#00d26a" stroke-width="1.8"/>
-    <rect x="230" y="760" width="125" height="20" rx="4" fill="#004d26"/>
-    <text x="292" y="774" class="tag" fill="#00d26a" text-anchor="middle">ĐỘNG CƠ TRỰC QUAN</text>
-    <text x="230" y="805" class="card-title">🚀 universal_visual_filler.py</text>
-    <text x="230" y="828" class="card-desc">• Rót dữ liệu vào Phôi Trực Quan trong &lt; 0.1 giây</text>
-    <text x="230" y="848" class="card-desc">• Hỗ trợ cả Tờ trình và Quyết định Kháng nghị</text>
-    <text x="230" y="868" class="card-desc" fill="#00d26a" font-weight="700">★ Thẩm tra viên tự sửa mẫu trên Word không cần code!</text>
+    <rect x="230" y="760" width="145" height="20" rx="4" fill="#004d26"/>
+    <text x="302" y="774" class="tag" fill="#00d26a" text-anchor="middle">ĐỘNG CƠ MASTER</text>
+    <text x="230" y="805" class="card-title">🚀 export_dossier.py (All-in-One)</text>
+    <text x="230" y="828" class="card-desc">• 01 lệnh xuất trọn bộ (Đơn/Đa phương án, Thông báo, VB trung gian)</text>
+    <text x="230" y="848" class="card-desc">• Tự xếp thư mục 01_ mới nhất (Rollback an toàn) &amp; Lưu snapshot</text>
+    <text x="230" y="868" class="card-desc" fill="#00d26a" font-weight="700">★ Kèm universal_visual_filler.py cho Phôi Trực Quan!</text>
 
     <!-- Card 4.2 -->
     <rect x="720" y="745" width="480" height="135" class="card-bg"/>
     <rect x="740" y="760" width="90" height="20" rx="4" fill="#003366"/>
     <text x="785" y="774" class="tag" fill="#4da3ff" text-anchor="middle">SCRIPT GỐC</text>
     <text x="740" y="805" class="card-title">📝 export_to_trinh.py &amp; export_khang_nghi.py</text>
-    <text x="740" y="828" class="card-desc">• Xuất tự động nạp từ base XML gốc TANDTC</text>
-    <text x="740" y="848" class="card-desc">• Dry-run mode, File-lock check, Placeholder scan</text>
-    <text x="740" y="868" class="card-desc">• Tốc độ xuất &lt; 0.5 giây</text>
+    <text x="740" y="828" class="card-desc">• Xuất tự động nạp từ base XML gốc TANDTC (&lt; 0.5 giây)</text>
+    <text x="740" y="848" class="card-desc">• Dry-run mode, File-lock check, Placeholder &amp; Cross-check</text>
+    <text x="740" y="868" class="card-desc">• Đồng bộ chức danh TTV/TKV &amp; Thẩm phán TANDTC / bậc 3</text>
 
     <!-- Card 4.3 -->
     <rect x="1230" y="745" width="480" height="135" class="card-bg"/>
-    <rect x="1250" y="760" width="80" height="20" rx="4" fill="#004d26"/>
-    <text x="1290" y="774" class="tag" fill="#00d26a" text-anchor="middle">OPTION 5</text>
+    <rect x="1250" y="760" width="110" height="20" rx="4" fill="#004d26"/>
+    <text x="1305" y="774" class="tag" fill="#00d26a" text-anchor="middle">BÁO CÁO 6 BƯỚC</text>
     <text x="1250" y="805" class="card-title">📑 export_6step_report.py</text>
     <text x="1250" y="828" class="card-desc">• Xuất Báo cáo Toàn diện Nghiên cứu Hồ sơ 6 Bước (.docx)</text>
-    <text x="1250" y="848" class="card-desc">• Bảng ma trận Navy, zebra row, callout box trạng thái khóa</text>
-    <text x="1250" y="868" class="card-desc">• Xuất ngay trong 1s, chấm dứt việc tự sinh code mất 5 phút</text>
+    <text x="1250" y="848" class="card-desc">• Bảng 4 trụ cột, Bảng kiểm số học, Phản biện ngược, Callout</text>
+    <text x="1250" y="868" class="card-desc">• Xuất độc lập hoặc ghép --with-report trong &lt; 1 giây</text>
   </g>
 
   <!-- ========================================== -->

@@ -31,10 +31,10 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
   - **Cột 1 (Trái):** `6.74 cm` (`3822 dxa`)
   - **Cột 2 (Phải):** `10.02 cm` (`5681 dxa`)
 - **Hàng 1 – Cột 1** *(căn giữa, `firstLine = 0`, `After = 6pt`)*:
-  - Dòng 1: `TOÀ ÁN NHÂN DÂN TỐI CAO` — **`13pt`, thường (không đậm), IN HOA**.
+  - Dòng 1: `TÒA ÁN NHÂN DÂN TỐI CAO` — **`13pt`, thường (không đậm), IN HOA**.
   - Dòng 2: **`{{DON_VI_TRINH}}`** *(mặc định: `VỤ GIÁM ĐỐC KIỂM TRA II`)* — **`13pt`, IN ĐẬM, IN HOA**, kèm **đường kẻ ngang VML màu đen (`Straight Connector 3`, nét `0.5pt`, `from="28.85pt,16.2pt" to="150.85pt,16.2pt"`)** căn giữa bên dưới (bảo toàn từ phôi XML gốc).
 - **Hàng 1 – Cột 2** *(căn giữa, `firstLine = 0`, `After = 6pt`)*:
-  - Dòng 1: **`CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM`** — **`13pt`, IN ĐẬM, IN HOA**.
+  - Dòng 1: **`CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM`** — **`13pt`, IN ĐẬM, IN HOA**.
   - Dòng 2: **`Độc lập - Tự do - Hạnh phúc`** — **`14pt`, IN ĐẬM**, kèm **đường kẻ ngang VML màu đen (`Straight Connector 4`, nét `0.25pt`, `from="70.05pt,1.1pt" to="202.05pt,1.1pt"`)** căn giữa bên dưới (bảo toàn từ phôi XML gốc).
 - **Hàng 2 – Cột 1:** Để trống.
 - **Hàng 2 – Cột 2:** *`Hà Nội, ngày {{NGAY}} tháng {{THANG}} năm {{NAM}}`* — **`14pt`, IN NGHIÊNG**, căn giữa, `firstLine = 0`, `Before = 12pt`, `After = 6pt`.
@@ -149,12 +149,12 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ## 3. Chuẩn Cấu Trúc Dữ Liệu JSON Đầu Vào (Step 5.5 $\rightarrow$ Step 6 Schema)
 
-Sau khi User xác nhận **`"OK"`** và chọn **Option 1** hoặc **Option 3** ở Bước 5.5/6, AI xuất file JSON theo đúng cấu trúc dưới đây để truyền vào `export_to_trinh.py`:
+Sau khi User chọn rõ phương án xuất văn bản tại **Menu động Bước 5.5** *(ví dụ: `1` – Chỉ Tờ trình, `3` – Trọn bộ, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_to_trinh.py`](scripts/export_to_trinh.py))*:
 
 ```json
 {
   "metadata": {
-    "co_quan_cap_tren": "TOÀ ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
     "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
     "dia_danh": "Hà Nội",
     "ngay_trinh": "05",
@@ -216,7 +216,7 @@ Sau khi User xác nhận **`"OK"`** và chọn **Option 1** hoặc **Option 3** 
 
 ## 4. Quy Trình Chạy Script Xuất File & Kiểm Soát Chất Lượng (Step 6 Quality Gate)
 
-Luôn chạy 2 bước tuần tự (**Dry-run kiểm tra trước $\rightarrow$ Xuất file chính thức sau**) bằng Python trong `.venv`:
+Khi chạy độc lập `export_to_trinh.py` (ngoài động cơ Master [`export_dossier.py`](scripts/export_dossier.py)), chạy 2 bước tuần tự (**Dry-run kiểm tra trước $\rightarrow$ Xuất file chính thức sau**) bằng Python chính thức của hệ thống:
 
 ```powershell
 # Bước 1: Dry-run kiểm tra lỗi placeholder & tính nhất quán dữ liệu (chưa ghi file)

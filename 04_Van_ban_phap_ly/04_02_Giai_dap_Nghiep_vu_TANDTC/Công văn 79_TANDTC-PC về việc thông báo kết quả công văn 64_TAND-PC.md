@@ -1,6 +1,6 @@
 # 📖 CÔNG VĂN 79_TANDTC-PC VỀ VIỆC THÔNG BÁO KẾT QUẢ CÔNG VĂN 64_TAND-PC
 > **Trạng thái:** 🟣 [CÔNG VĂN / GIẢI ĐÁP NGHIỆP VỤ TANDTC - THAM KHẢO ĐƯỜNG LỐI]  
-> **Đường dẫn file gốc:** [`Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf`](_Ban_goc/Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf)  
+> **Đường dẫn file gốc:** [`Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf`](_Ban_goc/C%C3%B4ng%20v%C4%83n%2079_TANDTC-PC%20v%E1%BB%81%20vi%E1%BB%87c%20th%C3%B4ng%20b%C3%A1o%20k%E1%BA%BFt%20qu%E1%BA%A3%20c%C3%B4ng%20v%C4%83n%2064_TAND-PC.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_02_Giai_dap_Nghiep_vu_TANDTC\Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Công văn 79_TANDTC-PC về việc thông báo kết quả công văn 64_TAND-PC.pdf"`

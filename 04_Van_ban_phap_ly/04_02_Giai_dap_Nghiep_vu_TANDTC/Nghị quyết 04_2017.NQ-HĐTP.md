@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT 04_2017.NQ-HĐTP
-> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN TANDTC - ÁP DỤNG TRỌNG TÂM]  
-> **Đường dẫn file gốc:** [`Nghị quyết 04_2017.NQ-HĐTP.PDF`](_Ban_goc/Nghị quyết 04_2017.NQ-HĐTP.PDF)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết 04_2017.NQ-HĐTP.PDF`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%2004_2017.NQ-H%C4%90TP.PDF)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---
@@ -12,4 +12,4 @@
 
 > [!NOTE] File gốc `Nghị quyết 04_2017.NQ-HĐTP.PDF` là tài liệu scan hoặc định dạng đặc thù.
 > Để đọc chính xác 100%, hãy sử dụng lệnh:
-> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly\04_02_Giai_dap_Nghiep_vu_TANDTC\Nghị quyết 04_2017.NQ-HĐTP.PDF"`
+> `python 01_Flow_Xu_Ly_Don/scripts/fast_reader.py --input "04_Van_ban_phap_ly/04_02_Giai_dap_Nghiep_vu_TANDTC/_Ban_goc/Nghị quyết 04_2017.NQ-HĐTP.PDF"`

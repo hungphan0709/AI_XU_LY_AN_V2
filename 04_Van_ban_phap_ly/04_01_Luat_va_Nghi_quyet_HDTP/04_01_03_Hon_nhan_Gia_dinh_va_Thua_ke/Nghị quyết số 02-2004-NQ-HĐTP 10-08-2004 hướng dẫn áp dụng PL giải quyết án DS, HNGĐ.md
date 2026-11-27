@@ -1,6 +1,6 @@
 # 📖 NGHỊ QUYẾT SỐ 02-2004-NQ-HĐTP 10-08-2004 HƯỚNG DẪN ÁP DỤNG PL GIẢI QUYẾT ÁN DS, HNGĐ
-> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN TANDTC - ÁP DỤNG TRỌNG TÂM]  
-> **Đường dẫn file gốc:** [`Nghị quyết số 02-2004-NQ-HĐTP 10-08-2004 hướng dẫn áp dụng PL giải quyết án DS, HNGĐ.pdf`](_Ban_goc/Nghị quyết số 02-2004-NQ-HĐTP 10-08-2004 hướng dẫn áp dụng PL giải quyết án DS, HNGĐ.pdf)  
+> **Trạng thái:** 🔵 [NGHỊ QUYẾT HỘI ĐỒNG THẨM PHÁN / QUỐC HỘI - ÁP DỤNG TRỌNG TÂM]  
+> **Đường dẫn file gốc:** [`Nghị quyết số 02-2004-NQ-HĐTP 10-08-2004 hướng dẫn áp dụng PL giải quyết án DS, HNGĐ.pdf`](_Ban_goc/Ngh%E1%BB%8B%20quy%E1%BA%BFt%20s%E1%BB%91%2002-2004-NQ-H%C4%90TP%2010-08-2004%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C3%A1p%20d%E1%BB%A5ng%20PL%20gi%E1%BA%A3i%20quy%E1%BA%BFt%20%C3%A1n%20DS%2C%20HNG%C4%90.pdf)  
 > *File Markdown này được chuẩn hóa bởi `sync_legal_knowledge.py` phục vụ đọc siêu tốc trong quy trình xử lý án.*
 
 ---

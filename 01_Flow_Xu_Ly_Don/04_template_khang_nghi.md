@@ -81,7 +81,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 ### ⚡ Thành phần 6: Phần `QUYẾT ĐỊNH:`
 - **Tiêu đề:** **`QUYẾT ĐỊNH:`** — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 12pt`, `After = 12pt`, `line = 1.0`.
 - **Điều 1:** `1. Kháng nghị Bản án {{LOAI_BAN_AN_PT}} số {{SO_BA_PT}} ngày {{NGAY_BA_PT}} của {{TOA_AN_PT}} về vụ án ...` — `14pt`, đứng thường, `firstLine = 1.0 cm`, `After = 5pt`, `line = 1.15`.
-- **Điều 2:** `2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử {{THU_TUC}}, hủy ...` — `14pt`, đứng thường, `firstLine = 1.0 cm`, `After = 5pt`, `line = 1.15`.
+- **Điều 2:** `2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử {{THU_TUC}}, hủy ...` *(Lưu ý theo khoản 3 Điều 2 Nghị quyết số 01/2025/NQ-HĐTP: nếu Chánh án TANDTC kháng nghị bản án, quyết định của TAND cấp huyện / TAND khu vực thì ghi `Giao Ủy ban Thẩm phán Tòa án nhân dân tỉnh/thành phố ... xét xử {{THU_TUC}}...`; trường hợp hủy sơ thẩm giao xét xử lại phải giao **TAND khu vực** có thẩm quyền, không giao TAND cấp huyện cũ)* — `14pt`, đứng thường, `firstLine = 1.0 cm`, `After = 5pt`, `line = 1.15`.
 - **Điều 3 *(nếu có tạm đình chỉ thi hành án)*:** `3. Tạm đình chỉ thi hành Bản án {{LOAI_BAN_AN_PT}} số {{SO_BA_PT}} ngày {{NGAY_BA_PT}} của {{TOA_AN_PT}} cho đến khi có Quyết định {{THU_TUC}}.` — `14pt`, đứng thường, `firstLine = 1.0 cm`, `After = 12pt`, `line = 1.15`.
 
 ---
@@ -111,7 +111,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ## 3. Chuẩn Cấu Trúc Dữ Liệu JSON Đầu Vào (Step 5.5 $\rightarrow$ Step 6 Schema)
 
-Sau khi User xác nhận **`"OK"`** và chọn **Option 2** hoặc **Option 3** ở Bước 5.5/6, AI xuất file JSON theo đúng cấu trúc dưới đây để truyền vào `export_khang_nghi.py`:
+Sau khi User chọn rõ phương án xuất Quyết định Kháng nghị tại **Menu động Bước 5.5** *(ví dụ: `2` – Chỉ QĐ Kháng nghị, `3` – Trọn bộ Kháng nghị, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_khang_nghi.py`](scripts/export_khang_nghi.py))*:
 
 ```json
 {
@@ -175,7 +175,7 @@ Sau khi User xác nhận **`"OK"`** và chọn **Option 2** hoặc **Option 3** 
 
 ## 4. Quy Trình Chạy Script Xuất File & Kiểm Soát Chất Lượng (Step 6 Quality Gate)
 
-Luôn chạy 2 bước tuần tự (**Dry-run kiểm tra trước $\rightarrow$ Xuất file chính thức sau**) bằng Python trong `.venv`:
+Khi chạy độc lập `export_khang_nghi.py` (ngoài động cơ Master [`export_dossier.py`](scripts/export_dossier.py)), chạy 2 bước tuần tự (**Dry-run kiểm tra trước $\rightarrow$ Xuất file chính thức sau**) bằng Python chính thức của hệ thống:
 
 ```powershell
 # Bước 1: Dry-run kiểm tra placeholder & tính nhất quán dữ liệu (chưa ghi file)
