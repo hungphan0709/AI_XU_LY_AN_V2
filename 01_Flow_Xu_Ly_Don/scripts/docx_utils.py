@@ -17,7 +17,8 @@ from docx.shared import Cm, Pt, RGBColor
 FONT_NAME = "Times New Roman"
 
 PLACEHOLDER_RE = re.compile(r"\{\{[^}]+\}\}")
-UNFILLED_MARKER_RE = re.compile(r"\[CẦN ĐIỀN[^\]]*\]")
+UNFILLED_MARKER_RE = re.compile(r"\[CẦN (?:ĐIỀN|SOẠN)[^\]]*\]")
+VERIFY_MARKER_RE = re.compile(r"\[CẦN KIỂM CHỨNG[^\]]*\]")
 
 
 def ensure_utf8_stdout():
@@ -315,12 +316,53 @@ def collect_all_text(doc):
 
 def scan_unfilled_tokens(text):
     """
-    Quét sót placeholder {{...}} và thẻ thiếu dữ liệu [CẦN ĐIỀN...].
+    Quét sót placeholder {{...}} và thẻ thiếu dữ liệu [CẦN ĐIỀN...] / [CẦN SOẠN...].
     Trả về (placeholders_list, unfilled_markers_list).
     """
     placeholders = sorted(set(PLACEHOLDER_RE.findall(text)))
     unfilled_markers = sorted(set(UNFILLED_MARKER_RE.findall(text)))
     return placeholders, unfilled_markers
+
+
+def scan_verify_markers(text):
+    """Quét thẻ [CẦN KIỂM CHỨNG...] để cảnh báo cán bộ rà soát trước khi trình ký."""
+    matches = VERIFY_MARKER_RE.findall(text or "")
+    return sorted(set(matches)), len(matches)
+
+
+def add_page_number_footer(doc, size_pt=12, color=None):
+    """Thêm số trang tự động (field PAGE) căn giữa ở Footer chuẩn Times New Roman."""
+    for sec in doc.sections:
+        sec.different_first_page_header_footer = False
+        footer = sec.footer
+        p = footer.paragraphs[0] if footer.paragraphs else footer.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(0)
+        r_begin = p.add_run()
+        set_run_font(r_begin, size_pt=size_pt, color=color)
+        fld_begin = OxmlElement("w:fldChar")
+        fld_begin.set(qn("w:fldCharType"), "begin")
+        r_begin._r.append(fld_begin)
+
+        r_instr = p.add_run()
+        set_run_font(r_instr, size_pt=size_pt, color=color)
+        instr = OxmlElement("w:instrText")
+        instr.set(qn("xml:space"), "preserve")
+        instr.text = " PAGE "
+        r_instr._r.append(instr)
+
+        r_sep = p.add_run()
+        set_run_font(r_sep, size_pt=size_pt, color=color)
+        fld_sep = OxmlElement("w:fldChar")
+        fld_sep.set(qn("w:fldCharType"), "separate")
+        r_sep._r.append(fld_sep)
+
+        r_end = p.add_run()
+        set_run_font(r_end, size_pt=size_pt, color=color)
+        fld_end = OxmlElement("w:fldChar")
+        fld_end.set(qn("w:fldCharType"), "end")
+        r_end._r.append(fld_end)
 
 
 def slugify_vn(text):

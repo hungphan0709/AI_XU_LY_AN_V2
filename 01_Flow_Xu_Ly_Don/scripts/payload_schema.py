@@ -194,9 +194,17 @@ def normalize_payload(raw_data):
     )
     meta["don_vi_trinh"] = (meta.get("don_vi_trinh") or DEFAULT_DON_VI).strip()
 
-    # Ngày bản án ST / PT
+    # Ngày bản án ST / PT (hỗ trợ mượt vụ án chỉ có Bản án Sơ thẩm có hiệu lực — không qua Phúc thẩm)
     meta["ngay_ba_pt"] = meta.get("ngay_ba_pt") or meta.get("ngay_tuyen_pt") or ""
     meta["ngay_ba_st"] = meta.get("ngay_ba_st") or meta.get("ngay_tuyen_st") or ""
+    if not str(meta.get("so_ba_pt") or "").strip() and str(meta.get("so_ba_st") or "").strip():
+        meta["so_ba_pt"] = meta["so_ba_st"]
+        if not str(meta.get("ngay_ba_pt") or "").strip() and str(meta.get("ngay_ba_st") or "").strip():
+            meta["ngay_ba_pt"] = meta["ngay_ba_st"]
+        if not str(meta.get("toa_an_pt") or "").strip() and str(meta.get("toa_an_st") or "").strip():
+            meta["toa_an_pt"] = meta["toa_an_st"]
+        if not str(meta.get("loai_ban_an_pt") or "").strip():
+            meta["loai_ban_an_pt"] = meta.get("loai_ban_an_st") or f"{meta.get('loai_vu_an') or 'dân sự'} sơ thẩm"
 
     # Ngày ký / ngày trình
     ngay_chung = meta.get("ngay_trinh") or meta.get("ngay_ky") or meta.get("ngay") or ""
@@ -378,7 +386,17 @@ def build_khang_nghi_payload(norm_data):
                 x.get("text", "") if isinstance(x, dict) else str(x)
                 for x in m4.get("noi_dung_phan_tich", [])
             ]
-        kn["xet_thay"] = [x for x in xt if str(x).strip()]
+        formatted_xt = []
+        for idx, raw_para in enumerate([x for x in xt if str(x).strip()], 1):
+            s = str(raw_para).strip()
+            # Chuẩn hóa tiền tố đánh số của Tờ trình "1) ..." -> chuẩn QĐ Kháng nghị "[1]. ..."
+            m_tt_num = re.match(r"^(\d+)\)\s+(.*)$", s)
+            if m_tt_num:
+                s = f"[{m_tt_num.group(1)}]. {m_tt_num.group(2)}"
+            elif not re.match(r"^\[\d+\]\.", s):
+                s = f"[{idx}]. {s}"
+            formatted_xt.append(s)
+        kn["xet_thay"] = formatted_xt
 
     if "quyet_dinh" not in kn or not kn["quyet_dinh"]:
         qd_list = m4.get("noi_dung_khang_nghi") or []

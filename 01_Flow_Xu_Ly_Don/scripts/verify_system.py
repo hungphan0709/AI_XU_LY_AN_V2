@@ -474,8 +474,53 @@ def check_7_dry_run_smoke_tests():
         err(f"Lỗi phân loại vòng đời văn bản pháp lý: NQ={s_nq} | TTDS={s_ttds} | LDD2003={s_ldd} | AL={s_al}")
         local_errs += 1
 
+    # 7.8 Kiểm thử bổ sung: Bản án sơ thẩm có hiệu lực (không có PT), thẻ [CẦN SOẠN]/[CẦN KIỂM CHỨNG], fast_reader & visual filler
+    try:
+        import fast_reader
+        import universal_visual_filler as uvf
+
+        # a) Bản án sơ thẩm có hiệu lực luôn (không có so_ba_pt)
+        st_only = json.loads(json.dumps(tt_data))
+        st_only["metadata"]["so_ba_pt"] = ""
+        st_only["metadata"]["ngay_ba_pt"] = ""
+        st_only["metadata"]["toa_an_pt"] = ""
+        st_only["metadata"]["loai_ban_an_pt"] = ""
+        st_only["metadata"]["so_ba_st"] = "146/2023/DS-ST"
+        st_only["metadata"]["ngay_ba_st"] = "05/10/2023"
+        st_only["metadata"]["toa_an_st"] = "Tòa án nhân dân huyện Mỏ Cày Nam"
+        norm_st = ps.normalize_payload(st_only)
+        if norm_st["metadata"]["so_ba_pt"] != "146/2023/DS-ST" or "sơ thẩm" not in norm_st["metadata"]["loai_ban_an_pt"].lower():
+            err("Lỗi fallback bản án sơ thẩm có hiệu lực trong payload_schema!")
+            local_errs += 1
+
+        # b) Quét [CẦN SOẠN...] (chặn) và [CẦN KIỂM CHỨNG] (cảnh báo)
+        _, unfilled_t = du.scan_unfilled_tokens("Đoạn 1 [CẦN SOẠN NỘI DUNG]")
+        v_tags, v_cnt = du.scan_verify_markers("Ngày tuyên [CẦN KIỂM CHỨNG] và bút lục [CẦN KIỂM CHỨNG]")
+        if not unfilled_t or v_cnt != 2 or not v_tags:
+            err("Lỗi bộ quét thẻ [CẦN SOẠN...] / [CẦN KIỂM CHỨNG] trong docx_utils!")
+            local_errs += 1
+
+        # c) fast_reader đọc .docx
+        docx_out = fast_reader.read_docx(cfg.BASE_TO_TRINH_TEMPLATE)
+        if "TỜ TRÌNH" not in docx_out:
+            err("Smoke test fast_reader.read_docx thất bại!")
+            local_errs += 1
+
+        # d) universal_visual_filler dry-run với allow_draft=True
+        with contextlib.redirect_stdout(sink):
+            uvf.fill_template(
+                os.path.join(cfg.TEMPLATES_DIR, "demo_phoi_thong_bao_truc_quan.docx"),
+                {"{{NGUOI_GUI_DON}}": "Ông Nguyễn Văn A"},
+                "_smoke_uvf.docx",
+                dry_run=True,
+                allow_draft=True,
+            )
+    except Exception as e:
+        err(f"Smoke test bổ sung (ST-only / markers / fast_reader / visual_filler) thất bại: {e}")
+        local_errs += 1
+
     if local_errs == 0:
-        ok("Toàn bộ bài kiểm thử tự động (Dry-run, Tờ trình rút gọn, Option 7, Báo cáo 6 bước toàn diện, Zero Hallucination, bảo toàn run, vòng đời luật) PASS 100%")
+        ok("Toàn bộ bài kiểm thử tự động (Dry-run, Đa phương án A/B/C, ST-only, Zero Hallucination, fast_reader, visual_filler, bảo toàn run, vòng đời luật) PASS 100%")
 
 
 def main():

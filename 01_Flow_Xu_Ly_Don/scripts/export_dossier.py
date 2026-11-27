@@ -259,8 +259,33 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
 
     if os.path.exists(template_path):
         doc = docx.Document(template_path)
+        d4_lines = [ln.strip() for ln in str(d4).splitlines() if ln.strip()]
+        d4_first = d4_lines[0] if d4_lines else str(d4)
+        d4_extra = d4_lines[1:] if len(d4_lines) > 1 else []
+        replacements["{{DOAN_4_THONG_BAO_KET_LUAN}}"] = d4_first
+
+        d4_para = None
         for p in du.iter_document_paragraphs(doc):
+            if d4_extra and "{{DOAN_4_THONG_BAO_KET_LUAN}}" in p.text:
+                d4_para = p
             du.replace_tags_preserve_format(p, replacements)
+
+        # Tách các dòng bổ sung của Đoạn 4 thành đoạn văn độc lập chuẩn thụt lề 1.06 cm
+        if d4_para is not None and d4_extra:
+            anchor = d4_para._p
+            for extra_line in d4_extra:
+                new_p = doc.add_paragraph()
+                du.format_para(
+                    new_p,
+                    align=WD_ALIGN_PARAGRAPH.JUSTIFY,
+                    first_line_cm=1.06,
+                    before_pt=6,
+                    after_pt=6,
+                    line_spacing=1.15,
+                )
+                du.set_run_font(new_p.add_run(extra_line), size_pt=14)
+                anchor.addnext(new_p._p)
+                anchor = new_p._p
     else:
         doc = docx.Document()
         sec = doc.sections[0]
@@ -282,11 +307,12 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         r_t = p_t.add_run(f"THÔNG BÁO\nGIẢI QUYẾT ĐƠN ĐỀ NGHỊ {thu_tuc}")
         du.set_run_font(r_t, size_pt=14, bold=True)
 
-        for line in [d1, d2, d3, d4]:
-            p = doc.add_paragraph()
-            du.format_para(p, align=WD_ALIGN_PARAGRAPH.JUSTIFY, first_line_cm=1.06, after_pt=6, before_pt=6, line_spacing=1.15)
-            r = p.add_run(line)
-            du.set_run_font(r, size_pt=14)
+        for raw_block in [d1, d2, d3, d4]:
+            for line in [ln.strip() for ln in str(raw_block).splitlines() if ln.strip()]:
+                p = doc.add_paragraph()
+                du.format_para(p, align=WD_ALIGN_PARAGRAPH.JUSTIFY, first_line_cm=1.06, after_pt=6, before_pt=6, line_spacing=1.15)
+                r = p.add_run(line)
+                du.set_run_font(r, size_pt=14)
 
     full_text = du.collect_all_text(doc)
     placeholders, unfilled = du.scan_unfilled_tokens(full_text)
@@ -294,6 +320,14 @@ def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
         errors.append(f"Thông báo còn sót placeholder chưa điền: {placeholders}")
     if unfilled:
         (warnings if allow_draft else errors).append(f"Thông báo còn thẻ thiếu dữ liệu: {unfilled}")
+    verify_tags, verify_cnt = du.scan_verify_markers(full_text)
+    if verify_cnt:
+        warnings.append(f"Thông báo còn {verify_cnt} vị trí gắn nhãn cần kiểm chứng trước khi phát hành: {verify_tags}")
+
+    for label, val in (("Số bản án", so_ba), ("Ngày bản án", ngay_ba)):
+        val_s = str(val or "").strip()
+        if val_s and val_s != "..." and val_s not in full_text:
+            warnings.append(f"Thông báo không thấy nhắc tới {label} ('{val_s}') trong nội dung — cần rà soát tính nhất quán.")
 
     for w in warnings:
         print(f"  [WARN]  {w}")
@@ -335,12 +369,13 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
 
     tieu_de = vbtg.get("tieu_de") or default_title
     trich_yeu = vbtg.get("trich_yeu") or default_sub
-    so_vb = vbtg.get("so_van_ban") or "        /TANDTC-Vụ II"
+    don_vi = meta.get("don_vi_trinh") or ps.DEFAULT_DON_VI
+    don_vi_short = re.sub(r"^VỤ\s+GIÁM\s+ĐỐC\s+KIỂM\s+TRA\s+", "Vụ ", don_vi, flags=re.IGNORECASE).strip() or "Vụ GĐKT"
+    so_vb = vbtg.get("so_van_ban") or f"        /TANDTC-{don_vi_short}"
     ngay = meta.get("ngay_ky") or meta.get("ngay_trinh") or "    "
     thang = meta.get("thang_ky") or meta.get("thang_trinh") or "    "
     nam = meta.get("nam_ky") or meta.get("nam_trinh") or "2026"
     dia_danh = meta.get("dia_danh") or "Hà Nội"
-    don_vi = meta.get("don_vi_trinh") or ps.DEFAULT_DON_VI
 
     doc = docx.Document()
     sec = doc.sections[0]
@@ -351,7 +386,7 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
     sec.left_margin = Cm(3.0)
     sec.right_margin = Cm(2.0)
 
-    # Bảng 1: Quốc hiệu - Tiêu ngữ - Số văn bản - Ngày tháng
+    # Bảng 1: Quốc hiệu - Tiêu ngữ - Đường kẻ phân cách - Số văn bản - Ngày tháng
     tbl = doc.add_table(rows=1, cols=2)
     du.set_no_borders(tbl)
     du.set_table_widths_and_indent(tbl, 9060, [3822, 5238], 0)
@@ -363,6 +398,7 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
         [
             (meta.get("co_quan_cap_tren", ps.DEFAULT_CO_QUAN), 12, False, False),
             (f"\n{don_vi}", 12, True, False),
+            ("\n──────────", 11, False, False),
             (f"\nSố: {so_vb}", 13, False, False),
         ],
         align=WD_ALIGN_PARAGRAPH.CENTER,
@@ -374,6 +410,7 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
         [
             ("CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", 12, True, False),
             ("\nĐộc lập - Tự do - Hạnh phúc", 13, True, False),
+            ("\n──────────────────", 11, False, False),
             (f"\n{dia_danh}, ngày {ngay} tháng {thang} năm {nam}", 13, False, True),
         ],
         align=WD_ALIGN_PARAGRAPH.CENTER,
@@ -425,8 +462,9 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
     for nn in noi_nhan:
         export_to_trinh.add_rich_para(cl, [(str(nn), 11, False, False)], align=WD_ALIGN_PARAGRAPH.LEFT, first_line_cm=0, after_pt=1)
 
+    chuc_danh_cb_upper = (meta.get("chuc_danh_ky_tkv") or "Thư ký viên").strip().upper()
     chuc_danh_ky = vbtg.get("chuc_danh_ky") or (
-        "TL. CHÁNH ÁN\nVỤ TRƯỞNG" if loai != "de_xuat_rut_ho_so" else "THƯ KÝ VIÊN"
+        "TL. CHÁNH ÁN\nVỤ TRƯỞNG" if loai != "de_xuat_rut_ho_so" else chuc_danh_cb_upper
     )
     nguoi_ky = vbtg.get("nguoi_ky") or meta.get("ho_ten_tkv") or "[CẦN ĐIỀN NGƯỜI KÝ]"
     export_to_trinh.add_rich_para(
@@ -450,6 +488,9 @@ def build_van_ban_trung_gian(payload, output_path, dry_run=False, allow_draft=Fa
         errors.append(f"Văn bản trung gian còn sót placeholder: {placeholders}")
     if unfilled:
         (warnings if allow_draft else errors).append(f"Văn bản trung gian còn thẻ thiếu dữ liệu: {unfilled}")
+    verify_tags, verify_cnt = du.scan_verify_markers(full_text)
+    if verify_cnt:
+        warnings.append(f"Văn bản trung gian còn {verify_cnt} vị trí cần kiểm chứng: {verify_tags}")
 
     for w in warnings:
         print(f"  [WARN]  {w}")
@@ -594,7 +635,7 @@ def export_multi_options(data, case_dir, case_slug, only_to_trinh=False, dry_run
 
 def _save_case_snapshot(data, case_slug):
     """Lưu bản sao dữ liệu đã chốt vào .temp/snapshots/ để tái sử dụng nhanh ở Giai đoạn 2 (sau duyệt Tờ trình)."""
-    snap_dir = os.path.join(TEMP_DIR, "snapshots")
+    snap_dir = cfg.SNAPSHOTS_DIR
     os.makedirs(snap_dir, exist_ok=True)
     snap_path = os.path.join(snap_dir, f"{case_slug}.json")
     with open(snap_path, "w", encoding="utf-8") as f:
@@ -708,6 +749,7 @@ def main():
                 dry_run=args.dry_run,
                 don_vi_trinh=meta.get("don_vi_trinh", ps.DEFAULT_DON_VI),
                 thu_tuc=meta.get("thu_tuc", "GIÁM ĐỐC THẨM"),
+                allow_draft=args.allow_draft,
             )
             exported_files.append(file_6step)
 

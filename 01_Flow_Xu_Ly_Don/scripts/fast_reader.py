@@ -16,6 +16,7 @@ import os
 import shutil
 import sys
 import threading
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths_config as cfg
@@ -318,6 +319,9 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
                 )
             return "\n".join(output)
 
+        # Tự động dọn thư mục cache ảnh cũ quá 14 ngày (tránh phình dung lượng ổ đĩa)
+        prune_old_rendered_cache(max_age_days=14)
+
         # Render ảnh vào .temp/rendered_cache/<safe_name>_<hash8>/ (hash gồm đường dẫn + size + mtime chống cache cũ)
         if not out_dir:
             base_name = os.path.splitext(os.path.basename(file_path))[0].strip()
@@ -408,6 +412,29 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
         return "\n".join(output)
     finally:
         doc.close()
+
+
+def prune_old_rendered_cache(max_age_days=14):
+    """Tự động dọn các thư mục cache ảnh scan đã cũ quá max_age_days ngày."""
+    if not os.path.exists(DEFAULT_CACHE_ROOT):
+        return 0
+    cutoff = time.time() - max_age_days * 86400
+    removed = 0
+    try:
+        for entry in os.listdir(DEFAULT_CACHE_ROOT):
+            full = os.path.join(DEFAULT_CACHE_ROOT, entry)
+            try:
+                if os.path.getmtime(full) < cutoff:
+                    if os.path.isdir(full):
+                        shutil.rmtree(full, ignore_errors=True)
+                    else:
+                        os.remove(full)
+                    removed += 1
+            except OSError:
+                pass
+    except OSError:
+        pass
+    return removed
 
 
 def clean_rendered_cache():

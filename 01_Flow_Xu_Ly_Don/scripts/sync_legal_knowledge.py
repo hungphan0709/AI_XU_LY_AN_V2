@@ -89,7 +89,11 @@ def convert_doc_to_docx(doc_path):
         finally:
             doc.Close(False)
         return docx_path
-    except Exception:
+    except ImportError:
+        print(f"  [WARN] Không thể tự chuyển file .doc cũ '{os.path.basename(doc_path)}' (máy chưa cài pywin32/Word) — vui lòng lưu sang .docx.")
+        return None
+    except Exception as e:
+        print(f"  [WARN] Lỗi chuyển đổi file .doc '{os.path.basename(doc_path)}': {e}")
         return None
     finally:
         if word is not None:
@@ -130,8 +134,8 @@ def extract_text_from_docx(docx_path):
 def extract_text_from_pdf(pdf_path):
     """Trích xuất text từ file PDF có lớp chữ; tự nhận diện PDF scan theo tỷ lệ trang có chữ."""
     try:
-        import fitz
-        doc = fitz.open(pdf_path)
+        import pymupdf
+        doc = pymupdf.open(pdf_path)
         try:
             total = len(doc)
             if total == 0:
@@ -150,7 +154,8 @@ def extract_text_from_pdf(pdf_path):
             return "\n".join(pages_text)
         finally:
             doc.close()
-    except Exception:
+    except Exception as e:
+        print(f"  [WARN] Không thể trích xuất lớp chữ PDF '{os.path.basename(pdf_path)}': {e}")
         return None
 
 

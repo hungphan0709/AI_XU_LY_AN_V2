@@ -246,6 +246,9 @@ def validate_document(doc, kn_data, allow_draft=False):
         errors.append(f"Còn sót placeholder chưa điền: {placeholders}")
     if unfilled:
         (warnings if allow_draft else errors).append(f"Còn thẻ thiếu dữ liệu bắt buộc: {unfilled}")
+    verify_tags, verify_cnt = du.scan_verify_markers(full_text)
+    if verify_cnt:
+        warnings.append(f"Còn {verify_cnt} vị trí gắn nhãn cần kiểm chứng trước khi phát hành: {verify_tags}")
 
     meta = kn_data.get("metadata", {})
     nguoi_ky = (kn_data.get("ky_duyet") or {}).get("ho_ten_nguoi_ky", "")
@@ -327,13 +330,25 @@ def build_khang_nghi(data, out_path, dry_run=False, allow_draft=False):
         for qd in qds.values():
             add_kn_para(doc, str(qd), size_pt=14, first_line_cm=1.0, before_pt=5, after_pt=0, line_spacing=1.15)
 
-    # 7. Bảng 2: Nơi nhận & Chữ ký
-    noi_nhan = kn_data.get("noi_nhan") or [
-        "- Như Điều 3;",
-        "- VKSNDTC (để biết);",
-        "- TAND cấp tỉnh;",
-        "- Lưu hồ sơ vụ án.",
-    ]
+    # 7. Bảng 2: Nơi nhận & Chữ ký (tự khớp số Điều & đơn vị trình, tránh cứng "- Như Điều 3;")
+    if kn_data.get("noi_nhan"):
+        noi_nhan = kn_data["noi_nhan"]
+    else:
+        don_vi = meta.get("don_vi_trinh") or ps.DEFAULT_DON_VI
+        toa_pt = meta.get("toa_an_pt") or "Tòa án nhân dân cấp phúc thẩm"
+        noi_nhan = [
+            "- Chánh án TANDTC (để báo cáo);",
+            f"- {meta.get('vu_vksndtc') or 'Vụ 9 - VKSNDTC'} (kèm hồ sơ vụ án);",
+            f"- {toa_pt};",
+        ]
+        if meta.get("toa_an_st") and meta.get("toa_an_st") != toa_pt:
+            noi_nhan.append(f"- {meta['toa_an_st']};")
+        if isinstance(qds, list) and len(qds) >= 3:
+            noi_nhan.append(f"- {meta.get('co_quan_thads') or 'Cơ quan Thi hành án dân sự có thẩm quyền'};")
+        noi_nhan.extend([
+            "- Các đương sự (theo địa chỉ);",
+            f"- Lưu: VT, {don_vi} (03 bản).",
+        ])
     raw_kd = kn_data.get("ky_duyet") or {}
     ky_duyet = {
         "chuc_danh_lines": raw_kd.get("chuc_danh_lines") or ["KT. CHÁNH ÁN", "PHÓ CHÁNH ÁN"],

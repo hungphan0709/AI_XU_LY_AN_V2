@@ -19,6 +19,7 @@ BASE_THONG_BAO_TEMPLATE = os.path.join(TEMPLATES_DIR, "base_thong_bao_tld_tandtc
 
 TEMP_DIR = os.path.join(SCRIPTS_DIR, ".temp")
 RENDERED_CACHE_DIR = os.path.join(TEMP_DIR, "rendered_cache")
+SNAPSHOTS_DIR = os.path.join(TEMP_DIR, "snapshots")
 REGISTRY_PATH = os.path.join(FLOW_DIR, "case_registry.json")
 
 DOSSIER_INPUT_DIR = os.path.join(ROOT_DIR, "02_Ho_so")

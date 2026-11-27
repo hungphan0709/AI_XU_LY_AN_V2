@@ -43,8 +43,8 @@ def set_run_font(run, size_pt=13, bold=False, italic=False, color=COLOR_TEXT):
 
 
 def add_formatted_runs(p, text, default_size=13, default_color=COLOR_TEXT):
-    """Phân giải chuỗi có **in đậm** và *in nghiêng* thành các run chuẩn."""
-    pattern = re.compile(r"(\*\*.*?\*\*|\*[^*]+\*)")
+    """Phân giải chuỗi có **in đậm**, *in nghiêng* và `mã/nhãn` thành các run sạch đẹp (không sót backtick)."""
+    pattern = re.compile(r"(\*\*.*?\*\*|\*[^*]+\*|`[^`]+`)")
     parts = pattern.split(text)
     for part in parts:
         if not part:
@@ -55,6 +55,9 @@ def add_formatted_runs(p, text, default_size=13, default_color=COLOR_TEXT):
         elif part.startswith("*") and part.endswith("*") and len(part) >= 2:
             r = p.add_run(part[1:-1])
             set_run_font(r, size_pt=default_size, bold=False, italic=True, color=default_color)
+        elif part.startswith("`") and part.endswith("`") and len(part) >= 2:
+            r = p.add_run(part[1:-1])
+            set_run_font(r, size_pt=default_size, bold=False, italic=False, color=COLOR_PRIMARY)
         else:
             r = p.add_run(part)
             set_run_font(r, size_pt=default_size, bold=False, italic=False, color=default_color)
@@ -158,7 +161,7 @@ def _split_md_row(stripped_line):
 
 
 def build_doc_from_markdown(md_text, out_path, title_case="", subtitle="", dry_run=False,
-                            don_vi_trinh=ps.DEFAULT_DON_VI, thu_tuc="GIÁM ĐỐC THẨM"):
+                            don_vi_trinh=ps.DEFAULT_DON_VI, thu_tuc="GIÁM ĐỐC THẨM", allow_draft=False):
     doc = docx.Document()
 
     for s in doc.sections:
@@ -168,11 +171,13 @@ def build_doc_from_markdown(md_text, out_path, title_case="", subtitle="", dry_r
         s.right_margin = Cm(2.0)
         s.page_width = Cm(21.0)
         s.page_height = Cm(29.7)
+    du.add_page_number_footer(doc, size_pt=12, color=COLOR_MUTED)
 
     don_vi_label = (don_vi_trinh or ps.DEFAULT_DON_VI).strip().upper()
     thu_tuc_label = (thu_tuc or "GIÁM ĐỐC THẨM").strip().upper()
 
     t_header = doc.add_table(rows=1, cols=2)
+    du.set_no_borders(t_header)
     t_header.alignment = WD_TABLE_ALIGNMENT.CENTER
     t_header.autofit = False
     t_header.columns[0].width = Cm(7.5)
@@ -302,6 +307,25 @@ def build_doc_from_markdown(md_text, out_path, title_case="", subtitle="", dry_r
 
     flush_table()
     flush_callout()
+
+    full_text = du.collect_all_text(doc)
+    placeholders, unfilled = du.scan_unfilled_tokens(full_text)
+    errors = []
+    warnings = []
+    if placeholders:
+        errors.append(f"Báo cáo 6 bước còn sót placeholder: {placeholders}")
+    if unfilled:
+        (warnings if allow_draft else errors).append(f"Báo cáo 6 bước còn thẻ thiếu dữ liệu: {unfilled}")
+    verify_tags, verify_cnt = du.scan_verify_markers(full_text)
+    if verify_cnt:
+        warnings.append(f"Báo cáo 6 bước còn {verify_cnt} vị trí gắn nhãn cần kiểm chứng: {verify_tags}")
+
+    for w in warnings:
+        print(f"  [WARN]  {w}")
+    if errors:
+        for e in errors:
+            print(f"  [ERROR] {e}")
+        raise ValueError("Dừng xuất Báo cáo 6 bước: " + "; ".join(errors))
 
     if dry_run:
         print(f"[DRY-RUN OK] Báo cáo 6 bước hợp lệ 100% (chưa ghi file): {out_path}")

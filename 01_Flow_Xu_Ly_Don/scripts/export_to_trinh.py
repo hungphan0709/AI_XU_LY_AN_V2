@@ -292,12 +292,15 @@ def validate_document(doc, norm_data, allow_draft=False):
     errors, warnings = ps.validate_payload(norm_data, "to_trinh", allow_draft=allow_draft)
     full_text = collect_all_text(doc)
 
-    # 1. Quét sót placeholder {{...}} và thẻ thiếu dữ liệu [CẦN ĐIỀN...]
+    # 1. Quét sót placeholder {{...}}, thẻ thiếu dữ liệu [CẦN ĐIỀN/SOẠN...] & cảnh báo [CẦN KIỂM CHỨNG]
     placeholders, unfilled = du.scan_unfilled_tokens(full_text)
     if placeholders:
         errors.append(f"Còn sót placeholder chưa điền: {placeholders}")
     if unfilled:
         (warnings if allow_draft else errors).append(f"Còn thẻ thiếu dữ liệu bắt buộc: {unfilled}")
+    verify_tags, verify_cnt = du.scan_verify_markers(full_text)
+    if verify_cnt:
+        warnings.append(f"Còn {verify_cnt} vị trí gắn nhãn cần kiểm chứng trước khi trình ký: {verify_tags}")
 
     # 2. Cross-consistency check (bỏ qua giá trị rỗng hoặc '...')
     meta = norm_data.get("metadata", {})
@@ -392,7 +395,12 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
             m_sub = re.match(r"^(-\s+)([^:]+)(:\s*.*)$", item)
             if m_num:
                 add_rich_para(doc, [(m_num.group(1), 14, True, False), (" " + m_num.group(2), 14, False, False)])
-            elif m_sub:
+            elif (
+                m_sub
+                and len(m_sub.group(2).strip()) <= 65
+                and "." not in m_sub.group(2)
+                and ";" not in m_sub.group(2)
+            ):
                 add_rich_para(doc, [(m_sub.group(1), 14, False, False), (m_sub.group(2), 14, False, True), (m_sub.group(3), 14, False, False)])
             else:
                 add_body_para(doc, item, size_pt=14)
