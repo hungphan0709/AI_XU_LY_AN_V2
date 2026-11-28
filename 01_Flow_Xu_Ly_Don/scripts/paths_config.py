@@ -22,6 +22,7 @@ RENDERED_CACHE_DIR = os.path.join(TEMP_DIR, "rendered_cache")
 SNAPSHOTS_DIR = os.path.join(TEMP_DIR, "snapshots")
 REGISTRY_PATH = os.path.join(FLOW_DIR, "case_registry.json")
 
+DOCS_DIR = os.path.join(FLOW_DIR, "docs")
 DOSSIER_INPUT_DIR = os.path.join(ROOT_DIR, "02_Ho_so")
 OUTPUT_ROOT_DIR = os.path.join(ROOT_DIR, "03_Ket_qua_Xu_ly")
 LEGAL_DOCS_DIR = os.path.join(ROOT_DIR, "04_Van_ban_phap_ly")

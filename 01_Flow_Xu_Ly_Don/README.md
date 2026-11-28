@@ -94,7 +94,11 @@ flowchart TD
    - `fast_reader.py` đọc sạch nội dung văn bản text hoặc ghép đôi trang scan (`--stitch 2`) để đọc song song trong 1 turn.
    - `AGENTS.md` duy trì trạng thái cố định qua 6 bước (+ Cổng khóa 5.5) và 8 điểm dừng (Human Checkpoints).
 
-3. **Phân vùng 3 - Khuôn mẫu chuẩn (`templates/`, `03/04/05/06_template_*.md`, `payload_schema.py`, `docx_utils.py`, `demo_*.json`, `case_registry.json`):**
+3. **Phân vùng 3 - Khuôn mẫu chuẩn & Sổ tay (`templates/`, `docs/`, `03/04/05/06_template_*.md`, `payload_schema.py`, `docx_utils.py`, `demo_*.json`, `case_registry.json`):**
+   - **Sổ tay & Cẩm nang nghiệp vụ Tầng 2 (`docs/`):**
+     + [01_So_tay_4_tru_cot_va_bang_kiem_so_hoc.md](docs/01_So_tay_4_tru_cot_va_bang_kiem_so_hoc.md): Sổ tay 4 trụ cột đánh giá toàn diện bản án & Bảng kiểm số học.
+     + [02_Cam_nang_chuyen_tiep_NQ_01_2025.md](docs/02_Cam_nang_chuyen_tiep_NQ_01_2025.md): Cẩm nang 3 lỗi hủy án & 4 bộ lọc chuyển tiếp NQ 01/2025/NQ-HĐTP.
+     + [03_Quy_chuan_menu_5_5_va_dong_co_xuat.md](docs/03_Quy_chuan_menu_5_5_va_dong_co_xuat.md): Quy chuẩn 4 kịch bản menu Checkpoint 5.5 và ánh xạ CLI export.
    - **Cơ chế Phôi Mẫu Word Trực Quan (Visual Template):** Cho phép Thẩm tra viên mở trực tiếp các file Word mẫu bằng Microsoft Word để sửa phông chữ, kẻ lại bảng, đổi màu hoặc thêm bớt các mục bằng chuột 100%:
      + [demo_phoi_to_trinh_truc_quan.docx](templates/demo_phoi_to_trinh_truc_quan.docx) (Mẫu Tờ trình trực quan)
      + [demo_phoi_khang_nghi_truc_quan.docx](templates/demo_phoi_khang_nghi_truc_quan.docx) (Mẫu Kháng nghị trực quan)
