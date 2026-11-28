@@ -37,6 +37,9 @@ clear_cell_paragraphs = du.clear_cell_paragraphs
 check_file_lock = du.check_file_lock
 collect_all_text = du.collect_all_text
 
+M4_NUM_PREFIX_RE = re.compile(r"^(\d+\))\s+(.*)$")
+M4_SUB_PREFIX_RE = re.compile(r"^(-\s+)([^:]+)(:\s*.*)$")
+
 
 def add_body_para(doc, text="", size_pt=14, bold=False, italic=False,
                   align=WD_ALIGN_PARAGRAPH.JUSTIFY, first_line_cm=1.25,
@@ -396,8 +399,8 @@ def build_to_trinh(data, out_path, dry_run=False, allow_draft=False):
         add_body_para(doc, str(m4["nhan_dinh_chung"]), size_pt=14)
     for item in m4.get("noi_dung_phan_tich", []):
         if isinstance(item, str):
-            m_num = re.match(r"^(\d+\))\s+(.*)$", item)
-            m_sub = re.match(r"^(-\s+)([^:]+)(:\s*.*)$", item)
+            m_num = M4_NUM_PREFIX_RE.match(item)
+            m_sub = M4_SUB_PREFIX_RE.match(item)
             if m_num:
                 add_rich_para(doc, [(m_num.group(1), 14, True, False), (" " + m_num.group(2), 14, False, False)])
             elif (

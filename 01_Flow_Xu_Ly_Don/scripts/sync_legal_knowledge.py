@@ -32,6 +32,9 @@ CHECKSUM_FILE = os.path.join(cfg.LEGAL_DOCS_DIR, ".legal_checksums.json")
 EXTRACTOR_VERSION = "v2"
 
 HISTORIC_YEAR_RE = re.compile(r"(?<!\d)(1959|1986|1987|1990|1991|1993|1995|2000|2003|2005|2010|2013|2014)(?!\d)")
+HEADING_CHUONG_RE = re.compile(r"^(CHƯƠNG|Chương)\s+[IVXLCDM0-9]+", re.IGNORECASE)
+HEADING_MUC_RE = re.compile(r"^(MỤC|Mục)\s+[IVXLCDM0-9]+", re.IGNORECASE)
+HEADING_DIEU_RE = re.compile(r"^(Điều|ĐIỀU)\s+\d+[\.:\s]")
 CURRENT_LAW_PATTERNS = (
     ("đất đai", ("2024",)),
     ("dân sự", ("2015",)),
@@ -140,11 +143,11 @@ def extract_text_from_docx(docx_path):
             txt = du.extract_para_text(element)
             if not txt:
                 continue
-            if re.match(r"^(CHƯƠNG|Chương)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
+            if HEADING_CHUONG_RE.match(txt):
                 lines.append(f"\n# {txt}\n")
-            elif re.match(r"^(MỤC|Mục)\s+[IVXLCDM0-9]+", txt, re.IGNORECASE):
+            elif HEADING_MUC_RE.match(txt):
                 lines.append(f"\n## {txt}\n")
-            elif re.match(r"^(Điều|ĐIỀU)\s+\d+[\.:\s]", txt):
+            elif HEADING_DIEU_RE.match(txt):
                 lines.append(f"\n### {txt}\n")
             else:
                 lines.append(txt)

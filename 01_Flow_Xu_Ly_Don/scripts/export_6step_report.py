@@ -36,6 +36,7 @@ COLOR_MUTED = RGBColor(90, 90, 90)      # Gray caption
 
 LIST_PREFIX_RE = re.compile(r"^(?:[-•*]|\d+[\.\)])\s")
 TABLE_SEP_RE = re.compile(r"^:?-{2,}:?$")
+CALLOUT_TITLE_RE = re.compile(r"\*\*\[(.*?)\]\*\*")
 
 
 def set_run_font(run, size_pt=13, bold=False, italic=False, color=COLOR_TEXT):
@@ -256,7 +257,7 @@ def build_doc_from_markdown(md_text, out_path, title_case="", subtitle="", dry_r
                 callout_lines = []
                 callout_title = ""
                 if "**[" in content:
-                    m = re.search(r"\*\*\[(.*?)\]\*\*", content)
+                    m = CALLOUT_TITLE_RE.search(content)
                     if m:
                         callout_title = f"[{m.group(1)}]"
                         content = content.replace(m.group(0), "").strip()

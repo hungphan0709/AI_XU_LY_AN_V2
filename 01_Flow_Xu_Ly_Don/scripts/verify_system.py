@@ -188,6 +188,7 @@ def check_5_templates_integrity():
     ]
     ascii_tag_re = re.compile(r"^\{\{[A-Z0-9_]+\}\}$")
     any_tag_re = re.compile(r"\{\{[^}]+\}\}")
+    xml_strip_re = re.compile(r"<[^>]+>")
     tb_tags = set()
     local_errs = 0
 
@@ -205,7 +206,7 @@ def check_5_templates_integrity():
             if check_vml and ("v:line" not in xml and "v:shape" not in xml and "Straight Connector" not in xml):
                 err(f"Phôi {fn} thiếu đường kẻ VML gốc!")
                 local_errs += 1
-            plain = re.sub(r"<[^>]+>", "", xml)
+            plain = xml_strip_re.sub("", xml)
             tags = sorted(set(any_tag_re.findall(plain)))
             bad_tags = [t for t in tags if not ascii_tag_re.match(t)]
             if bad_tags:
@@ -275,8 +276,9 @@ def check_6_case_registry_and_order():
     )
     local_errs = 0
     dates_in_display_order = []
+    case_folder_re = re.compile(r"^(\d+)_(.+)$")
     for idx, d in enumerate(dirs, 1):
-        m = re.match(r"^(\d+)_(.+)$", d)
+        m = case_folder_re.match(d)
         if not m:
             err(f"Thư mục '{d}' không theo định dạng '<Số>_Vu_<Ten_ho_so>'")
             local_errs += 1
@@ -638,6 +640,27 @@ def check_7_dry_run_smoke_tests():
         ok("Toàn bộ bài kiểm thử tự động (Dry-run, Đa phương án A/B/C, ST-only, Zero Hallucination, fast_reader, visual_filler, bảo toàn run, vòng đời luật) PASS 100%")
 
 
+def check_8_semantic_and_linkage_integrity():
+    print("\n[8] Kiểm định liên kết nội dung, thuật ngữ & cầu nối hệ thống (verify_linkages.py)")
+    import verify_linkages as vl
+    vl.ERRORS.clear()
+    vl.WARNINGS.clear()
+    sink = io.StringIO()
+    with contextlib.redirect_stdout(sink):
+        vl.check_1_architectural_partitions()
+        vl.check_2_judicial_canon_and_terminology()
+        vl.check_3_claim_groups_and_review_pillars()
+        vl.check_4_workflow_and_checkpoint_chain()
+        vl.check_5_regulatory_and_cẩm_nang_bridges()
+        vl.check_6_template_schema_and_placeholder_parity()
+        vl.check_7_visual_vs_base_template_parity()
+    if vl.ERRORS:
+        for e in vl.ERRORS:
+            err(f"Lỗi liên kết: {e}")
+    else:
+        ok("Toàn bộ 7 hạng mục liên kết nội dung, thuật ngữ và cầu nối hệ thống ĐẠT 100%")
+
+
 def main():
     print("=" * 68)
     print("  KIỂM ĐỊNH TOÀN VẸN HỆ THỐNG XỬ LÝ ÁN TANDTC (SYSTEM VERIFIER)")
@@ -649,6 +672,7 @@ def main():
     check_5_templates_integrity()
     check_6_case_registry_and_order()
     check_7_dry_run_smoke_tests()
+    check_8_semantic_and_linkage_integrity()
 
     print("\n" + "=" * 68)
     if ERRORS:

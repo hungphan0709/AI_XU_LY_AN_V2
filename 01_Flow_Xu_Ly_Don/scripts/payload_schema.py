@@ -12,6 +12,10 @@ Giải quyết triệt để:
 import copy
 import re
 
+TT_NUM_PREFIX_RE = re.compile(r"^(\d+)\)\s+(.*)$")
+BULLET_PREFIX_RE = re.compile(r"^[-•*]\s+(.*)$")
+KN_NUM_PREFIX_RE = re.compile(r"^\[\d+\]\.")
+
 
 DEFAULT_CO_QUAN = "TÒA ÁN NHÂN DÂN TỐI CAO"
 DEFAULT_DON_VI = "VỤ GIÁM ĐỐC KIỂM TRA II"
@@ -422,13 +426,13 @@ def build_khang_nghi_payload(norm_data):
         for idx, raw_para in enumerate([x for x in xt if str(x).strip()], 1):
             s = str(raw_para).strip()
             # Chuẩn hóa tiền tố đánh số của Tờ trình "1) ..." hoặc "- ..." -> chuẩn QĐ Kháng nghị "[1]. ..."
-            m_tt_num = re.match(r"^(\d+)\)\s+(.*)$", s)
-            m_bullet = re.match(r"^[-•*]\s+(.*)$", s)
+            m_tt_num = TT_NUM_PREFIX_RE.match(s)
+            m_bullet = BULLET_PREFIX_RE.match(s)
             if m_tt_num:
                 s = f"[{m_tt_num.group(1)}]. {m_tt_num.group(2)}"
             elif m_bullet:
                 s = f"[{idx}]. {m_bullet.group(1)}"
-            elif not re.match(r"^\[\d+\]\.", s):
+            elif not KN_NUM_PREFIX_RE.match(s):
                 s = f"[{idx}]. {s}"
             formatted_xt.append(s)
         kn["xet_thay"] = formatted_xt

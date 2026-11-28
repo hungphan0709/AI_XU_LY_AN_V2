@@ -44,10 +44,13 @@ import export_6step_report
 # Tái xuất hàm chuyển đổi 6 bước để tương thích ngược
 payload_to_6step_markdown = ps.payload_to_6step_markdown
 
+FOLDER_NUM_PREFIX_RE = re.compile(r"^\d+_")
+FOLDER_ENTRY_RE = re.compile(r"^(\d+)_(.+)$")
+
 
 def _strip_num_prefix(folder_name):
     """Tách bỏ tiền tố số thứ tự '01_' để lấy tên chuẩn 'Vu_...'."""
-    return re.sub(r"^\d+_", "", folder_name)
+    return FOLDER_NUM_PREFIX_RE.sub("", folder_name)
 
 
 def _load_registry():
@@ -179,7 +182,7 @@ def update_output_readme():
         cnt = 0
         for _r, _ds, _fs in os.walk(full):
             cnt += sum(1 for f in _fs if not f.startswith("~$") and f.lower().endswith(".docx"))
-        m = re.match(r"^(\d+)_(.+)$", entry)
+        m = FOLDER_ENTRY_RE.match(entry)
         stt = m.group(1) if m else "--"
         base = m.group(2) if m else entry
         ngay = "Mẫu" if "Mau_Template_Demo" in entry else _format_vn_date(reg.get(base, ""))

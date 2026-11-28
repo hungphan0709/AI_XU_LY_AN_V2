@@ -42,7 +42,7 @@ flowchart TD
         EXP_KN["export_khang_nghi.py (Xuất QĐ Kháng nghị chuẩn bản phát hành)"]
         EXP_6S["export_6step_report.py (Xuất Báo cáo toàn diện 6 bước)"]
         EXP_UVF["universal_visual_filler.py (Rót dữ liệu vào Phôi Mẫu Trực Quan)"]
-        VER["verify_system.py & paths_config.py (Kiểm định toàn vẹn & Cấu hình tập trung)"]
+        VER["verify_system.py, verify_linkages.py & paths_config.py (Kiểm định toàn vẹn & Liên kết)"]
     end
 
     subgraph OUTPUT["5. SẢN PHẨM HOÀN CHỈNH ĐẦU RA (GOM THEO TỪNG HỒ SƠ — 01_ MỚI NHẤT)"]
