@@ -1,0 +1,464 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "tieu_de_vu_an": "Tranh chấp về thừa kế tài sản và tranh chấp giao dịch dân sự",
+    "quan_he_tranh_chap": "Tranh chấp về thừa kế tài sản và tranh chấp giao dịch dân sự",
+    "loai_vu_an": "dân sự",
+    "so_ba_st": "126/2024/DS-ST",
+    "ngay_ba_st": "02/12/2024",
+    "toa_an_st": "Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang",
+    "so_ba_pt": "17/2025/QĐ-PT",
+    "ngay_ba_pt": "06/06/2025",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Bắc Giang (nay là Tòa án nhân dân tỉnh Bắc Ninh)",
+    "loai_ban_an_pt": "Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự",
+    "toa_an_tinh": "Tòa án nhân dân tỉnh Bắc Ninh",
+    "toa_an_huyen": "Tòa án nhân dân khu vực có thẩm quyền (kế thừa TAND huyện Hiệp Hòa, tỉnh Bắc Giang)",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tkv": "[CẦN ĐIỀN HỌ TÊN THẨM TRA VIÊN]",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "ho_ten_tham_phan": "Thẩm phán Tăng [CẦN ĐIỀN HỌ ĐỆM]",
+    "da_rut_ho_so": true,
+    "tinh_trang_tha": "Chưa rõ tình trạng thi hành án thực tế",
+    "luat_da_khoa": "BLDS 2005, BLDS 2015, Luật Đất đai 2013, NĐ 64/CP, Án lệ 55/2022/AL | BLTTDS 2015 (sđbs 2025), NQ 01/2025/NQ-HĐTP, NQ 326/2016/UBTVQH14, Luật TGPL 2017",
+    "ngay_trinh": "",
+    "thang_trinh": "",
+    "nam_trinh": "2026",
+    "ngay_ky": "",
+    "thang_ky": "",
+    "nam_ky": "2026",
+    "che_do_rut_gon": false
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Bà Quách Thị Thật",
+        "nam_sinh": "1953",
+        "dia_chi": "Tổ dân phố Tân Kết, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ (nay là xã Hiệp Hòa, tỉnh Bắc Ninh)",
+        "mo_ta": "Bà Quách Thị Thật, sinh năm 1953, địa chỉ: Tổ dân phố Tân Kết, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ (nay là xã Hiệp Hòa, tỉnh Bắc Ninh)",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Nguyễn Huy Thân, sinh năm 1998;",
+            "dia_chi": "Số 48, đường Lê Văn Thịnh, phường Suối Hoa, thành phố Bắc Ninh, tỉnh Bắc Ninh",
+            "mo_ta": "Ông Nguyễn Huy Thân, sinh năm 1998, địa chỉ: Số 48, đường Lê Văn Thịnh, phường Suối Hoa, thành phố Bắc Ninh, tỉnh Bắc Ninh"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Ông Quách Văn Hiền",
+        "nam_sinh": "1956",
+        "dia_chi": "Thôn Phúc Thắng 1, xã Hiệp Hòa, tỉnh Bắc Ninh (Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ)",
+        "mo_ta": "Ông Quách Văn Hiền, sinh năm 1956, địa chỉ: Thôn Phúc Thắng 1, xã Hiệp Hòa, tỉnh Bắc Ninh (Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ)",
+        "dai_dien": []
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Bà Quách Thị Luật",
+        "nam_sinh": "1952",
+        "dia_chi": "Tổ dân phố Tân Kết, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Quách Thị Luật, sinh năm 1952, địa chỉ: Tổ dân phố Tân Kết, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Quách Thị Hảo",
+        "nam_sinh": "1959",
+        "dia_chi": "Xóm Xi, xã Kha Sơn, huyện Phú Bình, tỉnh Thái Nguyên",
+        "mo_ta": "Bà Quách Thị Hảo, sinh năm 1959, địa chỉ: Xóm Xi, xã Kha Sơn, huyện Phú Bình, tỉnh Thái Nguyên",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Quách Thị Thơm",
+        "nam_sinh": "1962",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Quách Thị Thơm, sinh năm 1962, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Quách Thị Hương",
+        "nam_sinh": "1971",
+        "dia_chi": "Tổ dân phố Đức Thịnh, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Quách Thị Hương, sinh năm 1971, địa chỉ: Tổ dân phố Đức Thịnh, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Quách Thị Ngát",
+        "nam_sinh": "1965",
+        "dia_chi": "Số 4, ngách 16/3, ngõ 222, đường Lê Duẩn, quận Đống Đa, TP Hà Nội",
+        "mo_ta": "Bà Quách Thị Ngát, sinh năm 1965, địa chỉ: Số 4, ngách 16/3, ngõ 222, đường Lê Duẩn, quận Đống Đa, TP Hà Nội",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Quách Văn Hậu",
+        "nam_sinh": "1974",
+        "dia_chi": "Phòng 1108, CT 1A, CC Nam Đô, số 609 Trương Định, quận Hoàng Mai, TP Hà Nội",
+        "mo_ta": "Ông Quách Văn Hậu, sinh năm 1974, địa chỉ: Phòng 1108, CT 1A, CC Nam Đô, số 609 Trương Định, quận Hoàng Mai, TP Hà Nội",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Ngô Văn Dương",
+        "nam_sinh": "1989",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Anh Ngô Văn Dương, sinh năm 1989, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Ngô Văn Phương",
+        "nam_sinh": "1991",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Anh Ngô Văn Phương, sinh năm 1991, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Nguyễn Đức Nam",
+        "nam_sinh": "1968",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Nguyễn Đức Nam, sinh năm 1968, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Nguyễn Đình Cường",
+        "nam_sinh": "1973",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Nguyễn Đình Cường, sinh năm 1973, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Chu Thị Nguyên",
+        "nam_sinh": "1961",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Chu Thị Nguyên, sinh năm 1961, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Đinh Văn Tính",
+        "nam_sinh": "1958",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Đinh Văn Tính, sinh năm 1958, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Hồ Thị Quỳnh Nga",
+        "nam_sinh": "1970",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Hồ Thị Quỳnh Nga, sinh năm 1970, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Độ",
+        "nam_sinh": "1968",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Nguyễn Thị Độ, sinh năm 1968, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Liễu",
+        "nam_sinh": "1976",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Bà Nguyễn Thị Liễu, sinh năm 1976, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Quách Văn Khoa",
+        "nam_sinh": "1957",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Quách Văn Khoa, sinh năm 1957, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Ngô Văn Lượng",
+        "nam_sinh": "1967",
+        "dia_chi": "Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Ngô Văn Lượng, sinh năm 1967, địa chỉ: Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Hà Viết Ngọc",
+        "nam_sinh": "1973",
+        "dia_chi": "Tổ dân phố Trung Đồng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ông Hà Viết Ngọc, sinh năm 1973, địa chỉ: Tổ dân phố Trung Đồng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Ngô Kiều Ngọc",
+        "nam_sinh": "1976",
+        "dia_chi": "Phòng 1108, CT 1A, CC Nam Đô, số 609 Trương Định, quận Hoàng Mai, TP Hà Nội",
+        "mo_ta": "Bà Ngô Kiều Ngọc, sinh năm 1976, địa chỉ: Phòng 1108, CT 1A, CC Nam Đô, số 609 Trương Định, quận Hoàng Mai, TP Hà Nội",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ủy ban nhân dân thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang (cũ)",
+        "nam_sinh": "",
+        "dia_chi": "Huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ủy ban nhân dân thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang (cũ), địa chỉ: Huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ủy ban nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang (cũ)",
+        "nam_sinh": "",
+        "dia_chi": "Huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "mo_ta": "Ủy ban nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang (cũ), địa chỉ: Huyện Hiệp Hòa, tỉnh Bắc Giang cũ",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Ông Quách Văn Hiền",
+    "dia_chi_nguoi_gui": "Thôn Phúc Thắng 1, xã Hiệp Hòa, tỉnh Bắc Ninh (Tổ dân phố Phúc Thắng, thị trấn Thắng, huyện Hiệp Hòa, tỉnh Bắc Giang cũ)"
+  },
+  "muc_1_tom_tat": [
+    {
+      "tieu_de": "1. Yêu cầu khởi kiện của nguyên đơn (Bà Quách Thị Thật)",
+      "doan_van": [
+        "Cụ Quách Văn Lệ (chết ngày 02/12/2001) và cụ Dương Thị Đãi (chết ngày 11/06/2015) có 09 người con đẻ gồm: bà Quách Thị Luật, bà Quách Thị Thật, ông Quách Văn Hiền, bà Quách Thị Hảo, bà Quách Thị Thơm, bà Quách Thị Ngát, bà Quách Thị Hương, ông Quách Văn Hậu và bà Quách Thị Mùi (chết năm 2013, có 02 con là anh Ngô Văn Dương và anh Ngô Văn Phương). Theo đơn khởi kiện ngày 16/4/2021 và các đơn bổ sung, sửa đổi, bà Thật yêu cầu chia di sản thừa kế theo pháp luật của cụ Lệ và cụ Đãi gồm thửa đất số 34 (diện tích 4.651,8 m2 theo GCNQSDĐ số BU 344790 cấp ngày 30/6/2014 cho hộ cụ Dương Thị Đãi, đo thực tế 4.541,8 m2) cùng ngôi nhà cấp 4 xây dựng năm 2019; các thửa đất số 25 (384,4 m2, đo thực tế 373,5 m2), thửa số 20 (342,6 m2, đo thực tế 342,5 m2) và thửa số 22 (236,1 m2). Tại phiên tòa sơ thẩm, bà Thật rút yêu cầu chia thừa kế đối với thửa số 09 (195,7 m2) và thửa số 13 (762,4 m2); không công nhận bản di chúc đề ngày 09/6/2006 do ông Hiền xuất trình; không yêu cầu chia công sức đóng góp vào ngôi nhà cấp 4 và tự nguyện tặng cho kỷ phần được hưởng cho ông Quách Văn Hậu."
+      ]
+    },
+    {
+      "tieu_de": "2. Yêu cầu và ý kiến của bị đơn (Ông Quách Văn Hiền)",
+      "doan_van": [
+        "Bị đơn ông Quách Văn Hiền trình bày cụ Dương Thị Đãi trước khi chết có để lại bản di chúc viết tay ngày 09/6/2006 (nhờ bà Nguyễn Thị Lan viết hộ) để lại nhà đất tại thửa số 34 cho ông Hiền và ông Hậu. Ông Hiền đề nghị công nhận di chúc đối với thửa đất số 34 để chia đôi cho ông và ông Hậu (hoặc chia ông phần có ngôi nhà), chia thừa kế theo pháp luật đối với các thửa số 25, 20, 22; đồng thời yêu cầu tuyên vô hiệu các hợp đồng chuyển nhượng quyền sử dụng đất nông nghiệp năm 2016 giữa bà Quách Thị Thơm, ông Đinh Văn Tính, ông Quách Văn Hậu, bà Quách Thị Hương với ông Nguyễn Đức Nam - bà Nguyễn Thị Độ (thửa 370), ông Nguyễn Đình Cường - bà Nguyễn Thị Liễu (thửa 1409, 1533), bà Chu Thị Nguyên - ông Quách Văn Khoa (thửa 1675), ông Hà Viết Ngọc (thửa 323 m2) để chia thừa kế; yêu cầu chia vườn cây bạch đàn, 240 cây gỗ sưa, ngôi nhà gỗ kiểu cổ 5 gian, tiền bán bạch đàn 120.000.000 đồng và trích chia công sức đóng góp 10 vạn gạch cùng 50.000.000 đồng xây dựng ngôi nhà cấp 4. Ngoài ra, ngày 15/01/2024, ông Hiền có đơn bổ sung đề nghị giải quyết thêm thửa đất 570 m2 tại thôn Lạc Yên 3 nhưng Tòa án cấp sơ thẩm không thụ lý do nộp sau phiên họp công khai chứng cứ."
+      ]
+    },
+    {
+      "tieu_de": "3. Ý kiến của những người có quyền lợi, nghĩa vụ liên quan",
+      "doan_van": [
+        "Các bà Quách Thị Luật, Quách Thị Hảo, Quách Thị Thơm, Quách Thị Ngát, Quách Thị Hương, anh Ngô Văn Dương, anh Ngô Văn Phương thống nhất yêu cầu của nguyên đơn và tự nguyện tặng cho kỷ phần được hưởng cho ông Quách Văn Hậu. Bà Thơm và bà Hương đồng ý chia giá trị thửa 370 và phần đất nông nghiệp vượt định suất đã chuyển nhượng. Các hộ nhận chuyển nhượng đất (ông Cường - bà Liễu, bà Nguyên - ông Khoa, ông Nam - bà Độ, ông Ngọc) đề nghị Tòa án bảo vệ quyền lợi, không yêu cầu giải quyết hậu quả hợp đồng vô hiệu trong vụ án này. Bà Hồ Thị Quỳnh Nga nhất trí ý kiến ông Hiền; bà Ngô Kiều Ngọc, ông Đinh Văn Tính, ông Ngô Văn Lượng không có yêu cầu độc lập. UBND thị trấn Thắng và UBND huyện Hiệp Hòa xác nhận nguồn gốc đất nông nghiệp giao cho 04 nhân khẩu hộ cụ Lệ theo Quyết định số 385/QĐ-UB ngày 21/12/1998 (2.112 m2, bình quân 528 m2/khẩu) và xác nhận thửa 370 là đất khai hoang của cụ Lệ, cụ Đãi."
+      ]
+    }
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang quyết định:",
+    "so_tham_quyet_dinh": [
+      "Tuyên bản di chúc đề ngày 09/6/2006 người ký tên Dương Thị Đãi vô hiệu.",
+      "Tuyên hợp đồng chuyển nhượng QSDĐ ngày 05/3/2016 giữa bà Quách Thị Thơm, ông Đinh Văn Tính với ông Nguyễn Đức Nam, bà Nguyễn Thị Độ đối với thửa 370 (diện tích 306,9 m2) vô hiệu.",
+      "Không chấp nhận yêu cầu của ông Quách Văn Hiền về việc tuyên vô hiệu các hợp đồng chuyển nhượng QSDĐ nông nghiệp năm 2016 đối với thửa 1409 (288 m2), thửa 1533 (552 m2) và thửa 1675 (264 m2).",
+      "Xác định tổng giá trị di sản của cụ Lệ, cụ Đãi là 3.270.054.600 đồng, chia làm 09 kỷ phần (mỗi kỷ phần 363.339.400 đồng). Chia cho ông Quách Văn Hiền được quyền sử dụng diện tích 847 m2 (trong đó 40 m2 đất ở, 807,4 m2 đất CLN) tại thửa số 34 (trên đất có 05 cây gỗ sưa) và thửa số 22 (236,1 m2 CLN). Chia cho ông Quách Văn Hậu được quyền sử dụng 3.694,76 m2 (320 m2 đất ở, 3.374,76 m2 đất CLN) cùng tài sản gắn liền tại thửa số 34, thửa số 20 (342,5 m2 CLN), thửa số 25 (373,5 m2 CLN) và 13.640.000 đồng tiền chuyển nhượng vượt định suất đã nhận; chia cho bà Thơm 61.380.000 đồng và bà Hương 8.660.000 đồng (đã nhận tiền).",
+      "Đình chỉ giải quyết đối với yêu cầu của bà Quách Thị Thật về thửa 09, thửa 13; đình chỉ giải quyết đối với yêu cầu của ông Quách Văn Hiền về vườn cây bạch đàn (130 triệu), 240 cây gỗ sưa (720 triệu), ngôi nhà gỗ kiểu cổ 5 gian, thửa đất 323 m2, tiền bán bạch đàn (120 triệu) và công sức đóng góp xây nhà cấp 4.",
+      "Miễn án phí DSST cho bà Thật, ông Hiền, bà Luật, bà Hảo, bà Thơm; buộc bà Hương chịu 433.000 đồng, ông Hậu chịu 57.701.000 đồng án phí DSST."
+    ],
+    "so_tham_ghi_chu": [],
+    "phuc_tham_tieu_de": "2. Sau khi xét xử sơ thẩm, ngày 15/12/2024 ông Quách Văn Hiền kháng cáo toàn bộ bản án sơ thẩm. Tại Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025, Tòa án nhân dân tỉnh Bắc Giang (nay là Tòa án nhân dân tỉnh Bắc Ninh) quyết định:",
+    "phuc_tham_quyet_dinh": [
+      "Đình chỉ xét xử phúc thẩm vụ án dân sự thụ lý số 35/2025/TLPT-DS ngày 17/03/2025 do người kháng cáo là ông Quách Văn Hiền đã được triệu tập hợp lệ lần thứ hai nhưng vẫn vắng mặt tại phiên tòa mà không có lý do chính đáng.",
+      "Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của TAND huyện Hiệp Hòa, tỉnh Bắc Giang có hiệu lực pháp luật kể từ ngày ra quyết định."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Ngày 12/08/2025, ông Quách Văn Hiền có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án DSST số 126/2024/DS-ST và Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT.",
+      "Ngày 06/02/2026, Viện kiểm sát nhân dân tối cao đã ban hành Thông báo số 1035/TB-VKS-DS về việc không kháng nghị giám đốc thẩm đối với vụ án trên."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Tại đơn đề nghị giám đốc thẩm ngày 12/08/2025, ông Quách Văn Hiền khiếu nại các nội dung sau:",
+    "cac_ly_do": [
+      "Cho rằng Tòa án cấp phúc thẩm ban hành Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT ngày 06/06/2025 là vi phạm nghiêm trọng tố tụng vì phiên tòa ngày 20/05/2025 ông đi điều dưỡng người có công, còn phiên tòa ngày 06/06/2025 ông và Trợ giúp viên pháp lý Nguyễn Đức Tuân đều có đơn xin hoãn vì trùng lịch công tác bất khả kháng.",
+      "Khiếu nại Thẩm phán sơ thẩm lập khống Biên bản xem xét thẩm định tại chỗ và Biên bản định giá tài sản ngày 27/10/2021 (thiếu 10 thành phần tham dự, có băng quay video làm chứng); không cho bị đơn sao chụp tài liệu chứng cứ ngày 09/12/2022; bác bỏ 02 lần đề nghị thay đổi Thẩm phán và từ chối định giá lại sau khi thu 10 triệu đồng tạm ứng.",
+      "Phản đối việc Bản án sơ thẩm tự ý ghi nhận ông tự nguyện rút yêu cầu phản tố đối với công sức đóng góp xây nhà cấp 4 và đòi bồi thường thiệt hại 3,2 tỷ đồng (cây bạch đàn, 240 cây gỗ sưa, ngôi nhà gỗ cổ 5 gian, thửa 323 m2).",
+      "Cho rằng Tòa án cấp sơ thẩm bỏ sót di sản thừa kế là thửa đất 570 m2 tại thôn Lạc Yên 3 và khoảng 250 m2 cổng ngõ thửa 34; không công nhận hiệu lực Di chúc ngày 09/6/2006; vi phạm Điều 191 Luật Đất đai 2013 khi không tuyên vô hiệu 03 hợp đồng chuyển nhượng đất nông nghiệp (thửa 1409, 1533, 1675) và không thu hồi thửa 370 (đất công ích) trả lại cho Nhà nước.",
+      "Đề nghị xem xét công sức tôn tạo di sản, xây tường bao, sửa nhà và phản đối việc chia đất cho ông ở góc cùng không có lối đi."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "muc_4_de_xuat": {
+    "noi_dung_phan_tich": [
+      "Về Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang: Phiên tòa phúc thẩm ngày 20/05/2025 đã được hoãn do ông Hiền đi điều dưỡng tập trung người có công (BL 1429, 1448). Đến phiên tòa ngày 06/06/2025 là lần triệu tập hợp lệ thứ hai, ông Hiền vắng mặt không có lý do bất khả kháng. Dù ông Hiền có đơn xin hoãn ngày 31/05/2025 (BL 1450) nêu Trợ giúp viên pháp lý Nguyễn Đức Tuân bận trùng lịch xét xử, nhưng hồ sơ không có văn bản xác nhận trùng lịch của ông Tuân hay Trung tâm Trợ giúp pháp lý, đồng thời các Luật sư Văn phòng luật sư ATK vẫn có tư cách bảo vệ và được triệu tập hợp lệ. Do đó, Tòa án cấp phúc thẩm đình chỉ xét xử phúc thẩm theo khoản 3 Điều 296 và khoản 2 Điều 312 Bộ luật Tố tụng dân sự năm 2015 là có căn cứ.",
+      "Về các khiếu nại đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST: Đối với Biên bản thẩm định, định giá ngày 27/10/2021, Tòa án cấp sơ thẩm đã tổ chức xem xét thẩm định và định giá lại toàn bộ các thửa đất tranh chấp vào các ngày 04/01/2023, 22/03/2023, 16/05/2024 và ngày 25/10/2024 (theo chính yêu cầu định giá lại của ông Hiền, giảm đơn giá đất CLN thửa 20, 25 xuống 600.000 đồng/m2 và thửa 22 xuống 350.000 đồng/m2), khắc phục hoàn toàn giá trị của biên bản năm 2021. Về Di chúc ngày 09/6/2006, tài liệu này do người khác viết hộ nhưng không có người làm chứng, không công chứng, chứng thực và định đoạt cả phần di sản của cụ Lệ đã chết năm 2001 nên vô hiệu theo các Điều 652, 653, 655, 656, 657 Bộ luật Dân sự năm 2005.",
+      "Đối với các giao dịch chuyển nhượng đất nông nghiệp (thửa 1409, 1533, 1675): Theo Quyết định số 385/QĐ-UB ngày 21/12/1998 và GCNQSDĐ số N 860604 ngày 02/11/1999, hộ cụ Lệ gồm 04 nhân khẩu được giao 2.112 m2 (bình quân 528 m2/khẩu). Ông Hậu và bà Hương đã chuyển nhượng phần định suất của mình, các bên hoàn thành nghĩa vụ và sử dụng ổn định nên Tòa án công nhận hợp đồng theo Điều 129, Điều 688 Bộ luật Dân sự năm 2015, đồng thời buộc hoàn trả giá trị phần diện tích vượt định suất (68,2 m2 và 43,3 m2) để chia thừa kế là đúng quy định. Thửa đất 370 (306,9 m2) được UBND thị trấn Thắng xác nhận là đất khai hoang của cụ Lệ, cụ Đãi nên Tòa án tuyên hợp đồng chuyển nhượng của bà Thơm vô hiệu và đưa giá trị 61.380.000 đồng vào chia thừa kế là có căn cứ. Đối với diện tích 847 m2 tại thửa 34 chia cho ông Hiền, Sơ đồ hiện trạng kèm theo Bản án sơ thẩm (BL 1143) thể hiện phần đất này có cạnh 1-21-20 tiếp giáp trực tiếp với đường đi phía Tây, bảo đảm lối đi và khả năng thi hành án. Đơn bổ sung ngày 15/01/2024 đối với thửa 570 m2 nộp sau phiên họp tiếp cận chứng cứ nên không thụ lý trong vụ án này là đúng quy định tại khoản 4 Điều 189 Bộ luật Tố tụng dân sự.",
+      "Về thiếu sót cần rút kinh nghiệm của Tòa án cấp sơ thẩm: Tại Biên bản phiên tòa sơ thẩm (BL 1156), ông Hiền chỉ trình bày thống nhất không chia đóng góp đối với ngôi nhà cấp 4, chưa có lời khai rút yêu cầu đối với vườn cây bạch đàn, 240 cây gỗ sưa, ngôi nhà gỗ cổ và thửa 323 m2 nhưng Mục 6 phần Quyết định Bản án sơ thẩm lại tuyên đình chỉ do ông Hiền rút yêu cầu; ngoài ra, Mục 3 phần Quyết định ghi diện tích ông Hiền được chia tại thửa 34 là 847 m2 (trong đó 40 m2 đất ở, 807,4 m2 đất CLN — chênh lệch 0,4 m2) và tính án phí sơ thẩm của ông Hậu (57.701.000 đồng) thấp hơn mức quy định tại Nghị quyết 326/2016/UBTVQH14. Tuy nhiên, việc đình chỉ không làm mất quyền khởi kiện lại của ông Hiền đối với các tài sản này theo khoản 1 Điều 218 Bộ luật Tố tụng dân sự, sai lệch số liệu đã có sơ đồ hiện trạng đóng dấu kèm theo bản án và án phí không xâm hại quyền lợi của ông Hiền nên không làm thay đổi bản chất đường lối giải quyết vụ án."
+    ],
+    "de_xuat_chot": "Đề nghị Chánh án Tòa án nhân dân tối cao không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của TAND huyện Hiệp Hòa, tỉnh Bắc Giang và Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT ngày 06/06/2025 của TAND tỉnh Bắc Giang; ban hành Thông báo giải quyết đơn cho ông Quách Văn Hiền theo quy định.",
+    "du_thao_y_kien_tham_phan": [
+      "Nhất trí với ý kiến đề xuất của Thẩm tra viên về việc không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST và Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT."
+    ],
+    "_phan_tich_from_kn": false,
+    "cac_muc_phan_tich": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "loai": "tra_loi_don",
+      "ten": "Tra_loi_don_Khong_khang_nghi",
+      "mo_ta": "Không kháng nghị GĐT và ban hành Thông báo trả lời đơn cho ông Quách Văn Hiền",
+      "che_do_rut_gon": false,
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề nghị giám đốc thẩm đề ngày 12/08/2025 của ông Quách Văn Hiền đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang và Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang (nay là Tòa án nhân dân tỉnh Bắc Ninh) về việc 'Tranh chấp về thừa kế tài sản và tranh chấp giao dịch dân sự' giữa nguyên đơn là bà Quách Thị Thật với bị đơn là ông Quách Văn Hiền và những người có quyền lợi, nghĩa vụ liên quan.",
+        "Sau khi nghiên cứu hồ sơ vụ án, Tòa án nhân dân tối cao xét thấy: Về tố tụng phúc thẩm, tại phiên tòa lần thứ nhất ngày 20/05/2025, Hội đồng xét xử đã hoãn phiên tòa do ông Hiền có lý do chính đáng đi điều dưỡng người có công. Đến phiên tòa ngày 06/06/2025 là lần triệu tập hợp lệ thứ hai, ông Hiền vắng mặt không có lý do bất khả kháng; đơn xin hoãn ngày 31/05/2025 nêu Trợ giúp viên pháp lý bận trùng lịch xét xử nhưng không có tài liệu xác nhận của người trợ giúp pháp lý hoặc cơ quan có thẩm quyền, trong khi các Luật sư bảo vệ quyền lợi cho ông Hiền vẫn được triệu tập hợp lệ. Do đó, Tòa án nhân dân tỉnh Bắc Giang căn cứ khoản 3 Điều 296 và khoản 2 Điều 312 Bộ luật Tố tụng dân sự ra Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT là đúng quy định pháp luật.",
+        "Về nội dung giải quyết tại Bản án sơ thẩm số 126/2024/DS-ST: Kết quả thẩm định, định giá ngày 27/10/2021 đã được Tòa án cấp sơ thẩm khắc phục bằng việc tổ chức thẩm định, định giá lại toàn bộ tài sản tranh chấp trong các năm 2023 và 2024 (trong đó có lần định giá lại ngày 25/10/2024 theo yêu cầu của ông Hiền). Bản di chúc viết tay ngày 09/6/2006 do người khác viết hộ nhưng không có người làm chứng, không công chứng, chứng thực và định đoạt cả phần di sản của cụ Lệ đã chết năm 2001 nên vô hiệu theo quy định của Bộ luật Dân sự năm 2005. Các hợp đồng chuyển nhượng quyền sử dụng đất nông nghiệp (thửa 1409, 1533, 1675) nằm trong định suất của ông Hậu, bà Hương, đã thực hiện xong và sử dụng ổn định nên được công nhận theo Điều 129 Bộ luật Dân sự năm 2015, phần vượt định suất (68,2 m2 và 43,3 m2) và thửa 370 đã được buộc hoàn trả giá trị để chia thừa kế. Diện tích 847 m2 tại thửa 34 chia cho ông Hiền theo Sơ đồ hiện trạng kèm bản án có mặt tiếp giáp đường đi phía Tây; đơn bổ sung đối với thửa 570 m2 nộp ngày 15/01/2024 sau phiên họp tiếp cận chứng cứ nên không thụ lý trong vụ án này và ông Hiền có quyền khởi kiện bằng vụ án khác theo quy định.",
+        "Vì vậy, không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang và Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang. Tòa án nhân dân tối cao thông báo để ông Quách Văn Hiền biết."
+      ]
+    },
+    {
+      "ma": "2",
+      "loai": "trung_gian",
+      "ten": "Dinh_chinh_D268_BLTTDS",
+      "mo_ta": "Yêu cầu TAND khu vực kế thừa TAND huyện Hiệp Hòa kiểm tra, đính chính số liệu theo Điều 268 BLTTDS trước khi trả lời đơn",
+      "kem_to_trinh": true,
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Qua kiểm tra tính chính xác về số học của Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang, nhận thấy tại Mục 3 phần Quyết định (trang 29 bản án), Tòa án cấp sơ thẩm tuyên chia cho ông Quách Văn Hiền được quyền sử dụng diện tích 847 m2 đất tại thửa số 34, nhưng trong ngoặc đơn lại ghi chú 'trong đó đất ở 40 m2, đất trồng cây lâu năm 807,4 m2' (tổng cộng là 847,4 m2, chênh lệch 0,4 m2 so với tổng diện tích 847 m2 tuyên ở ngoài ngoặc và phép tính quy đổi giá trị 40 x 5.000.000 + 807 x 100.000 = 280.700.000 đồng tại phần Nhận định).",
+          "Nhằm bảo đảm tính thống nhất tuyệt đối giữa phần Nhận định, phần Quyết định và Sơ đồ hiện trạng thửa đất kèm theo bản án phục vụ công tác thi hành án dân sự trước khi ban hành Thông báo giải quyết đơn cho đương sự, cần có văn bản đề nghị Tòa án nhân dân khu vực có thẩm quyền (kế thừa TAND huyện Hiệp Hòa, tỉnh Bắc Giang) kiểm tra, xem xét việc sửa chữa, bổ sung (đính chính) bản án theo quy định tại Điều 268 Bộ luật Tố tụng dân sự năm 2015."
+        ],
+        "de_xuat_chot": "Đề nghị Chánh án Tòa án nhân dân tối cao chấp thuận ban hành văn bản yêu cầu Tòa án nhân dân khu vực (kế thừa TAND huyện Hiệp Hòa) kiểm tra, đính chính số liệu diện tích 807 m2 / 807,4 m2 tại Mục 3 phần Quyết định Bản án số 126/2024/DS-ST theo Điều 268 BLTTDS trước khi ban hành Thông báo trả lời đơn."
+      },
+      "van_ban_trung_gian": {
+        "loai_van_ban": "cong_van_dinh_chinh",
+        "tieu_de": "CÔNG VĂN",
+        "trich_yeu": "Về việc kiểm tra, đính chính số liệu Bản án dân sự sơ thẩm số 126/2024/DS-ST theo Điều 268 Bộ luật Tố tụng dân sự",
+        "kinh_gui": [
+          "Tòa án nhân dân khu vực có thẩm quyền (kế thừa Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang)",
+          "Tòa án nhân dân tỉnh Bắc Ninh"
+        ],
+        "noi_dung": [
+          "Trong quá trình giải quyết đơn đề nghị giám đốc thẩm của ông Quách Văn Hiền đối với Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang và Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang về việc 'Tranh chấp về thừa kế tài sản và tranh chấp giao dịch dân sự' giữa nguyên đơn bà Quách Thị Thật với bị đơn ông Quách Văn Hiền, Tòa án nhân dân tối cao phát hiện sai sót về số liệu kỹ thuật trong Bản án sơ thẩm nêu trên.",
+          "Cụ thể: Tại Mục 3 phần Quyết định của Bản án dân sự sơ thẩm số 126/2024/DS-ST tuyên chia cho ông Quách Văn Hiền được quyền sử dụng 'Diện tích đất 847,00 m2 (trong đó đất ở là 40 m2, đất trồng cây lâu năm 807,4 m2) tại thửa đất số 34, tờ bản đồ số 02...'. Theo phần Nhận định của Bản án và Sơ đồ hiện trạng thửa đất kèm theo, tổng diện tích chia cho ông Hiền tại thửa 34 là 847,0 m2 (gồm 40 m2 đất ở và 807 m2 đất trồng cây lâu năm; tổng giá trị 280.700.000 đồng). Việc ghi '807,4 m2' trong ngoặc đơn tạo ra sự chênh lệch 0,4 m2 so với tổng diện tích 847,00 m2 và phần đất chia cho ông Quách Văn Hậu (3.694,76 m2, tổng hai phần là 4.541,76 m2 làm tròn 4.541,8 m2).",
+          "Để bảo đảm tính chính xác, thống nhất phục vụ công tác thi hành án dân sự trước khi ban hành Thông báo giải quyết đơn cho đương sự, đề nghị Tòa án nhân dân khu vực (kế thừa nhiệm vụ của TAND huyện Hiệp Hòa theo Nghị quyết 01/2025/NQ-HĐTP) tiến hành kiểm tra, xem xét ra thông báo sửa chữa, bổ sung bản án theo đúng quy định tại Điều 268 Bộ luật Tố tụng dân sự năm 2015 và gửi kết quả về Tòa án nhân dân tối cao (Vụ Giám đốc kiểm tra II) để tổng hợp giải quyết đơn."
+        ],
+        "noi_nhan": [
+          "Như trên;",
+          "Lưu: Hồ sơ vụ án, Vụ GĐKT II."
+        ]
+      }
+    },
+    {
+      "ma": "3",
+      "loai": "khang_nghi",
+      "ten": "Khang_nghi_GDT_Huy_QD_Dinh_chi_PT",
+      "mo_ta": "Kháng nghị giám đốc thẩm đề nghị hủy Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT để xét xử phúc thẩm lại",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Mặc dù ông Quách Văn Hiền vắng mặt tại phiên tòa phúc thẩm ngày 06/06/2025, nhưng cần xem xét đến yếu tố bảo vệ quyền lợi của người cao tuổi thuộc diện được trợ giúp pháp lý: Ông Hiền (sinh năm 1956) là người cao tuổi và được Trung tâm Trợ giúp pháp lý Nhà nước cử Trợ giúp viên pháp lý Nguyễn Đức Tuân bảo vệ quyền, lợi ích hợp pháp. Trước phiên tòa ngày 06/06/2025, ngày 31/05/2025 ông Hiền đã nộp đơn xin hoãn phiên tòa (BL 1450) nêu rõ việc đã chấm dứt thuê Văn phòng luật sư ATK và đề nghị hoãn do Trợ giúp viên pháp lý Nguyễn Đức Tuân trùng lịch công tác tham gia phiên tòa tại TAND huyện Yên Thế đúng ngày 06/06/2025. Phiên tòa phúc thẩm ngày 06/06/2025 vắng mặt cả ông Hiền lẫn Trợ giúp viên pháp lý Nguyễn Đức Tuân.",
+          "Ngoài ra, đối chiếu Bản án sơ thẩm số 126/2024/DS-ST với Biên bản phiên tòa sơ thẩm (BL 1156), tại Mục 6 phần Quyết định Bản án sơ thẩm tuyên đình chỉ yêu cầu của ông Hiền về vườn cây bạch đàn, 240 cây gỗ sưa, ngôi nhà gỗ cổ và thửa đất 323 m2 với lý do ông Hiền rút yêu cầu, trong khi tại Biên bản phiên tòa sơ thẩm không thể hiện ông Hiền rút các yêu cầu này; đồng thời bản án có sai lệch 0,4 m2 diện tích thửa 34 và tính thiếu án phí của ông Quách Văn Hậu. Việc hủy Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT để Tòa án nhân dân tỉnh Bắc Ninh xét xử phúc thẩm lại sẽ bảo đảm quyền kháng cáo, quyền được trợ giúp pháp lý của bị đơn và khắc phục triệt để các thiếu sót của cấp sơ thẩm."
+        ],
+        "de_xuat_chot": "Đề nghị Chánh án Tòa án nhân dân tối cao ban hành Quyết định kháng nghị giám đốc thẩm đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao hủy Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang; giao hồ sơ vụ án cho Tòa án nhân dân tỉnh Bắc Ninh xét xử phúc thẩm lại theo quy định pháp luật."
+      },
+      "xet_thay": [
+        "[1]. Sau khi xét xử sơ thẩm, bị đơn ông Quách Văn Hiền (sinh năm 1956, thuộc diện người cao tuổi được trợ giúp pháp lý) có đơn kháng cáo toàn bộ Bản án dân sự sơ thẩm số 126/2024/DS-ST ngày 02/12/2024 của Tòa án nhân dân huyện Hiệp Hòa, tỉnh Bắc Giang.",
+        "[2]. Trong quá trình giải quyết phúc thẩm, tại phiên tòa ngày 20/05/2025, ông Hiền có đơn xin hoãn do đi điều dưỡng tập trung người có công theo văn bản của cơ quan có thẩm quyền (BL 1429). Trước phiên tòa mở lại ngày 06/06/2025, ngày 31/05/2025 ông Hiền đã nộp đơn xin hoãn phiên tòa (BL 1450) nêu rõ không còn thuê luật sư văn phòng luật sư ATK và đề nghị hoãn phiên tòa vì Trợ giúp viên pháp lý Nguyễn Đức Tuân trùng lịch công tác tham gia phiên tòa tại Tòa án nhân dân huyện Yên Thế vào cùng ngày 06/06/2025. Tòa án cấp phúc thẩm chưa xác minh làm rõ lý do vắng mặt bất khả kháng của Trợ giúp viên pháp lý và yêu cầu của bị đơn mà ra Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT ngày 06/06/2025 là chưa bảo đảm đầy đủ quyền kháng cáo và quyền được trợ giúp pháp lý của đương sự.",
+        "[3]. Mặt khác, qua kiểm tra Bản án dân sự sơ thẩm số 126/2024/DS-ST đối chiếu với Biên bản phiên tòa sơ thẩm (BL 1156), tại Mục 6 phần Quyết định Tòa án cấp sơ thẩm tuyên đình chỉ giải quyết đối với một số yêu cầu của ông Hiền về vườn cây bạch đàn, 240 cây gỗ sưa, ngôi nhà gỗ kiểu cổ 5 gian, thửa đất 323 m2 với nhận định bị đơn rút yêu cầu là chưa phù hợp với diễn biến tại phiên tòa; ngoài ra Bản án sơ thẩm còn ghi chênh lệch số liệu diện tích tại Mục 3 phần Quyết định (847 m2 gồm 40 m2 đất ở và 807,4 m2 đất CLN) và tính án phí của ông Quách Văn Hậu chưa đúng mức theo Nghị quyết 326/2016/UBTVQH14. Do đó, cần hủy Quyết định đình chỉ xét xử phúc thẩm số 17/2025/QĐ-PT để Tòa án nhân dân tỉnh Bắc Ninh xét xử phúc thẩm lại theo quy định của pháp luật."
+      ],
+      "quyet_dinh": [
+        "1. Kháng nghị theo thủ tục giám đốc thẩm đối với Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm, hủy Quyết định đình chỉ xét xử phúc thẩm vụ án dân sự số 17/2025/QĐ-PT ngày 06/06/2025 của Tòa án nhân dân tỉnh Bắc Giang; giao hồ sơ vụ án cho Tòa án nhân dân tỉnh Bắc Ninh để xét xử phúc thẩm lại theo đúng quy định của pháp luật."
+      ],
+      "ky_duyet": {
+        "chuc_vu_ky": "CHÁNH ÁN",
+        "ho_ten_nguoi_ky": "[CẦN ĐIỀN TÊN CHÁNH ÁN TANDTC]"
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_phap_ly": [
+      "- **Khóa Luật Nội dung:** Hình thức và điều kiện có hiệu lực Di chúc ngày 09/6/2006 áp dụng BLDS 2005; các giao dịch chuyển nhượng QSDĐ nông nghiệp năm 2016 áp dụng Luật Đất đai 2013, Điều 129, Điều 688 BLDS 2015, Án lệ 55/2022/AL và NĐ 64/CP; chia thừa kế theo pháp luật áp dụng BLDS 2015.",
+      "- **Khóa Luật Tố tụng:** Giai đoạn ST/PT áp dụng BLTTDS 2015; giai đoạn giải quyết đơn GĐT sau 01/7/2025 áp dụng BLTTDS 2015 (sđbs 2025), NQ 01/2025/NQ-HĐTP (khoản 1 Điều 2), NQ 326/2016/UBTVQH14 và Luật TGPL 2017."
+    ],
+    "buoc_2_tinh_trang_tha": [
+      "Chưa rõ tình trạng thi hành án thực tế (ông Hiền xin tạm dừng THA trong đơn GĐT).",
+      "Tiền sử đơn: VKSNDTC đã ban hành Thông báo số 1035/TB-VKS-DS ngày 06/02/2026 không kháng nghị GĐT."
+    ],
+    "buoc_3_phan_ra": {
+      "headers": [
+        "Mã",
+        "Nhóm",
+        "Nội dung khiếu nại trong đơn",
+        "Chứng cứ cốt lõi"
+      ],
+      "rows": [
+        [
+          "YC-01",
+          "Tố tụng PT",
+          "Đình chỉ XXPT trái luật khi bị đơn & LS TGPL có đơn xin hoãn ngày 06/6/2025",
+          "BL 1448, BL 1450, BL 1456"
+        ],
+        [
+          "YC-02",
+          "Chứng cứ ST",
+          "Lập khống BB thẩm định, định giá ngày 27/10/2021 (thiếu 10 thành phần)",
+          "BB định giá 2023–2024 (25/10/2024)"
+        ],
+        [
+          "YC-03",
+          "Tố tụng ST",
+          "Tự ý ghi ông Hiền rút YC nhà cấp 4 và bồi thường 3,2 tỷ đồng",
+          "Biên bản phiên tòa ST (BL 1156)"
+        ],
+        [
+          "YC-04",
+          "Tố tụng ST",
+          "Không cho sao chụp chứng cứ, bác thay Thẩm phán, bác định giá lại",
+          "Hồ sơ tố tụng ST, đơn KN (BL 1422)"
+        ],
+        [
+          "YC-05",
+          "Nội dung",
+          "Bỏ sót 570 m2 (Lạc Yên 3) và 250 m2 ngõ thửa 34",
+          "Mục [11] BA ST, Sơ đồ thửa 34 (BL 1143)"
+        ],
+        [
+          "YC-06",
+          "Nội dung",
+          "Không tuyên vô hiệu 03 HĐ (1409, 1533, 1675); không thu hồi thửa 370",
+          "QĐ 385/QĐ-UB, GCN N 860604, CV UBND"
+        ],
+        [
+          "YC-07",
+          "Nội dung",
+          "Không công nhận Di chúc ngày 09/6/2006",
+          "Bản di chúc 09/6/2006, Mục [5] BA ST"
+        ],
+        [
+          "YC-08",
+          "Nội dung",
+          "Bỏ qua công sức tôn tạo và chia đất góc cùng không có lối đi",
+          "Sơ đồ thửa 34 (BL 1143), BL 1156"
+        ]
+      ]
+    },
+    "buoc_4_danh_gia_4_tru_cot": [
+      "- **Trụ cột 1 (Tố tụng & Thẩm quyền):** Thuộc thẩm quyền TANDTC theo khoản 1 Điều 2 NQ 01/2025/NQ-HĐTP. QĐ đình chỉ PT có căn cứ theo K3 Đ296, K2 Đ312 BLTTDS (hồ sơ không có xác nhận trùng lịch của Trợ giúp viên pháp lý). Tại ST, Mục 6 QĐ đình chỉ một số YC của ông Hiền khi Biên bản phiên tòa (BL 1156) chưa thể hiện rút toàn bộ, nhưng không làm mất quyền khởi kiện lại (K1 Đ218 BLTTDS).",
+      "- **Trụ cột 2 (Chứng cứ):** Đã định giá lại toàn diện năm 2023–2024 (25/10/2024 theo yêu cầu ông Hiền), khắc phục biên bản năm 2021.",
+      "- **Trụ cột 3 (Nội dung):** Di chúc 09/6/2006 vô hiệu cả hình thức và nội dung; công nhận các HĐ chuyển nhượng trong định suất (528 m2/khẩu) và chia giá trị phần vượt định suất + thửa 370 là hợp tình, hợp lý; phần đất chia ông Hiền có mặt tiếp giáp đường đi.",
+      "- **Trụ cột 4 (Số học & THA):** Tổng di sản 3.270.054.600 đ; 1 kỷ phần = 363.339.400 đ (khớp). Sai sót nhỏ: Mục 3 QĐ ghi 847 m2 (40 m2 ở + 807,4 m2 CLN, lệch 0,4 m2); án phí ông Hậu tính 57.701.000 đ (thấp hơn mức NQ 326 đối với 2,836 tỷ là 88.733.504 đ, không ảnh hưởng quyền lợi ông Hiền)."
+    ],
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Mức độ vi phạm",
+        "Căn cứ"
+      ],
+      "rows": [
+        [
+          "QĐ đình chỉ XXPT 17/2025/QĐ-PT",
+          "Không có căn cứ (hoặc cân nhắc bảo vệ TGPL)",
+          "BL 1448, 1450, 1456; K3 Đ296, K2 Đ312 BLTTDS"
+        ],
+        [
+          "Đình chỉ YC tại Mục 6 BA ST",
+          "Sai sót tố tụng nhỏ – Không kháng nghị",
+          "BL 1156; K1 Đ218 BLTTDS (còn quyền khởi kiện lại)"
+        ],
+        [
+          "Di chúc, HĐ đất nông nghiệp, lối đi",
+          "Không có căn cứ",
+          "BLDS 2005, Đ129 BLDS 2015, Sơ đồ BL 1143"
+        ],
+        [
+          "Số liệu 847 m2 (807,4 m2) & Án phí",
+          "Sai sót nhỏ / Có thể đính chính Đ268",
+          "Mục 3 QĐ BA ST, NQ 326/2016/UBTVQH14"
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": [
+      "Nếu không kháng nghị: Phản biện đặt ra là ông Hiền thuộc diện người cao tuổi được trợ giúp pháp lý đã có đơn xin hoãn ngày 31/05/2025 (BL 1450) nêu Trợ giúp viên pháp lý trùng lịch xét xử, và Bản án ST đình chỉ một số yêu cầu chưa thể hiện tại BL 1156.",
+      "Tuy nhiên qua Bộ lọc 3 câu hỏi Đ326 BLTTDS: Hồ sơ không có xác nhận trùng lịch của TGPL, các luật sư VPLS ATK vẫn được triệu tập hợp lệ; về nội dung không làm thay đổi bản chất đường lối chia thừa kế và quyền lợi bị đơn vẫn được bảo đảm (có lối đi, còn quyền khởi kiện lại phần bị đình chỉ theo K1 Đ218 BLTTDS)."
+    ]
+  }
+}
