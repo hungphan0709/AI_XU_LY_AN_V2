@@ -44,12 +44,12 @@ import export_6step_report
 # Tái xuất hàm chuyển đổi 6 bước để tương thích ngược
 payload_to_6step_markdown = ps.payload_to_6step_markdown
 
-FOLDER_NUM_PREFIX_RE = re.compile(r"^\d+_")
-FOLDER_ENTRY_RE = re.compile(r"^(\d+)_(.+)$")
+FOLDER_NUM_PREFIX_RE = re.compile(r"^\d+_(?:DONE_)?", re.IGNORECASE)
+FOLDER_ENTRY_RE = re.compile(r"^(\d+)_(DONE_)?(.+)$", re.IGNORECASE)
 
 
 def _strip_num_prefix(folder_name):
-    """Tách bỏ tiền tố số thứ tự '01_' để lấy tên chuẩn 'Vu_...'."""
+    """Tách bỏ tiền tố số thứ tự '01_' (và nhãn 'DONE_' nếu có) để lấy tên chuẩn 'Vu_...'."""
     return FOLDER_NUM_PREFIX_RE.sub("", folder_name)
 
 
@@ -89,14 +89,22 @@ def sync_case_folder_order(target_base_name, dry_run=False):
     is_new_case = target_base_name not in reg
 
     existing = {}
+    status_prefixes = {}
     for entry in os.listdir(OUTPUT_ROOT_DIR):
         full = os.path.join(OUTPUT_ROOT_DIR, entry)
         if not os.path.isdir(full) or entry.startswith(".__"):
             continue
         if "Mau_Template_Demo" in entry:
             continue
-        base = _strip_num_prefix(entry)
+        m_entry = FOLDER_ENTRY_RE.match(entry)
+        if m_entry:
+            status_prefix = (m_entry.group(2) or "").upper()
+            base = m_entry.group(3)
+        else:
+            status_prefix = ""
+            base = _strip_num_prefix(entry)
         existing[base] = entry
+        status_prefixes[base] = status_prefix
         if base not in reg:
             mtime = os.path.getmtime(full)
             reg[base] = datetime.fromtimestamp(mtime).strftime("%Y-%m-%d %H:%M:%S")
@@ -111,7 +119,7 @@ def sync_case_folder_order(target_base_name, dry_run=False):
         reverse=True,
     )
     pad = 3 if len(all_bases) >= 99 else 2
-    desired_names = {b: f"{idx:0{pad}d}_{b}" for idx, b in enumerate(all_bases, 1)}
+    desired_names = {b: f"{idx:0{pad}d}_{status_prefixes.get(b, '')}{b}" for idx, b in enumerate(all_bases, 1)}
 
     if dry_run:
         return os.path.join(OUTPUT_ROOT_DIR, desired_names[target_base_name])
@@ -184,7 +192,7 @@ def update_output_readme():
             cnt += sum(1 for f in _fs if not f.startswith("~$") and f.lower().endswith(".docx"))
         m = FOLDER_ENTRY_RE.match(entry)
         stt = m.group(1) if m else "--"
-        base = m.group(2) if m else entry
+        base = m.group(3) if m else entry
         ngay = "Mẫu" if "Mau_Template_Demo" in entry else _format_vn_date(reg.get(base, ""))
         rows.append(f"| {stt} | {ngay} | [`{entry}/`]({entry}/) | {cnt} |")
 
@@ -192,7 +200,7 @@ def update_output_readme():
         "# 03_Ket_qua_Xu_ly — KẾT QUẢ XỬ LÝ HỒ SƠ (XẾP NGÀY TẠO MỚI NHẤT Ở TRÊN CÙNG)\n\n"
         "Thư mục tổng hợp toàn bộ sản phẩm văn bản đầu ra của hệ thống (Tờ trình, Quyết định Kháng nghị, Thông báo giải quyết đơn, Báo cáo nghiên cứu 6 bước).\n\n"
         "## Quy tắc tổ chức & Sắp xếp tự động\n"
-        "- **Định dạng tên thư mục con:** `<Số>_Vu_<Ten_ho_so>/` (ví dụ: `01_Vu_Ho_Van_Phon_Pham_Thi_Vong/`).\n"
+        "- **Định dạng tên thư mục con:** `<Số>_[DONE_]Vu_<Ten_ho_so>/` (ví dụ: `01_Vu_Ho_Van_Phon_Pham_Thi_Vong/` hoặc `01_DONE_Vu_Ho_Van_Phon_Pham_Thi_Vong/`).\n"
         "- **Thứ tự sắp xếp:** Số **`01_`** luôn là hồ sơ có **ngày tạo gần hiện tại nhất**, giảm dần theo thời gian tạo; thư mục mẫu demo luôn nằm cuối (`99_Mau_Template_Demo/`).\n"
         "- **Cơ chế tự động:** Mỗi khi [`export_dossier.py`](../01_Flow_Xu_Ly_Don/scripts/export_dossier.py) xuất hồ sơ mới ở Bước 6, hệ thống tự động ghi nhận ngày tạo vào [`01_Flow_Xu_Ly_Don/case_registry.json`](../01_Flow_Xu_Ly_Don/case_registry.json), đánh lại số thứ tự để vụ mới nhất nhảy lên vị trí `01_` trên cùng và cập nhật bảng mục lục bên dưới.\n\n"
         "## Danh mục hồ sơ hiện có (Mới nhất → Cũ nhất)\n\n"
@@ -703,10 +711,10 @@ def _save_case_snapshot(data, case_slug):
 
 def main():
     parser = argparse.ArgumentParser(description="Động cơ xuất hồ sơ văn bản toàn diện (All-in-One Judicial Exporter)")
-    parser.add_argument("--payload", required=True, help="Đường dẫn file JSON chứa dữ liệu vụ án")
+    parser.add_argument("--payload", default="", help="Đường dẫn file JSON chứa dữ liệu vụ án")
     parser.add_argument(
         "--option",
-        required=True,
+        default=None,
         choices=sorted(OPTION_ALIASES.keys()),
         help=(
             "Chế độ xuất văn bản: to_trinh(1), khang_nghi(2), bo_khang_nghi(3), thong_bao(4), "
@@ -718,7 +726,16 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="Chỉ kiểm tra cấu trúc dữ liệu, không ghi file")
     parser.add_argument("--allow-draft", action="store_true", help="Cho phép xuất bản nháp khi còn thẻ [CẦN ĐIỀN...]")
     parser.add_argument("--keep-temp", action="store_true", help="Giữ lại file payload tạm sau khi chạy xong")
+    parser.add_argument("--sync-index", action="store_true", help="Đồng bộ lại mục lục 03_Ket_qua_Xu_ly/README.md theo thư mục hiện có")
     args = parser.parse_args()
+
+    if args.sync_index:
+        update_output_readme()
+        print(f"[SUCCESS] Đã đồng bộ lại mục lục hồ sơ tại: {os.path.join(OUTPUT_ROOT_DIR, 'README.md')}")
+        return
+
+    if not args.payload or not args.option:
+        parser.error("Cần truyền đầy đủ --payload và --option (hoặc dùng --sync-index).")
 
     if not os.path.exists(args.payload):
         print(f"[ERROR] Không tìm thấy file payload: {args.payload}")

@@ -10,6 +10,7 @@ Tài liệu quy định chuẩn thể thức và cấu trúc dữ liệu cho **4
 | `de_xuat_rut_ho_so` | **PHIẾU ĐỀ XUẤT RÚT HỒ SƠ VỤ ÁN** | Chế độ hồ sơ *Chưa rút HS* (chỉ có Đơn + Bản án) nhưng phát hiện dấu hiệu vi phạm cần rút hồ sơ gốc (QC 75). |
 | `yeu_cau_bo_sung` | **THÔNG BÁO** *(yêu cầu bổ sung tài liệu)* | Đơn thiếu tài liệu tố tụng bắt buộc (bản án ST/PT, văn bản ủy quyền, chứng cứ tình tiết mới) — `Early Exit` Bước 2. |
 | `bao_cao_co_quan_chuyen_don` | **CÔNG VĂN BÁO CÁO** | Trả lời cơ quan chuyển đơn (ĐBQH, Ủy ban của Quốc hội, Ban Nội chính, MTTQ, Báo chí...) theo đúng hạn trả lời. |
+| `yeu_cau_dinh_chinh` | **CÔNG VĂN YÊU CẦU KIỂM TRA, ĐÍNH CHÍNH** | Bản án ST/PT có sai sót số liệu, nhầm lẫn giữa Nhận định và Quyết định ảnh hưởng thi hành án nhưng có thể khắc phục theo Điều 268 BLTTDS, chưa đến mức kháng nghị — yêu cầu đính chính trước khi trả lời đơn. |
 
 ## 2. Thể Thức Chuẩn Hành Chính Tư Pháp (A4 — Times New Roman)
 - **Khổ giấy & lề:** A4 dọc (`21.0 × 29.7 cm`), lề Trên `2.0 cm` · Dưới `2.0 cm` · Trái `3.0 cm` · Phải `2.0 cm`.

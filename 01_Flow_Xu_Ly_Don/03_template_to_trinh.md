@@ -44,7 +44,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 ### 📄 Thành phần 2: Khối Tên Văn Bản & Trích Yếu Vụ Án *(Căn giữa, `firstLine = 0`)*
 *(Sau Bảng 1 có 1 dòng trống đệm `after = 0pt`, `line = 1.15`)*
 1. **`TỜ TRÌNH`** — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 12pt`, `After = 0pt`.
-2. **`{{NGUOI_NHAN_TRINH}}`** *(mặc định: `CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO`)* — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 0pt`, `After = 0pt`.
+2. **`{{NGUOI_NHAN_TRINH}}`** *(KHÓA CỨNG luôn là `CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO` cho mọi phương án, kể cả luồng rút gọn TB 383/679)* — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 0pt`, `After = 0pt`.
 3. `Về vụ án {{LOAI_VU_AN}} ` (**`14pt`, đứng thường**) + *`“{{QUAN_HE_TRANH_CHAP}}”`* (**`14pt`, IN NGHIÊNG**) — căn giữa, `After = 0pt`.
 4. Dòng 1 ngoặc đơn: `(Bản án {{LOAI_BAN_AN_PT}} số {{SO_BA_PT}}` — **`14pt`, đứng thường**, căn giữa, `After = 0pt`.
 5. Dòng 2 ngoặc đơn: `ngày {{NGAY_BA_PT}} của {{TOA_AN_PT}})` — **`14pt`, đứng thường**, căn giữa, `After = 0pt`.
@@ -71,11 +71,11 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
     - Ngày báo cáo PCA:
     - Ngày báo cáo Tổ TP:
     - Ngày trình CA:
-    - Lý do trình:
+    - Lý do trình: *(LUÔN ĐỂ TRỐNG `""` để Lãnh đạo ghi)*
     [dòng trống]
     [dòng trống]
     ```
-  - *(Chức danh Thẩm phán linh hoạt: `Thẩm phán TANDTC` hoặc `Thẩm phán TAND bậc 3`).*
+  - *(Bắt buộc điền đầy đủ họ tên TKV/TTV và họ tên Thẩm phán, CẤM để placeholder `[CẦN ĐIỀN...]` hoặc ghi chung chung tên Vụ; chức danh Thẩm phán linh hoạt: `Thẩm phán TANDTC` hoặc `Thẩm phán TAND bậc 3`).*
 - **Cột Phải — Danh Sách Đương Sự (nằm song song bên phải đường kẻ dọc):**
   - Toàn bộ cỡ **`14pt`**, căn đều 2 bên (`justify`), `firstLine = 0`, `After = 6pt`:
   - 1 đoạn trống đầu ô (`14pt`).
@@ -89,11 +89,11 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ### 📝 Thành phần 4: Mục `I. TÓM TẮT NỘI DUNG VỤ ÁN`
 - **Tiêu đề mục:** **`I. TÓM TẮT NỘI DUNG VỤ ÁN`** — `14pt` *(hoặc `13pt` qua tham số `roman_heading_size_pt`)*, **IN ĐẬM, IN HOA**, thụt đầu dòng `1.25 cm`, `Before = 12pt`, `After = 6pt`.
-- **Yêu cầu nội dung bắt buộc (100% chuẩn xác theo hồ sơ, cấm bịa đặt):**
-  - BẮT BUỘC ghi rõ đầy đủ 3 nhóm yêu cầu tố tụng:
+- **Yêu cầu nội dung bắt buộc (100% chuẩn xác theo hồ sơ, cấm bịa đặt, viết theo lối kể của Bản án):**
+  - BẮT BUỘC kiểm tra và thể hiện đủ nội dung 3 nhóm yêu cầu tố tụng *(nhưng **CẤM** viết lộ thuật ngữ checklist như `"theo Điều 200/201 BLTTDS"`, `"4 trụ cột"` vào Tờ trình)*:
     1. *Yêu cầu khởi kiện của nguyên đơn:* Ghi rõ nội dung yêu cầu, xác định rõ có thay đổi, bổ sung, rút yêu cầu trong quá trình giải quyết vụ án (tại sơ thẩm, phúc thẩm) hay không.
-    2. *Yêu cầu phản tố của bị đơn:* Xác định có yêu cầu phản tố theo Điều 200, 202 BLTTDS hay không; nếu không có phải khẳng định rõ bị đơn không có yêu cầu phản tố (chỉ có ý kiến không đồng ý hoặc nội dung kháng cáo).
-    3. *Yêu cầu độc lập của người có quyền lợi, nghĩa vụ liên quan:* Xác định có yêu cầu độc lập theo Điều 201, 202 BLTTDS hay không; nếu không có phải khẳng định rõ và nêu ý kiến/nguyện vọng của họ cùng hướng giải quyết của Tòa án.
+    2. *Yêu cầu phản tố của bị đơn:* Chỉ viết tự nhiên bị đơn có/không có yêu cầu phản tố, giữ nguyên ý kiến trình bày/kháng cáo.
+    3. *Yêu cầu độc lập của người có quyền lợi, nghĩa vụ liên quan:* Viết tự nhiên yêu cầu độc lập (nếu có) và ý kiến của từng người; **với vụ có nhiều hộ dân liên quan, bắt buộc liệt kê chi tiết đủ từng hộ** (diện tích, số tiền, yêu cầu).
 - **Trình bày linh hoạt 2 chế độ:**
   - *Dạng phân mục (nhiều đương sự / có yêu cầu độc lập):* Tiêu đề từng nhóm đương sự (`1. Theo Đơn khởi kiện...`, `2. Bị đơn là...`, `3. Người có quyền lợi, nghĩa vụ liên quan...`) định dạng **`14pt`, IN NGHIÊNG**, thụt `1.25 cm`.
   - *Dạng tường thuật liền mạch (vụ án đơn giản 2 bên):* Viết thẳng các đoạn văn diễn biến giao dịch & lời trình bày 2 bên nhưng vẫn phải bảo đảm đầy đủ 3 nhóm yêu cầu tố tụng nêu trên.
@@ -124,11 +124,10 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 ### ✍️ Thành phần 7: Mục `IV. ĐỀ XUẤT GIẢI QUYẾT ĐƠN ĐỀ NGHỊ`, Bảng Chữ Ký & Các Cấp Phê Duyệt
 - **Tiêu đề mục:** **`IV. ĐỀ XUẤT GIẢI QUYẾT ĐƠN ĐỀ NGHỊ`** — **IN ĐẬM, IN HOA**, thụt `1.25 cm`, `Before = 6pt`, `After = 6pt`.
 - **`1. Ý kiến đề xuất của cán bộ nghiên cứu:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `After = 6pt`.
-  - Nội dung phân tích pháp lý: **`14pt`, đứng thường**, căn đều, thụt `1.25 cm`, `After = 6pt`, trích dẫn đầy đủ `(BL ...)` (nếu đã rút hồ sơ) và điều luật đúng phiên bản đã khóa ở Bước 1. **Trình bày rõ 2 lớp nhận định:** *(a) Đánh giá toàn diện việc giải quyết vụ án của Tòa án hai cấp (Tố tụng – Chứng cứ – Nội dung – Số học/THA, không phụ thuộc lý do trong đơn)* và *(b) Đánh giá, đối chiếu cụ thể từng lý do đương sự nêu trong đơn*.
+  - Nội dung phân tích pháp lý: **`14pt`, đứng thường**, căn đều, thụt `1.25 cm`, `After = 6pt`, trích dẫn đầy đủ `(BL ...)` (nếu đã rút hồ sơ) và điều luật đúng phiên bản đã khóa ở Bước 1. **Vào thẳng nội dung vụ án** (nguồn gốc, quá trình, chứng cứ, đối đáp từng lý do đơn); **CẤM** mở đầu bằng văn mẫu thẩm quyền/thời hiệu/chuyển tiếp NQ 01/2025 hoặc chia khung máy móc `1) Đánh giá toàn diện...` trừ khi đương sự khiếu nại trực tiếp hoặc có vi phạm tố tụng. Nếu có thiếu sót nhỏ chưa đến mức kháng nghị (án phí, trích nhầm luật, số liệu nhỏ), **phân tích ngắn gọn ngay trong Mục IV.1 để rút kinh nghiệm**.
     - Nếu đánh số `1)`, `2)`, `3)`...: số **`1)` IN ĐẬM**, nội dung đứng thường.
     - Nếu tách tiểu ý `- Đối với ...:`: cụm dẫn *`Đối với ...`* **IN NGHIÊNG**, nội dung đứng thường.
-  - Đoạn chốt đề xuất: **`{{CHUC_DANH_CAN_BO}} đề xuất`** *(tự đồng bộ theo `metadata.chuc_danh_ky_tkv`: `Thẩm tra viên đề xuất` hoặc `Thư ký viên đề xuất` — **`14pt`, IN ĐẬM**)* + `: {{DE_XUAT_CHOT}}` (`14pt`, đứng thường), `After = 0pt`.
-  - *(Tùy chọn cho hướng Trả lời đơn)*: `Kính trình {{CHUC_DANH_THAM_PHAN}} xem xét, quyết định.` (`14pt`, đứng thường, `After = 0pt`).
+  - Đoạn chốt đề xuất: **`{{CHUC_DANH_CAN_BO}} đề xuất`** *(tự đồng bộ theo `metadata.chuc_danh_ky_tkv`: `Thẩm tra viên đề xuất` hoặc `Thư ký viên đề xuất` — **`14pt`, IN ĐẬM**)* + `: {{DE_XUAT_CHOT}}` (`14pt`, đứng thường), `After = 0pt`. Với hướng Trả lời đơn, dùng câu chuẩn gọn: `Trả lời đơn giám đốc thẩm của [họ tên].` *(không cần thêm câu "Kính trình..." dài dòng hay viện dẫn TB 383/679)*.
   - **Bảng 3 — Bảng Chữ Ký Cán Bộ Nghiên Cứu *(BẮT BUỘC cho mọi phương án)*:**
     - Bảng 2 cột × 1 hàng, **KHÔNG VIỀN (`none`)**, tổng rộng `15.98 cm` (`9060 dxa`), mỗi cột **`7.99 cm`** (`4530 dxa`), `vAlign = center`.
     - Cột trái: Để trống.
@@ -137,13 +136,10 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
       - 3 dòng trống ký tên
       - Dòng 5: **`{{HO_TEN_TKV}}`**
 - **`2. Ý kiến của {{CHUC_DANH_THAM_PHAN}} {{HO_TEN_THAM_PHAN}} ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt`.
-  - Nội dung: Điền sẵn **Dự thảo Đề xuất Ý kiến của Thẩm phán** (do AI soạn ở Bước 5 và User duyệt ở Bước 5.5 — `14pt`, đứng thường, căn đều, thụt `1.25 cm`) HOẶC để 3 dòng trống nếu User chọn để Thẩm phán tự ghi tay.
+  - Nội dung: **BẮT BUỘC ĐỂ TRỐNG** (3 dòng trống để Thẩm phán ghi tay/duyệt trực tiếp trên Tờ trình `.docx`, `du_thao_y_kien_tham_phan: []`). Bản dự thảo ý kiến Thẩm phán chỉ lưu tại Báo cáo 6 bước để tham khảo.
 - **2 Tùy chọn khung ý kiến phê duyệt cuối Tờ trình *(Lưu ý: NỘI DUNG Tờ trình luôn chi tiết, đầy đủ ở cả 2 chế độ — KHÔNG cắt xén)*:**
-  - **Mặc định đầy đủ (`che_do_rut_gon: false`):** In đầy đủ các mục Ý kiến Lãnh đạo cấp trên:
-    - **`3. Ý kiến của Lãnh đạo Vụ (Vụ trưởng / Phó Vụ trưởng) ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
-    - **`4. Ý kiến của Phó Chánh án Tòa án nhân dân tối cao ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
-    - **`5. Ý kiến của Chánh án Tòa án nhân dân tối cao ngày      /     /{{NAM}}:`** — **`14pt`, IN ĐẬM**, thụt `1.25 cm`, `Before = 12pt`, `After = 6pt` *(+ 3 dòng trống)*.
-  - **Tùy chọn dừng ở Thẩm phán (`che_do_rut_gon: true` — khi User yêu cầu theo TB 383/679):** Ẩn các mục 3, 4, 5, dừng ngay tại Mục 2 để Thẩm phán duyệt ký trực tiếp Thông báo giải quyết đơn.
+  - **Mặc định cho Kháng nghị / Trình tập thể (`che_do_rut_gon: false`):** In đầy đủ các mục Ý kiến Lãnh đạo cấp trên (3, 4, 5).
+  - **Mặc định BẮT BUỘC cho Trả lời đơn (`che_do_rut_gon: true` — theo TB 383/679):** Ẩn các mục 3, 4, 5, dừng ngay tại Mục 2 để Thẩm phán duyệt ký trực tiếp Thông báo giải quyết đơn.
 
 ---
 

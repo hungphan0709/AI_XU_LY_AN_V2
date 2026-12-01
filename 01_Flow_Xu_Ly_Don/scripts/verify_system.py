@@ -276,11 +276,11 @@ def check_6_case_registry_and_order():
     )
     local_errs = 0
     dates_in_display_order = []
-    case_folder_re = re.compile(r"^(\d+)_(.+)$")
+    case_folder_re = re.compile(r"^(\d+)_(?:DONE_)?(.+)$", re.IGNORECASE)
     for idx, d in enumerate(dirs, 1):
         m = case_folder_re.match(d)
         if not m:
-            err(f"Thư mục '{d}' không theo định dạng '<Số>_Vu_<Ten_ho_so>'")
+            err(f"Thư mục '{d}' không theo định dạng '<Số>_[DONE_]Vu_<Ten_ho_so>'")
             local_errs += 1
             continue
         num, base = int(m.group(1)), m.group(2)
@@ -631,6 +631,14 @@ def check_7_dry_run_smoke_tests():
         s_hngd_2014 = slk.determine_lifecycle_status("04_01/e.docx", "16. Luật HNGĐ 2014.docx")
         if "🟡" not in s_nhao_2014 or "🟢" not in s_hngd_2014:
             err(f"Lỗi phân loại vòng đời năm 2014: NhaO2014={s_nhao_2014} | HNGD2014={s_hngd_2014}")
+            local_errs += 1
+
+        # i) Hỗ trợ nhãn DONE_ trên thư mục kết quả vụ án
+        if (
+            export_dossier._strip_num_prefix("01_DONE_Vu_Test") != "Vu_Test"
+            or export_dossier.FOLDER_ENTRY_RE.match("01_DONE_Vu_Test").groups() != ("01", "DONE_", "Vu_Test")
+        ):
+            err("Lỗi nhận diện tiền tố DONE_ trong export_dossier!")
             local_errs += 1
     except Exception as e:
         err(f"Smoke test bổ sung (ST-only / markers / fast_reader / visual_filler) thất bại: {e}")

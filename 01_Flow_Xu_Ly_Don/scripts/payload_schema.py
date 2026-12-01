@@ -250,6 +250,10 @@ def normalize_payload(raw_data):
         td2 = (meta.get("tieu_de_2") or "").upper()
         raw_tt = "TÁI THẨM" if "TÁI THẨM" in td2 else "GIÁM ĐỐC THẨM"
     meta["thu_tuc"] = raw_tt
+    # L01: Tờ trình luôn trình CHÁNH ÁN TANDTC (tránh suy diễn đổi thành THẨM PHÁN ở luồng rút gọn)
+    raw_nguoi_nhan = (meta.get("nguoi_nhan_trinh") or "").strip().upper()
+    if (not raw_nguoi_nhan) or ("THẨM PHÁN" in raw_nguoi_nhan):
+        meta["nguoi_nhan_trinh"] = "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO"
     meta["chuc_danh_tham_phan"] = (meta.get("chuc_danh_tham_phan") or "Thẩm phán TANDTC").strip()
     meta["che_do_rut_gon"] = bool(meta.get("che_do_rut_gon", False))
     data["metadata"] = meta
@@ -734,6 +738,15 @@ def validate_payload(norm_data, doc_type, allow_draft=False):
         s = str(val or "").strip()
         return (not s) or s in ("...", "TAND...", "Tòa án nhân dân...") or ("[CẦN ĐIỀN" in s)
 
+    def _is_generic_person(val):
+        s = str(val or "").strip().lower()
+        return _is_missing(val) or s in (
+            "thư ký viên vụ gđkt ii",
+            "thẩm tra viên vụ gđkt ii",
+            "thư ký viên vụ giám đốc kiểm tra ii",
+            "thẩm tra viên vụ giám đốc kiểm tra ii",
+        )
+
     vbtg_loai = ((norm_data.get("van_ban_trung_gian") or {}).get("loai_van_ban") or "").strip().lower()
     allow_missing_judgment = (doc_type == "van_ban_trung_gian" and vbtg_loai == "yeu_cau_bo_sung")
     judgment_bucket = warnings if allow_missing_judgment else errors
@@ -749,9 +762,9 @@ def validate_payload(norm_data, doc_type, allow_draft=False):
         warnings.append("Danh sách đương sự (`duong_su`) đang trống.")
 
     if doc_type == "to_trinh":
-        if _is_missing(meta.get("ho_ten_tkv")):
-            (warnings if allow_draft else errors).append("Thiếu họ tên Thư ký viên (`metadata.ho_ten_tkv`).")
-        if _is_missing(meta.get("ho_ten_tham_phan")):
+        if _is_generic_person(meta.get("ho_ten_tkv")):
+            (warnings if allow_draft else errors).append("Thiếu họ tên cụ thể của Thư ký viên/Thẩm tra viên (`metadata.ho_ten_tkv`).")
+        if _is_generic_person(meta.get("ho_ten_tham_phan")):
             (warnings if allow_draft else errors).append("Thiếu họ tên Thẩm phán (`metadata.ho_ten_tham_phan`).")
         if not ds.get("nguoi_de_nghi"):
             warnings.append("Chưa khai báo tường minh người đề nghị GĐT/TT (`duong_su.nguoi_de_nghi`).")

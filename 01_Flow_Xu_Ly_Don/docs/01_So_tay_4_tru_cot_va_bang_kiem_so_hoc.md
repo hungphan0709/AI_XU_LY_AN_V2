@@ -49,3 +49,33 @@ Khi thực hiện Bước 4A, Thẩm tra viên / Thư ký viên bắt buộc ph�
 ### 2. Nguyên tắc tính lãi suất (Nghị quyết 01/2019/NQ-HĐTP)
 - Hợp đồng vay không kỳ hạn và có kỳ hạn; lãi trên nợ gốc trong hạn và lãi quá hạn.
 - Cấm nhập lãi vào gốc (lãi mẹ đẻ lãi con) đối với quan hệ vay tài sản giữa các cá nhân nếu không có thỏa thuận hợp pháp và vượt quá mức trần lãi suất quy định tại Điều 468 BLDS 2015 (hoặc Điều 476 BLDS 2005).
+
+
+---
+
+## III. Thứ Tự Ưu Tiên Chứng Cứ & Bảng Tra Nhanh Điều Luật Hay Nhầm
+
+### 1. Thứ tự ưu tiên chứng cứ khi lập luận (Mục IV.1)
+1. **Lời thừa nhận / xác nhận của chính người gửi đơn** (hoặc người đại diện theo ủy quyền) tại bản tự khai, biên bản hòa giải, biên bản phiên tòa (ghi rõ số bút lục `BL ...`).
+2. **Tài liệu do chính phía người gửi đơn hoặc người để lại quyền lập** (ví dụ: Đơn xin đăng ký QSDĐ tự khai nguồn gốc `"Đất ông bà"`, hợp đồng thuê nhà tự ký).
+3. **Tài liệu của cơ quan nhà nước có thẩm quyền / tổ chức tín dụng** (Sổ mục kê, Công văn UBND/VPĐKĐĐ, sao kê ngân hàng, kết luận đối chất Cơ quan điều tra).
+4. **Lời khai nhân chứng khách quan** (địa phương, hàng xóm) và biên bản xem xét, thẩm định tại chỗ.
+- *Lưu ý:* Nếu đương sự phản đối chữ ký/giấy tờ nhưng **từ chối hoặc không yêu cầu giám định** thì phải tự chịu bất lợi về nghĩa vụ chứng minh (Điều 91 BLTTDS 2015), không tự động suy đoán để hủy án đi xác minh hộ.
+
+### 2. Bảng tra nhanh quy định nội dung hay áp dụng
+| Vấn đề | BLDS 2005 / Luật cũ | BLDS 2015 / Luật mới | Ghi chú bắt buộc |
+|---|---|---|---|
+| **Giao dịch giả tạo** | **Điều 129** BLDS 2005 | **Điều 124** BLDS 2015 | Không nhầm sang Điều 122, 124 BLDS 2005 (hiệu lực & hình thức). |
+| **Vi phạm hình thức** | **Điều 134** BLDS 2005 | **Điều 129** BLDS 2015 | Kết hợp Án lệ 55/2022/AL khi đã thực hiện ≥ 2/3 nghĩa vụ. |
+| **Chi phí bảo quản / tôn tạo (ngay tình)** | Điều 601 BLDS 2005 | **Điều 583** BLDS 2015 | Kiểm tra công thức tính định lượng của cấp PT (đơn giá xây dựng, tỷ lệ %). |
+| **Chia tài sản bằng giá trị do không đủ diện tích tách thửa** | — | **QĐ UBND tỉnh** về diện tích tối thiểu tách thửa | Luôn nêu tên/số Quyết định của UBND tỉnh + vị trí trên sơ đồ + ý kiến nhận giá trị của đương sự. |
+| **Chết hết thời hiệu chia di sản, đồng thừa kế đang quản lý** | — | **Khoản 1 Điều 623** BLDS 2015 | Không chỉ lặp lại lý do "khác quan hệ pháp luật" của cấp ST. |
+
+---
+
+## IV. Bộ Lọc 3 Câu Hỏi Chống "Bắt Lỗi Quá Đà" Trước Khi Chốt Kháng Nghị (Điều 326 BLTTDS)
+
+Trước khi đề xuất **Kháng nghị theo thủ tục giám đốc thẩm**, Thẩm tra viên / Thư ký viên bắt buộc kiểm tra 3 câu hỏi sau:
+1. **Ảnh hưởng thực chất:** Sai sót tìm thấy (án phí, trích nhầm điều luật, sai lệch diện tích/số liệu nhỏ, thủ tục ủy quyền mà chính người ủy quyền không phản đối) có **làm thay đổi bản chất đường lối giải quyết vụ án và quyền, lợi ích hợp pháp của chính người khiếu nại** hay không?
+2. **Ngưỡng khắc phục (Trả lời đơn + Rút kinh nghiệm):** Nếu sai sót **có thể khắc phục được, không làm thay đổi kết quả giải quyết vụ án, chưa vi phạm nghiêm trọng đến mức kháng nghị và quyền lợi của các đương sự vẫn được bảo đảm** → **KHÔNG kháng nghị**, giữ hướng Trả lời đơn và **phân tích ngắn thiếu sót cần rút kinh nghiệm ngay tại Mục IV.1**.
+3. **Luồng Yêu cầu đính chính (Điều 268 BLTTDS):** Nếu bản án đúng về nội dung nhưng có sai sót số liệu hoặc mâu thuẫn giữa phần Nhận định và phần Quyết định gây khó khăn cho thi hành án (chưa được QĐ sửa chữa bổ sung khắc phục) → đề xuất **Công văn yêu cầu Tòa án đã xét xử kiểm tra, đính chính theo Điều 268 BLTTDS** trước khi ban hành Thông báo trả lời đơn.

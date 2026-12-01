@@ -73,8 +73,13 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ### 🔍 Thành phần 5: Phần `XÉT THẤY:`
 - **Tiêu đề:** **`XÉT THẤY:`** — **`14pt`, IN ĐẬM, IN HOA**, căn giữa, `Before = 12pt`, `After = 12pt`, `line = 1.0`.
+- **Khung chuẩn nội dung `XÉT THẤY:` (tham chiếu Bản phát hành QĐ 28/2026/KN-DS):**
+  - `[1].` Nhận xét về tố tụng;
+  - `[2].` Nhận xét về nội dung (`[2.1]` Yêu cầu khởi kiện; `[2.2]` Về yêu cầu phản tố *(nếu có)*; `[2.3]` Về yêu cầu độc lập *(nếu có)*);
+  - `[3].` Về việc giải quyết của Tòa án cấp sơ thẩm, Tòa án cấp phúc thẩm *(và TAND cấp cao nếu có)*; kết luận căn cứ hủy/sửa án.
 - **Các đoạn lập luận pháp lý:** Đánh số đoạn theo chuẩn Bản án/Quyết định TANDTC **`[1].`**, **`[2].`**, **`[3].`**, **`[4].`**... — `14pt`, đứng thường, căn đều, `firstLine = 1.0 cm`, `Before = 5pt`, `line = 1.15`.
 - **Câu chuyển kết:** `Vì các lẽ trên;` *(không chèn thêm tab `\t` vì đoạn đã đặt `firstLine = 1.0 cm`)* — `14pt`, đứng thường, `firstLine = 1.0 cm`, `Before = 5pt`, `line = 1.15`.
+- *(Lưu ý căn cứ đầu QĐ Kháng nghị: nếu giao hồ sơ về **TAND khu vực** giải quyết lại, bổ sung dòng `Căn cứ khoản 1 Điều 3 Nghị quyết số 225/2025/QH15;` ngay dưới dòng căn cứ BLTTDS).*
 
 ---
 
