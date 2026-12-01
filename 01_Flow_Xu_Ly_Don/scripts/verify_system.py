@@ -555,11 +555,62 @@ def check_7_dry_run_smoke_tests():
             err("Lỗi bộ quét thẻ [CẦN SOẠN...] / [CẦN KIỂM CHỨNG] trong docx_utils!")
             local_errs += 1
 
-        # c) fast_reader đọc .docx
+        # c) fast_reader đọc .docx & pipeline PDF scan thật (skip-blank, tách trang ngang, grid, rotate, enhance)
         docx_out = fast_reader.read_docx(cfg.BASE_TO_TRINH_TEMPLATE)
         if "TỜ TRÌNH" not in docx_out:
             err("Smoke test fast_reader.read_docx thất bại!")
             local_errs += 1
+
+        import pymupdf
+        import shutil
+        scan_pdf_tmp = os.path.join(cfg.TEMP_DIR, "_smoke_scan.pdf")
+        scan_out_dir = os.path.join(cfg.TEMP_DIR, "_smoke_scan_imgs")
+        try:
+            os.makedirs(cfg.TEMP_DIR, exist_ok=True)
+            sdoc = pymupdf.open()
+            p1 = sdoc.new_page(width=595, height=842)
+            p1.draw_rect(pymupdf.Rect(60, 60, 520, 760), color=(0, 0, 0), width=3)
+            sdoc.new_page(width=595, height=842)  # Trang 2 trắng hoàn toàn
+            p3 = sdoc.new_page(width=1190, height=842)  # Trang 3 A3 ngang
+            p3.draw_rect(pymupdf.Rect(80, 80, 1100, 760), color=(0.8, 0, 0), width=3)
+            p4 = sdoc.new_page(width=595, height=842)
+            p4.draw_rect(pymupdf.Rect(60, 60, 520, 760), color=(0, 0, 0.8), width=3)
+            sdoc.save(scan_pdf_tmp)
+            sdoc.close()
+
+            res_stitch = fast_reader.read_pdf(
+                scan_pdf_tmp, render_images=True, stitch=2, skip_blank=True,
+                out_dir=scan_out_dir, force=True,
+            )
+            if "Bỏ qua trang trắng: 1 trang (trang 2)" not in res_stitch or "3 file ảnh tối ưu" not in res_stitch:
+                err(f"Lỗi skip_blank/split_landscape trong fast_reader.read_pdf:\n{res_stitch}")
+                local_errs += 1
+
+            res_grid = fast_reader.read_pdf(
+                scan_pdf_tmp, grid="2x2", skip_blank=True, out_dir=scan_out_dir, force=True,
+            )
+            if "1 file ảnh tối ưu" not in res_grid or "Lưới 2x2" not in res_grid:
+                err(f"Lỗi chế độ lưới --grid trong fast_reader.read_pdf:\n{res_grid}")
+                local_errs += 1
+
+            res_rot = fast_reader.read_pdf(
+                scan_pdf_tmp, pages_str="1", render_images=True, stitch=1,
+                rotate=90, enhance=True, out_dir=scan_out_dir, force=True,
+            )
+            rot_files = [fn for fn in os.listdir(scan_out_dir) if "rot90_enh" in fn]
+            if "Xoay 90°" not in res_rot or not rot_files:
+                err(f"Lỗi --rotate / --enhance trong fast_reader.read_pdf:\n{res_rot}")
+                local_errs += 1
+            else:
+                rpix = pymupdf.Pixmap(os.path.join(scan_out_dir, rot_files[0]))
+                if rpix.width <= rpix.height:
+                    err(f"Ảnh sau rotate=90 chưa xoay sang khổ ngang ({rpix.width}x{rpix.height})!")
+                    local_errs += 1
+        finally:
+            if os.path.exists(scan_pdf_tmp):
+                os.remove(scan_pdf_tmp)
+            if os.path.exists(scan_out_dir):
+                shutil.rmtree(scan_out_dir, ignore_errors=True)
 
         # d) universal_visual_filler dry-run với allow_draft=True + tách đoạn nhiều dòng
         with contextlib.redirect_stdout(sink):

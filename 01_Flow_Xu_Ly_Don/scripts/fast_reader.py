@@ -10,9 +10,11 @@ fast_reader.py - Bộ công cụ đọc & trích xuất siêu tốc cho mọi đ
   và render đa luồng an toàn (mỗi luồng mở handle PyMuPDF độc lập).
 """
 import argparse
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import os
+import re
 import shutil
 import sys
 import threading
@@ -26,6 +28,96 @@ du.ensure_utf8_stdout()
 
 SCRIPTS_DIR = cfg.SCRIPTS_DIR
 DEFAULT_CACHE_ROOT = cfg.RENDERED_CACHE_DIR
+GRID_SPEC_RE = re.compile(r"^([1-6])x([1-6])$", re.IGNORECASE)
+
+
+def _build_enhance_lut(black_pt=25, white_pt=230, gamma=1.25):
+    """Tạo bảng tra 256 byte tăng tương phản bản scan mờ/ố vàng (giữ nguyên màu dấu đỏ & chữ xanh)."""
+    span = max(1, white_pt - black_pt)
+    lut = bytearray(256)
+    for v in range(256):
+        if v <= black_pt:
+            lut[v] = 0
+        elif v >= white_pt:
+            lut[v] = 255
+        else:
+            norm = (v - black_pt) / span
+            lut[v] = min(255, max(0, int(round((norm ** gamma) * 255))))
+    return bytes(lut)
+
+
+ENHANCE_LUT = _build_enhance_lut()
+
+
+def _parse_grid_spec(grid_str):
+    """Phân giải chuỗi lưới (VD: '3x2') thành (cols, rows)."""
+    if not grid_str:
+        return None
+    m = GRID_SPEC_RE.match(str(grid_str).strip())
+    if not m:
+        raise ValueError(f"Định dạng --grid không hợp lệ ('{grid_str}'). Hãy dùng dạng CxR từ 1x1 đến 6x6 (VD: 3x2).")
+    return int(m.group(1)), int(m.group(2))
+
+
+def _is_blank_page(page, dark_threshold=200, min_dark_ratio=0.002):
+    """Kiểm tra trang PDF scan có phải trang trắng không (bỏ qua 8% viền đen máy scan)."""
+    import pymupdf
+
+    if len(page.get_text().strip()) > 0:
+        return False
+    rect = page.rect
+    if rect.width <= 0 or rect.height <= 0:
+        return True
+    clip = pymupdf.Rect(
+        rect.x0 + rect.width * 0.08,
+        rect.y0 + rect.height * 0.08,
+        rect.x1 - rect.width * 0.08,
+        rect.y1 - rect.height * 0.08,
+    )
+    pix = page.get_pixmap(dpi=24, colorspace=pymupdf.csGRAY, clip=clip, alpha=False)
+    samples = pix.samples
+    total_px = len(samples)
+    if total_px == 0:
+        return True
+    counts = Counter(samples)
+    dark_px = sum(cnt for val, cnt in counts.items() if val < dark_threshold)
+    return (dark_px / total_px) < min_dark_ratio
+
+
+def _effective_page_size(page, rotate=0):
+    """Trả về (width, height) thực tế của trang sau khi xoay 0/90/180/270 độ."""
+    w, h = page.rect.width, page.rect.height
+    if rotate in (90, 270):
+        return h, w
+    return w, h
+
+
+def _build_render_chunks(doc, target_pages, stitch, grid_dims, rotate, split_landscape):
+    """Gom nhóm trang cần render (hỗ trợ chế độ lưới --grid và tự tách trang ngang A3/Sổ đỏ)."""
+    if grid_dims:
+        per_page = grid_dims[0] * grid_dims[1]
+        return [target_pages[i:i + per_page] for i in range(0, len(target_pages), per_page)]
+
+    if stitch <= 1 or not split_landscape:
+        return [target_pages[i:i + stitch] for i in range(0, len(target_pages), stitch)]
+
+    chunks = []
+    buf = []
+    for pno in target_pages:
+        eff_w, eff_h = _effective_page_size(doc[pno], rotate)
+        if eff_w > eff_h * 1.05:
+            if buf:
+                chunks.append(buf)
+                buf = []
+            chunks.append([pno])
+        else:
+            buf.append(pno)
+            if len(buf) == stitch:
+                chunks.append(buf)
+                buf = []
+    if buf:
+        chunks.append(buf)
+    return chunks
 
 
 def _escape_md_cell(val):
@@ -226,30 +318,75 @@ def _compress_page_numbers(one_indexed_pages):
     return ",".join(ranges)
 
 
-def _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, grayscale):
-    """Render 1 trang hoặc ghép nhiều trang giữ đúng tỷ lệ vào 1 file ảnh (JPG/PNG)."""
+def _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, grayscale,
+                         rotate=0, enhance=False, grid_dims=None, label_pages=True, max_width=0):
+    """Render 1 trang, ghép ngang (--stitch) hoặc ghép lưới (--grid), có nhãn trang, xoay & tăng tương phản."""
     import pymupdf
 
     cs = pymupdf.csGRAY if grayscale else pymupdf.csRGB
-    if len(chunk) > 1:
-        widths = [doc[pno].rect.width for pno in chunk]
-        heights = [doc[pno].rect.height for pno in chunk]
-        total_w = sum(widths)
-        max_h = max(heights)
+    header_h = 18.0 if label_pages else 0.0
+
+    if grid_dims:
+        cols, rows = grid_dims
+        eff_sizes = [_effective_page_size(doc[pno], rotate) for pno in chunk]
+        cell_w = max(w for w, _ in eff_sizes)
+        cell_h = max(h for _, h in eff_sizes)
+        total_w = cols * cell_w
+        total_h = rows * (cell_h + header_h)
+        eff_dpi = max(60, int(max_width * 72.0 / total_w)) if (max_width > 0 and total_w * dpi / 72.0 > max_width) else dpi
 
         comb_doc = pymupdf.open()
         try:
-            comb_page = comb_doc.new_page(width=total_w, height=max_h)
+            comb_page = comb_doc.new_page(width=total_w, height=total_h)
+            for idx, pno in enumerate(chunk):
+                r_idx = idx // cols
+                c_idx = idx % cols
+                x0 = c_idx * cell_w
+                y0 = r_idx * (cell_h + header_h)
+                if label_pages:
+                    bar_rect = pymupdf.Rect(x0, y0, x0 + cell_w, y0 + header_h)
+                    comb_page.draw_rect(bar_rect, color=(0.75, 0.75, 0.75), fill=(0.95, 0.96, 0.98), width=0.8)
+                    comb_page.insert_text((x0 + 6, y0 + header_h - 4.5), f"Trang {pno + 1}", fontsize=11, fontname="hebo", color=(0.78, 0.1, 0.1))
+                content_rect = pymupdf.Rect(x0 + 1, y0 + header_h + 1, x0 + cell_w - 1, y0 + header_h + cell_h - 1)
+                comb_page.show_pdf_page(content_rect, doc, pno, rotate=rotate, keep_proportion=True)
+                comb_page.draw_rect(pymupdf.Rect(x0, y0, x0 + cell_w, y0 + header_h + cell_h), color=(0.75, 0.75, 0.75), width=0.8)
+            pix = comb_page.get_pixmap(dpi=eff_dpi, colorspace=cs, alpha=False)
+        finally:
+            comb_doc.close()
+    elif len(chunk) > 1:
+        eff_sizes = [_effective_page_size(doc[pno], rotate) for pno in chunk]
+        total_w = sum(w for w, _ in eff_sizes)
+        max_h = max(h for _, h in eff_sizes)
+        eff_dpi = max(60, int(max_width * 72.0 / total_w)) if (max_width > 0 and total_w * dpi / 72.0 > max_width) else dpi
+
+        comb_doc = pymupdf.open()
+        try:
+            comb_page = comb_doc.new_page(width=total_w, height=max_h + header_h)
             x_cursor = 0.0
-            for pno, pw, ph in zip(chunk, widths, heights):
-                target_rect = pymupdf.Rect(x_cursor, 0, x_cursor + pw, ph)
-                comb_page.show_pdf_page(target_rect, doc, pno)
-                x_cursor += pw
-            pix = comb_page.get_pixmap(dpi=dpi, colorspace=cs, alpha=False)
+            for idx, (pno, (pw, ph)) in enumerate(zip(chunk, eff_sizes)):
+                if label_pages:
+                    bar_rect = pymupdf.Rect(x_cursor, 0, x_cursor + pw, header_h)
+                    comb_page.draw_rect(bar_rect, color=None, fill=(0.95, 0.96, 0.98))
+                    comb_page.insert_text((x_cursor + 8, header_h - 4.5), f"Trang {pno + 1}", fontsize=11, fontname="hebo", color=(0.78, 0.1, 0.1))
+                target_rect = pymupdf.Rect(x_cursor, header_h, x_cursor + pw, header_h + ph)
+                comb_page.show_pdf_page(target_rect, doc, pno, rotate=rotate, keep_proportion=True)
+                if idx > 0 and label_pages:
+                    comb_page.draw_line((x_cursor, 0), (x_cursor, max_h + header_h), color=(0.78, 0.2, 0.2), width=1.2)
+                x_cursor = x_cursor + pw
+            pix = comb_page.get_pixmap(dpi=eff_dpi, colorspace=cs, alpha=False)
         finally:
             comb_doc.close()
     else:
-        pix = doc[chunk[0]].get_pixmap(dpi=dpi, colorspace=cs, alpha=False)
+        eff_w, _ = _effective_page_size(doc[chunk[0]], rotate)
+        eff_dpi = max(60, int(max_width * 72.0 / eff_w)) if (max_width > 0 and eff_w * dpi / 72.0 > max_width) else dpi
+        if rotate == 0:
+            pix = doc[chunk[0]].get_pixmap(dpi=eff_dpi, colorspace=cs, alpha=False)
+        else:
+            mat = pymupdf.Matrix(eff_dpi / 72.0, eff_dpi / 72.0).prerotate(rotate)
+            pix = doc[chunk[0]].get_pixmap(matrix=mat, colorspace=cs, alpha=False)
+
+    if enhance:
+        pix = pymupdf.Pixmap(pix.colorspace, pix.width, pix.height, pix.samples.translate(ENHANCE_LUT), False)
 
     if img_format == "jpg":
         pix.save(out_file, jpg_quality=quality)
@@ -258,8 +395,10 @@ def _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, graysca
 
 
 def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False,
-             stitch=2, dpi=135, out_dir=None, img_format="jpg", quality=85,
-             grayscale=False, workers=None, force=False):
+             stitch=2, dpi=None, out_dir=None, img_format="jpg", quality=85,
+             grayscale=False, workers=None, force=False,
+             rotate=0, enhance=False, skip_blank=False, grid=None,
+             label_pages=True, split_landscape=True, max_width=None):
     import pymupdf
 
     img_format = (img_format or "jpg").strip().lower()
@@ -267,6 +406,19 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
         img_format = "jpg"
     quality = max(50, min(95, int(quality or 85)))
     stitch = max(1, int(stitch or 2))
+    rotate = int(rotate or 0) % 360
+    if rotate not in (0, 90, 180, 270):
+        raise ValueError(f"Góc xoay --rotate không hợp lệ ({rotate}). Chỉ hỗ trợ: 0, 90, 180, 270.")
+
+    grid_dims = _parse_grid_spec(grid)
+    if grid_dims:
+        render_images = True
+    if dpi is None:
+        dpi = 75 if grid_dims else 135
+    dpi = max(50, int(dpi))
+    if max_width is None:
+        max_width = 2000 if (grid_dims or stitch > 1) else 0
+    max_width = max(0, int(max_width))
 
     doc = pymupdf.open(file_path)
     try:
@@ -348,6 +500,23 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
         # Tự động dọn thư mục cache ảnh cũ quá 14 ngày (tránh phình dung lượng ổ đĩa)
         prune_old_rendered_cache(max_age_days=14)
 
+        # Lọc trang trắng (nếu bật --skip-blank cho hồ sơ scan 2 mặt)
+        render_pages = target_pages
+        if skip_blank:
+            kept_pages = []
+            blank_pages = []
+            for pno in target_pages:
+                if _is_blank_page(doc[pno]):
+                    blank_pages.append(pno + 1)
+                else:
+                    kept_pages.append(pno)
+            render_pages = kept_pages
+            if blank_pages:
+                output.append(f"- Bỏ qua trang trắng: {len(blank_pages)} trang (trang {_compress_page_numbers(blank_pages)})")
+            if not render_pages:
+                output.append("\n[INFO] Toàn bộ các trang trong phạm vi đều là trang trắng.")
+                return "\n".join(output)
+
         # Render ảnh vào .temp/rendered_cache/<safe_name>_<hash8>/ (hash gồm đường dẫn + size + mtime chống cache cũ)
         if not out_dir:
             base_name = os.path.splitext(os.path.basename(file_path))[0].strip()
@@ -366,13 +535,26 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
             suffix_parts.append(f"q{quality}")
         if grayscale:
             suffix_parts.append("gray")
+        if rotate:
+            suffix_parts.append(f"rot{rotate}")
+        if enhance:
+            suffix_parts.append("enh")
+        if grid_dims:
+            suffix_parts.append(f"g{grid_dims[0]}x{grid_dims[1]}")
+        if not label_pages:
+            suffix_parts.append("nolbl")
+        if max_width:
+            suffix_parts.append(f"mw{max_width}")
         param_tag = "_".join(suffix_parts)
 
+        chunks = _build_render_chunks(doc, render_pages, stitch, grid_dims, rotate, split_landscape)
         jobs = []
-        for idx in range(0, len(target_pages), stitch):
-            chunk = target_pages[idx:idx + stitch]
+        for chunk in chunks:
             page_labels = [str(pno + 1) for pno in chunk]
-            if len(chunk) > 1:
+            if len(chunk) > 3:
+                fname = f"grid_{chunk[0] + 1}_to_{chunk[-1] + 1}_{param_tag}.{img_format}"
+                label = f"Trang {_compress_page_numbers([p + 1 for p in chunk])}"
+            elif len(chunk) > 1:
                 fname = f"pages_{'_'.join(page_labels)}_{param_tag}.{img_format}"
                 label = f"Trang {', '.join(page_labels)}"
             else:
@@ -395,7 +577,11 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
 
             if max_workers == 1:
                 for chunk, out_file, _label, _cached in pending:
-                    _render_single_chunk(doc, chunk, out_file, dpi, img_format, quality, grayscale)
+                    _render_single_chunk(
+                        doc, chunk, out_file, dpi, img_format, quality, grayscale,
+                        rotate=rotate, enhance=enhance, grid_dims=grid_dims,
+                        label_pages=label_pages, max_width=max_width,
+                    )
             else:
                 # Mỗi luồng giữ 01 handle pymupdf.Document độc lập (đảm bảo thread-safe 100%)
                 tls = threading.local()
@@ -410,7 +596,11 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
                         tls.doc = w_doc
                         with lock:
                             opened_docs.append(w_doc)
-                    _render_single_chunk(w_doc, chunk, out_file, dpi, img_format, quality, grayscale)
+                    _render_single_chunk(
+                        w_doc, chunk, out_file, dpi, img_format, quality, grayscale,
+                        rotate=rotate, enhance=enhance, grid_dims=grid_dims,
+                        label_pages=label_pages, max_width=max_width,
+                    )
 
                 try:
                     with ThreadPoolExecutor(max_workers=max_workers) as pool:
@@ -424,9 +614,16 @@ def read_pdf(file_path, pages_str=None, search_keyword=None, render_images=False
 
         total_bytes = sum(os.path.getsize(j[1]) for j in jobs if os.path.exists(j[1]))
         fmt_desc = f"{img_format.upper()}" + (f" Q{quality}" if img_format == "jpg" else "") + (" xám" if grayscale else " màu")
+        mode_desc = f"Lưới {grid_dims[0]}x{grid_dims[1]}" if grid_dims else f"Ghép {stitch} trang/ảnh"
+        extras = []
+        if rotate:
+            extras.append(f"Xoay {rotate}°")
+        if enhance:
+            extras.append("Tăng nét")
+        extra_str = (", " + ", ".join(extras)) if extras else ""
         cache_note = f", tái sử dụng cache {cached_count}/{len(jobs)}" if cached_count else ""
         output.append(
-            f"\n[THÀNH CÔNG] {len(jobs)} file ảnh tối ưu ({fmt_desc}, DPI={dpi}, Ghép {stitch} trang/ảnh, "
+            f"\n[THÀNH CÔNG] {len(jobs)} file ảnh tối ưu ({fmt_desc}, DPI={dpi}, {mode_desc}{extra_str}, "
             f"tổng {total_bytes / 1024:.0f} KB{cache_note}):"
         )
         for _chunk, fpath, label, is_cached in jobs:
@@ -479,10 +676,17 @@ def main():
     parser.add_argument("--search", "-s", help="Tìm kiếm từ khóa trong PDF")
     parser.add_argument("--render", "-r", action="store_true", help="Ép render ảnh cho PDF")
     parser.add_argument("--stitch", type=int, default=2, help="Số trang ghép vào 1 ảnh (mặc định 2)")
-    parser.add_argument("--dpi", type=int, default=135, help="Độ phân giải DPI tối ưu (mặc định 135)")
+    parser.add_argument("--grid", help="Chế độ lưới định vị mục lục (VD: '3x2' = 6 trang/ảnh để quét nhanh file dày)")
+    parser.add_argument("--dpi", type=int, default=None, help="Độ phân giải DPI (mặc định 135; 75 cho --grid)")
     parser.add_argument("--format", choices=["jpg", "png"], default="jpg", help="Định dạng ảnh render (mặc định jpg chất lượng cao; dùng png cho sơ đồ chữ siêu nhỏ)")
     parser.add_argument("--quality", type=int, default=85, help="Chất lượng nén JPEG từ 50-95 (mặc định 85)")
     parser.add_argument("--grayscale", action="store_true", help="Chuyển ảnh sang thang xám (mặc định giữ nguyên ảnh màu RGB)")
+    parser.add_argument("--rotate", type=int, choices=[0, 90, 180, 270], default=0, help="Xoay trang PDF scan (0, 90, 180, 270 độ)")
+    parser.add_argument("--enhance", action="store_true", help="Tăng tương phản bản scan/photo mờ (vẫn giữ màu dấu đỏ)")
+    parser.add_argument("--skip-blank", action="store_true", help="Tự động bỏ qua trang trắng khi scan 2 mặt")
+    parser.add_argument("--no-page-label", action="store_true", help="Tắt thanh nhãn số trang & vạch phân cách khi ghép ảnh")
+    parser.add_argument("--no-split-landscape", action="store_true", help="Không tự tách riêng trang nằm ngang (A3/Sổ đỏ) khi ghép đôi")
+    parser.add_argument("--max-width", type=int, default=None, help="Giới hạn bề rộng ảnh tối đa (px) để tránh nén mờ (mặc định 2000 khi ghép, 0 khi 1 trang)")
     parser.add_argument("--workers", type=int, default=None, help="Số luồng render song song (mặc định tự tối ưu theo CPU, tối đa 4)")
     parser.add_argument("--force", action="store_true", help="Ép render lại kể cả khi đã có file trong cache")
     parser.add_argument("--out-dir", "-o", help="Thư mục lưu ảnh render")
@@ -536,6 +740,13 @@ def main():
             grayscale=args.grayscale,
             workers=args.workers,
             force=args.force,
+            rotate=args.rotate,
+            enhance=args.enhance,
+            skip_blank=args.skip_blank,
+            grid=args.grid,
+            label_pages=not args.no_page_label,
+            split_landscape=not args.no_split_landscape,
+            max_width=args.max_width,
         ))
     else:
         print(f"[INFO] Định dạng {ext} — nếu là file ảnh, hãy mở trực tiếp bằng công cụ đọc ảnh (read_file).")
