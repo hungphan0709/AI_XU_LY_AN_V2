@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "loai_vu_an": "dân sự",
+    "quan_he_tranh_chap": "Tranh chấp hợp đồng mua bán tài sản",
+    "tieu_de_vu_an": "Bà Đặng Thanh Tuyền – Công ty CP Khai thác Xây dựng Vận tải Phương Nam",
+    "so_ba_st": "79/2024/DS-ST",
+    "ngay_ba_st": "06/6/2024",
+    "toa_an_st": "Tòa án nhân dân thành phố Bến Tre, tỉnh Bến Tre",
+    "loai_ban_an_st": "dân sự sơ thẩm",
+    "so_ba_pt": "45/2025/DS-PT",
+    "ngay_ba_pt": "16/01/2025",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Bến Tre",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tkv": "[CẦN ĐIỀN HỌ TÊN THẨM TRA VIÊN]",
+    "ho_ten_tham_phan": "Bình [CẦN ĐIỀN ĐỦ HỌ TÊN]",
+    "da_rut_ho_so": true,
+    "tinh_trang_tha": "Chưa rõ thông tin thi hành án",
+    "luat_da_khoa": "BLDS 2015; Luật Nhà ở 2014; Luật KDBĐS 2014; NĐ 100/2015/NĐ-CP & NĐ 49/2021/NĐ-CP | BLTTDS 2015 (sđbs 2025); NQ 01/2025/NQ-HĐTP; NQ 326/2016/UBTVQH14; NQ 01/2019/NQ-HĐTP",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "ngay_trinh": "",
+    "thang_trinh": "",
+    "nam_trinh": "2026",
+    "ngay_ky": "",
+    "thang_ky": "",
+    "nam_ky": "2026",
+    "che_do_rut_gon": false
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Bà Đặng Thanh Tuyền",
+        "nam_sinh": "1977",
+        "dia_chi": "37/2B Phan Đình Phùng, phường 4, thành phố Bến Tre, tỉnh Bến Tre",
+        "mo_ta": "Bà Đặng Thanh Tuyền, sinh năm 1977, địa chỉ: 37/2B Phan Đình Phùng, phường 4, thành phố Bến Tre, tỉnh Bến Tre",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Nguyễn Thanh Hoài, sinh năm 1993;",
+            "dia_chi": "Ấp Cái Tắc, xã Hưng Khánh Trung, huyện Mỏ Cày Bắc, tỉnh Bến Tre",
+            "mo_ta": "Ông Nguyễn Thanh Hoài, sinh năm 1993, địa chỉ: Ấp Cái Tắc, xã Hưng Khánh Trung, huyện Mỏ Cày Bắc, tỉnh Bến Tre"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam",
+        "nam_sinh": "",
+        "dia_chi": "Số 1D đường Tân Hòa 2, phường Hiệp Phú, thành phố Thủ Đức, Thành phố Hồ Chí Minh",
+        "mo_ta": "Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam, địa chỉ: Số 1D đường Tân Hòa 2, phường Hiệp Phú, thành phố Thủ Đức, Thành phố Hồ Chí Minh",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo pháp luật",
+            "thong_tin": "Ông Hoàng Quốc Tiệp (Tổng Giám đốc);",
+            "dia_chi": "",
+            "mo_ta": "Ông Hoàng Quốc Tiệp (Tổng Giám đốc)"
+          },
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Bà Lê Thị Kim Ngọc, sinh năm 2001;",
+            "dia_chi": "54/32 Bùi Quang Là, Phường 12, quận Gò Vấp, Thành phố Hồ Chí Minh",
+            "mo_ta": "Bà Lê Thị Kim Ngọc, sinh năm 2001, địa chỉ: 54/32 Bùi Quang Là, Phường 12, quận Gò Vấp, Thành phố Hồ Chí Minh"
+          },
+          {
+            "vai_tro": "Người bảo vệ quyền và lợi ích hợp pháp",
+            "thong_tin": "Luật sư Nguyễn Hồng Lĩnh - Công ty Luật TNHH Nguyễn&Brothers - Đoàn Luật sư TP. Hồ Chí Minh;",
+            "dia_chi": "",
+            "mo_ta": "Luật sư Nguyễn Hồng Lĩnh - Công ty Luật TNHH Nguyễn&Brothers - Đoàn Luật sư TP. Hồ Chí Minh"
+          }
+        ]
+      }
+    ],
+    "nguoi_lien_quan": [],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam",
+    "dia_chi_nguoi_gui": "Số 1D đường Tân Hòa 2, phường Hiệp Phú, thành phố Thủ Đức, Thành phố Hồ Chí Minh"
+  },
+  "muc_1_tom_tat": [
+    {
+      "tieu_de": "1. Yêu cầu khởi kiện của nguyên đơn bà Đặng Thanh Tuyền:",
+      "doan_van": [
+        "Ngày 02/8/2020, bà Đặng Thanh Tuyền và Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam (viết tắt là Công ty Phương Nam) ký Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN đối với căn hộ nhà ở xã hội ký hiệu C1-01-02, Block C1, Tầng TM, Căn 02, diện tích 86 m2 thuộc Dự án Khu nhà ở Sơn Đông (xã Sơn Đông, thành phố Bến Tre, tỉnh Bến Tre) với giá bán đã bao gồm thuế GTGT là 1.625.400.000 đồng. Hai bên thỏa thuận thời hạn dự kiến bàn giao căn hộ là tháng 12/2020; nếu chậm bàn giao quá 06 tháng kể từ ngày đến hạn mà bên mua đã thực hiện đầy đủ nghĩa vụ thì bên bán phải chịu phạt 0,05%/ngày trên tổng số tiền bên mua đã thanh toán (khoản 9.1 Điều 9 Hợp đồng).",
+        "Sau khi ký hợp đồng, bà Tuyền đã thanh toán số tiền mua căn hộ là 1.595.400.000 đồng theo Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (tính đến ngày 31/7/2022, chiết khấu 30.600.000 đồng, số tiền còn phải thanh toán là 0 đồng). Tuy nhiên, Công ty Phương Nam không bàn giao căn hộ theo thỏa thuận và đến ngày 08/11/2022 ban hành Thông báo số 162/2022/CV-PN xác định bà Tuyền không đủ điều kiện mua căn hộ nhưng không giải quyết hoàn trả tiền.",
+        "Ngày 02/9/2023, bà Tuyền khởi kiện yêu cầu Công ty Phương Nam trả lại 1.595.400.000 đồng tiền gốc và tiền phạt vi phạm tạm tính từ ngày 01/01/2021 đến ngày 01/9/2023 là 506.539.000 đồng. Tại phiên tòa sơ thẩm ngày 06/6/2024, đại diện nguyên đơn thay đổi, bổ sung yêu cầu khởi kiện: đề nghị hủy Hợp đồng số C1-01-02/2020/HĐMBCH-PN, buộc bị đơn hoàn trả 1.595.400.000 đồng và tiền phạt vi phạm 0,05%/ngày tính từ ngày 01/7/2021 đến ngày xét xử sơ thẩm (06/6/2024)."
+      ]
+    },
+    {
+      "tieu_de": "2. Ý kiến của bị đơn Công ty Phương Nam và người có quyền lợi, nghĩa vụ liên quan:",
+      "doan_van": [
+        "Trong quá trình giải quyết sơ thẩm, người đại diện theo pháp luật và người đại diện theo ủy quyền của Công ty Phương Nam vắng mặt nên Tòa án cấp sơ thẩm không lấy được lời khai và không tiến hành hòa giải được.",
+        "Sau khi xét xử sơ thẩm, Công ty Phương Nam kháng cáo toàn bộ bản án sơ thẩm, đề nghị cấp phúc thẩm sửa bản án theo hướng tuyên hợp đồng mua bán căn hộ vô hiệu do bị nhầm lẫn, giải quyết hậu quả hợp đồng vô hiệu và không tính tiền phạt vi phạm 855.134.400 đồng. Tại văn bản trình bày ý kiến ngày 15/01/2025 ở giai đoạn phúc thẩm, Công ty Phương Nam đồng ý trả lại 1.595.400.000 đồng nhưng đề nghị việc thanh toán được thực hiện sau khi bán được căn hộ cho bên thứ ba theo Điều 12.6 Hợp đồng, đồng thời viện dẫn Nghị định 49/2021/NĐ-CP là sự kiện bất khả kháng.",
+        "Vụ án không có yêu cầu phản tố của bị đơn và không có người có quyền lợi, nghĩa vụ liên quan tham gia tố tụng."
+      ]
+    }
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tòa án cấp sơ thẩm tuyên xử (Bản án dân sự sơ thẩm số 79/2024/DS-ST ngày 06/6/2024 của TAND thành phố Bến Tre):",
+    "so_tham_quyet_dinh": [
+      "Chấp nhận yêu cầu khởi kiện của nguyên đơn bà Đặng Thanh Tuyền: tuyên hủy Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN ngày 02/8/2020; buộc Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam trả cho bà Tuyền tổng số tiền 2.450.534.400 đồng (trong đó tiền mua căn hộ là 1.595.400.000 đồng và tiền phạt vi phạm là 855.134.400 đồng); buộc Công ty Phương Nam chịu 81.010.700 đồng án phí dân sự sơ thẩm có giá ngạch."
+    ],
+    "so_tham_ghi_chu": [
+      "Ngày 04/7/2024, Công ty Phương Nam có đơn kháng cáo toàn bộ Bản án dân sự sơ thẩm."
+    ],
+    "phuc_tham_tieu_de": "2. Tòa án cấp phúc thẩm tuyên xử (Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của TAND tỉnh Bến Tre):",
+    "phuc_tham_quyet_dinh": [
+      "Không chấp nhận kháng cáo của Công ty Phương Nam; giữ nguyên Bản án dân sự sơ thẩm số 79/2024/DS-ST ngày 06/6/2024 của TAND thành phố Bến Tre. Phần quyết định của Bản án phúc thẩm tuyên thêm: Công ty Phương Nam phải chịu 300.000 đồng án phí dân sự sơ thẩm không có giá ngạch, 81.010.700 đồng án phí dân sự sơ thẩm có giá ngạch và 300.000 đồng án phí dân sự phúc thẩm."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Sau khi xét xử phúc thẩm, Công ty Phương Nam có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT. Ngày 13/01/2026, Viện kiểm sát nhân dân tối cao ban hành Thông báo số 727/TB-VKS-DS về việc không kháng nghị giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Đơn đề nghị giám đốc thẩm của Công ty Phương Nam yêu cầu:",
+    "cac_ly_do": [
+      "Tuyên bố Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN ngày 02/8/2020 vô hiệu do bị nhầm lẫn và xử lý hậu quả của giao dịch dân sự vô hiệu.",
+      "Bác yêu cầu buộc Công ty Phương Nam phải trả số tiền phạt vi phạm hợp đồng là 855.134.400 đồng."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "muc_4_de_xuat": {
+    "nhan_dinh_chung": "Hồ sơ thể hiện hai cấp Tòa án buộc Công ty Phương Nam hoàn trả 1.595.400.000 đồng tiền gốc là có căn cứ, nhưng việc buộc bị đơn chịu 855.134.400 đồng tiền phạt vi phạm còn tồn tại khoảng trống chứng cứ quan trọng về thời điểm thanh toán trước ngày 01/7/2021 và cách áp dụng đồng thời chế tài hủy bỏ hợp đồng với phạt vi phạm kéo dài 1.072 ngày.",
+    "noi_dung_phan_tich": [
+      "Thứ nhất, theo Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (BL 29), hai bên xác nhận tính đến ngày 31/7/2022 bà Tuyền đã thanh toán 1.595.400.000 đồng. Trong quá trình giải quyết sơ thẩm, chính đại diện nguyên đơn thừa nhận không nhớ ngày nộp đủ tiền và không còn giữ biên bản giao nhận tiền nào (BL 140), trong khi Tòa án chưa thu thập sao kê tài khoản ngân hàng BIDV để xác minh tại mốc 01/7/2021 nguyên đơn đã nộp đủ tiền theo điều kiện tại khoản 9.1 Điều 9 Hợp đồng hay chưa.",
+      "Thứ hai, hai cấp Tòa án chưa thu thập Thông báo số 162/2022/CV-PN ngày 08/11/2022 và tài liệu về điều kiện mua nhà ở xã hội để làm rõ tính hợp pháp của hợp đồng, đồng thời vừa tuyên hủy hợp đồng (Điều 427 Bộ luật Dân sự 2015) vừa áp dụng phạt chậm bàn giao 0,05%/ngày liên tục 1.072 ngày đến ngày xét xử sơ thẩm (855.134.400 đồng).",
+      "Thứ ba, đối với nghĩa vụ hoàn trả 1.595.400.000 đồng tiền gốc, lý do nhầm lẫn (Điều 126 BLDS) và bất khả kháng của Công ty Phương Nam không có cơ sở chấp nhận."
+    ],
+    "de_xuat_chot": "Tùy theo mức độ ưu tiên bảo đảm chặt chẽ về chứng cứ hay tính ổn định của bản án đã có Thông báo không kháng nghị của VKSNDTC (727/TB-VKS-DS), đề xuất 03 phương án độc lập: (A) Kháng nghị GĐT hủy một phần/toàn bộ về phần phạt vi phạm; (B) Trả lời đơn không kháng nghị GĐT kèm rút kinh nghiệm; (C) Yêu cầu bổ sung tài liệu, sao kê thanh toán trước khi chốt.",
+    "du_thao_y_kien_tham_phan": [
+      "[Dự thảo tham khảo - Phương án Kháng nghị]: Nhất trí đề xuất kháng nghị theo thủ tục giám đốc thẩm để làm rõ thời điểm thanh toán thực tế trước ngày 01/7/2021 và tính hợp pháp của việc áp dụng đồng thời hủy hợp đồng với phạt vi phạm 1.072 ngày.",
+      "[Dự thảo tham khảo - Phương án Trả lời đơn]: Công ty Phương Nam tự ký Biên bản đối chiếu công nợ ngày 07/9/2022, vắng mặt trong suốt quá trình sơ thẩm và không xuất trình được chứng cứ chứng minh việc thanh toán chậm hay nhầm lẫn; VKSNDTC đã có Thông báo số 727/TB-VKS-DS không kháng nghị GĐT nên không có căn cứ kháng nghị."
+    ],
+    "_phan_tich_from_kn": false,
+    "cac_muc_phan_tich": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "ten": "Khang_nghi_GDT",
+      "loai": "khang_nghi",
+      "mo_ta": "Kháng nghị Giám đốc thẩm đối với Bản án phúc thẩm số 45/2025/DS-PT và Bản án sơ thẩm số 79/2024/DS-ST",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Về nghĩa vụ hoàn trả tiền mua căn hộ: Căn cứ Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (BL 29), Công ty Phương Nam xác nhận bà Tuyền đã thanh toán 1.595.400.000 đồng, số tiền còn phải thanh toán là 0 đồng. Việc Công ty Phương Nam cho rằng hợp đồng vô hiệu do bị nhầm lẫn theo Điều 126 Bộ luật Dân sự 2015 và đề nghị chỉ hoàn trả tiền sau khi bán căn hộ cho bên thứ ba theo Điều 12.6 Hợp đồng là không có cơ sở. Do đó, Tòa án hai cấp buộc Công ty Phương Nam hoàn trả 1.595.400.000 đồng tiền gốc là có căn cứ.",
+          "Về khoản tiền phạt vi phạm hợp đồng 855.134.400 đồng: Theo khoản 9.1 Điều 9 Hợp đồng số C1-01-02/2020/HĐMBCH-PN (BL 44), Công ty Phương Nam chỉ phải chịu phạt 0,05%/ngày trên tổng số tiền đã thanh toán khi chậm bàn giao căn hộ quá 06 tháng (sau tháng 6/2021) và với điều kiện bà Tuyền đã thực hiện đúng, đầy đủ nghĩa vụ thanh toán theo hợp đồng. Tuy nhiên, tại phiên tòa sơ thẩm ngày 06/6/2024 (BL 140), chính đại diện theo ủy quyền của bà Tuyền là ông Nguyễn Thanh Hoài thừa nhận nguyên đơn không nhớ ngày thanh toán lần cuối và không còn giữ biên bản giao nhận tiền nào. Chứng cứ duy nhất trong hồ sơ là Biên bản đối chiếu công nợ ngày 07/9/2022 (BL 29) chỉ xác nhận số tiền đã thanh toán tính đến ngày 31/7/2022. Tòa án hai cấp không thu thập sao kê tài khoản ngân hàng BIDV (số 72910000927979 ghi trong hợp đồng) hoặc chứng từ nộp tiền để xác định tính đến ngày 01/7/2021 bà Tuyền đã nộp đủ 1.595.400.000 đồng hay chưa nhưng vẫn tính phạt 0,05%/ngày trên toàn bộ 1.595.400.000 đồng từ ngày 01/7/2021 đến ngày 06/6/2024 (1.072 ngày) là chưa đủ căn cứ vững chắc.",
+          "Ngoài ra, căn hộ C1-01-02 thuộc loại nhà ở xã hội nhưng Tòa án hai cấp chưa thu thập Thông báo số 162/2022/CV-PN ngày 08/11/2022 và tài liệu về điều kiện mua nhà ở xã hội của bà Tuyền, điều kiện bán nhà ở hình thành trong tương lai của chủ đầu tư theo Luật Nhà ở 2014 và Luật Kinh doanh bất động sản 2014 để xác định hợp đồng có vô hiệu hay không; đồng thời việc vừa tuyên hủy bỏ hợp đồng (Điều 427 Bộ luật Dân sự 2015) vừa áp dụng điều khoản phạt chậm bàn giao kéo dài 1.072 ngày (53,6% số tiền gốc) và việc Bản án phúc thẩm tuyên giữ nguyên Bản án sơ thẩm nhưng phần quyết định lại tuyên thêm 300.000 đồng án phí sơ thẩm không có giá ngạch là chưa thống nhất, cần giải quyết lại để bảo đảm đúng pháp luật."
+        ],
+        "de_xuat_chot": "Đề nghị Chánh án Tòa án nhân dân tối cao kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của TAND tỉnh Bến Tre theo hướng đề nghị Hội đồng Thẩm phán TANDTC xét xử giám đốc thẩm hủy Bản án dân sự phúc thẩm số 45/2025/DS-PT và hủy một phần Bản án dân sự sơ thẩm số 79/2024/DS-ST ngày 06/6/2024 của TAND thành phố Bến Tre về phần phạt vi phạm hợp đồng (855.134.400 đồng), hiệu lực hợp đồng và án phí; giao hồ sơ vụ án cho TAND khu vực có thẩm quyền thuộc tỉnh Vĩnh Long giải quyết sơ thẩm lại theo đúng quy định pháp luật."
+      },
+      "xet_thay": [
+        "[1]. Theo Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (BL 29), hai bên xác nhận tính đến ngày 31/7/2022 bà Đặng Thanh Tuyền đã thanh toán số tiền 1.595.400.000 đồng và số tiền còn phải thanh toán là 0 đồng. Việc Tòa án hai cấp không chấp nhận yêu cầu tuyên hợp đồng vô hiệu do nhầm lẫn của Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam và buộc hoàn trả số tiền gốc 1.595.400.000 đồng là có cơ sở.",
+        "[2]. Tuy nhiên, đối với khoản tiền phạt vi phạm hợp đồng 855.134.400 đồng: Khoản 9.1 Điều 9 Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN ngày 02/8/2020 quy định bên bán chỉ chịu phạt 0,05%/ngày khi chậm bàn giao quá 06 tháng (sau tháng 6/2021) với điều kiện bên mua đã thực hiện đúng và đầy đủ nghĩa vụ theo hợp đồng. Tại phiên tòa sơ thẩm ngày 06/6/2024, đại diện nguyên đơn thừa nhận không nhớ lần cuối thanh toán tiền là ngày nào và không còn giữ biên bản giao nhận tiền nào; trong khi Biên bản đối chiếu công nợ ngày 07/9/2022 chỉ ghi nhận số tiền đã thanh toán tính đến ngày 31/7/2022. Tòa án hai cấp chưa thu thập chứng từ nộp tiền hoặc sao kê tài khoản ngân hàng BIDV để làm rõ tại mốc ngày 01/7/2021 bà Tuyền đã thanh toán đủ 1.595.400.000 đồng hay chưa nhưng đã buộc bị đơn chịu phạt trên toàn bộ số tiền này từ ngày 01/7/2021 đến ngày 06/6/2024 (1.072 ngày) là chưa đủ căn cứ vững chắc.",
+        "[3]. Mặt khác, căn hộ C1-01-02 là nhà ở xã hội nhưng Tòa án hai cấp chưa thu thập Thông báo số 162/2022/CV-PN ngày 08/11/2022 và tài liệu kiểm tra điều kiện mua nhà ở xã hội, điều kiện mở bán nhà ở hình thành trong tương lai theo Luật Nhà ở 2014 và Luật Kinh doanh bất động sản 2014; việc vừa tuyên hủy bỏ hợp đồng vừa duy trì phạt chậm bàn giao kéo dài 1.072 ngày đến ngày xét xử sơ thẩm và việc Bản án phúc thẩm tuyên giữ nguyên Bản án sơ thẩm nhưng phần quyết định lại bổ sung 300.000 đồng án phí sơ thẩm không có giá ngạch mà không phân tích trong phần nhận định là có sai sót nghiêm trọng trong việc đánh giá chứng cứ và áp dụng pháp luật."
+      ],
+      "quyet_dinh": [
+        "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre về việc \"Tranh chấp hợp đồng mua bán tài sản\" giữa nguyên đơn bà Đặng Thanh Tuyền với bị đơn Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm hủy Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre và hủy Bản án dân sự sơ thẩm số 79/2024/DS-ST ngày 06/6/2024 của Tòa án nhân dân thành phố Bến Tre, tỉnh Bến Tre; giao hồ sơ vụ án cho Tòa án nhân dân khu vực có thẩm quyền thuộc tỉnh Vĩnh Long xét xử lại theo thủ tục sơ thẩm đúng quy định của pháp luật.",
+        "3. Tạm đình chỉ thi hành Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre cho đến khi có quyết định giám đốc thẩm (nếu bản án chưa thi hành xong)."
+      ],
+      "ky_duyet": {
+        "chuc_vu": "CHÁNH ÁN",
+        "ho_ten_nguoi_ky": "[CẦN ĐIỀN TÊN CHÁNH ÁN]"
+      }
+    },
+    {
+      "ma": "2",
+      "ten": "Tra_loi_don_Khong_KN",
+      "loai": "tra_loi_don",
+      "che_do_rut_gon": true,
+      "mo_ta": "Trả lời đơn (Không kháng nghị giám đốc thẩm đối với Bản án phúc thẩm số 45/2025/DS-PT)",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Ngày 02/8/2020, Công ty Phương Nam và bà Đặng Thanh Tuyền ký Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN đối với căn hộ nhà ở xã hội C1-01-02 với giá 1.625.400.000 đồng, thời hạn bàn giao dự kiến là tháng 12/2020 (chậm tối đa đến tháng 6/2021). Theo Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (BL 29) do chính Công ty Phương Nam lập và ký đóng dấu, tính đến ngày 31/7/2022 bà Tuyền đã thanh toán 1.595.400.000 đồng (chiết khấu 30.600.000 đồng), số tiền còn lại phải thanh toán là 0 đồng.",
+          "Việc Công ty Phương Nam đề nghị tuyên hợp đồng vô hiệu do bị nhầm lẫn theo Điều 126 Bộ luật Dân sự 2015 là không có căn cứ, bởi chính Công ty Phương Nam là chủ đầu tư trực tiếp soạn thảo hợp đồng ghi rõ đối tượng là nhà ở xã hội, tự thu gần toàn bộ giá trị hợp đồng trước khi bàn giao nhà và đến năm 2022 mới đề nghị Sở Xây dựng, Bộ Xây dựng cho dành 20% diện tích sàn nhà ở xã hội để bán theo giá thương mại nhưng không được chấp thuận (Công văn số 1244/SXD-QLN&TTBĐS ngày 25/5/2022, Công văn số 161/QLN ngày 30/8/2022, BL 49–56). Lý do viện dẫn Nghị định 49/2021/NĐ-CP là sự kiện bất khả kháng cũng không phù hợp thỏa thuận tại khoản 11.3 Điều 11 Hợp đồng do bị đơn không thông báo trong thời hạn 07 ngày và không có chứng cứ chứng minh.",
+          "Đối với khoản tiền phạt vi phạm 855.134.400 đồng: Mặc dù Biên bản đối chiếu công nợ ngày 07/9/2022 ghi nhận số liệu đến ngày 31/7/2022, nhưng trong suốt quá trình giải quyết vụ án tại cấp sơ thẩm, Công ty Phương Nam được triệu tập hợp lệ nhiều lần vẫn cố tình vắng mặt, không giao nộp chứng từ kế toán hay sao kê ngân hàng chứng minh bà Tuyền nộp tiền chậm sau ngày 01/7/2021; tại giai đoạn phúc thẩm và giám đốc thẩm cũng không xuất trình được tài liệu mới. Viện kiểm sát nhân dân tối cao đã ban hành Thông báo số 727/TB-VKS-DS ngày 13/01/2026 không kháng nghị giám đốc thẩm. Tuy nhiên, cần lưu ý rút kinh nghiệm đối với Tòa án hai cấp về việc chưa thu thập đầy đủ sao kê chuyển tiền trước ngày 01/7/2021 và việc Bản án phúc thẩm tuyên giữ nguyên Bản án sơ thẩm nhưng phần quyết định lại bổ sung 300.000 đồng án phí sơ thẩm không có giá ngạch."
+        ],
+        "de_xuat_chot": "Không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre; ban hành Thông báo giải quyết đơn trả lời Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam."
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn của Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre về vụ án \"Tranh chấp hợp đồng mua bán tài sản\" giữa nguyên đơn bà Đặng Thanh Tuyền với bị đơn Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam.",
+        "Sau khi nghiên cứu đơn đề nghị và các tài liệu có trong hồ sơ vụ án, Tòa án nhân dân tối cao nhận thấy: Ngày 02/8/2020, Công ty Phương Nam và bà Tuyền ký Hợp đồng mua bán căn hộ chung cư hình thành trong tương lai số C1-01-02/2020/HĐMBCH-PN với thời hạn bàn giao dự kiến vào tháng 12/2020 (chậm nhất đến tháng 6/2021). Theo Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 do Công ty Phương Nam lập và xác nhận, bà Tuyền đã thanh toán đủ 1.595.400.000 đồng (chiết khấu 30.600.000 đồng, còn lại 0 đồng) nhưng đến thời điểm khởi kiện Công ty Phương Nam vẫn không bàn giao căn hộ theo cam kết.",
+        "Quá trình giải quyết vụ án, Công ty Phương Nam là chủ đầu tư tự soạn thảo hợp đồng, thu tiền của khách hàng nhưng không xuất trình được tài liệu, chứng cứ chứng minh hợp đồng bị vô hiệu do nhầm lẫn theo Điều 126 Bộ luật Dân sự năm 2015 hoặc thuộc trường hợp bất khả kháng theo khoản 11.3 Điều 11 Hợp đồng; đồng thời vắng mặt trong suốt quá trình xét xử sơ thẩm và không cung cấp được chứng cứ chứng minh bà Tuyền chậm thực hiện nghĩa vụ thanh toán trước ngày 01/7/2021. Do đó, Tòa án cấp sơ thẩm và Tòa án cấp phúc thẩm tuyên hủy hợp đồng, buộc Công ty Phương Nam hoàn trả 1.595.400.000 đồng tiền gốc và 855.134.400 đồng tiền phạt vi phạm theo khoản 9.1 Điều 9 Hợp đồng là có căn cứ, phù hợp với kết quả xem xét của Viện kiểm sát nhân dân tối cao tại Thông báo số 727/TB-VKS-DS ngày 13/01/2026.",
+        "Vì vậy, không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre. Tòa án nhân dân tối cao thông báo để Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam được biết."
+      ]
+    },
+    {
+      "ma": "3",
+      "ten": "Trung_gian_Bo_sung_TL",
+      "loai": "trung_gian",
+      "kem_to_trinh": true,
+      "mo_ta": "Văn bản trung gian yêu cầu bổ sung tài liệu, chứng cứ (sao kê thanh toán trước 01/7/2021, TB 162/2022 và văn bản ngày 15/01/2025)",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Tài liệu trích lục hiện có trong hồ sơ cho thấy Biên bản đối chiếu và xác nhận công nợ ngày 07/9/2022 (BL 29) chỉ ghi nhận số tiền bà Tuyền đã thanh toán là 1.595.400.000 đồng tính đến ngày 31/7/2022, trong khi chính đại diện nguyên đơn tại phiên tòa sơ thẩm thừa nhận không nhớ ngày nộp đủ tiền và không giữ biên bản giao nhận (BL 140). Ngoài ra, Thông báo số 162/2022/CV-PN ngày 08/11/2022 và Văn bản trình bày ý kiến ngày 15/01/2025 của Công ty Phương Nam chưa có trong tập tài liệu scan.",
+          "Để có căn cứ xác định chính xác bà Tuyền đã hoàn thành nghĩa vụ thanh toán trước mốc 01/7/2021 hay chưa (làm cơ sở đánh giá khoản phạt vi phạm 855.134.400 đồng), cần yêu cầu Công ty Phương Nam cung cấp bổ sung chứng từ nộp tiền/sao kê tài khoản BIDV số 72910000927979 và các tài liệu còn thiếu trước khi quyết định kháng nghị hoặc trả lời đơn."
+        ],
+        "de_xuat_chot": "Ban hành Thông báo yêu cầu Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam cung cấp bổ sung tài liệu, chứng cứ (sao kê/phiếu thu thanh toán của bà Đặng Thanh Tuyền, Thông báo số 162/2022/CV-PN ngày 08/11/2022 và Văn bản ngày 15/01/2025) trước khi xem xét giải quyết đơn đề nghị giám đốc thẩm."
+      },
+      "van_ban_trung_gian": {
+        "loai_van_ban": "yeu_cau_bo_sung",
+        "tieu_de": "THÔNG BÁO",
+        "trich_yeu": "Về việc yêu cầu bổ sung tài liệu, chứng cứ kèm theo đơn đề nghị giám đốc thẩm",
+        "kinh_gui": "Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam (Địa chỉ: Số 1D đường Tân Hòa 2, phường Hiệp Phú, thành phố Thủ Đức, Thành phố Hồ Chí Minh)",
+        "noi_dung": [
+          "Tòa án nhân dân tối cao đang xem xét đơn của Công ty Cổ phần Khai thác Xây dựng Vận tải Phương Nam đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của Tòa án nhân dân tỉnh Bến Tre về vụ án \"Tranh chấp hợp đồng mua bán tài sản\" giữa nguyên đơn bà Đặng Thanh Tuyền với bị đơn là Quý Công ty.",
+          "Để có cơ sở xem xét, giải quyết đơn theo đúng quy định của Bộ luật Tố tụng dân sự năm 2015, Tòa án nhân dân tối cao yêu cầu Quý Công ty cung cấp bổ sung trong thời hạn 15 ngày kể từ ngày nhận được Thông báo này các tài liệu, chứng cứ sau:",
+          "1. Toàn bộ sao kê tài khoản ngân hàng (tài khoản số 72910000927979 tại Ngân hàng BIDV chi nhánh Bến Tre), phiếu thu hoặc ủy nhiệm chi thể hiện chi tiết ngày tháng và số tiền từng đợt thanh toán của bà Đặng Thanh Tuyền theo Hợp đồng số C1-01-02/2020/HĐMBCH-PN ngày 02/8/2020 (đặc biệt là các khoản nộp trước và sau ngày 01/7/2021).",
+          "2. Bản sao Thông báo số 162/2022/CV-PN ngày 08/11/2022 và Văn bản trình bày ý kiến ngày 15/01/2025 của Công ty gửi Tòa án nhân dân tỉnh Bến Tre, cùng tài liệu về việc kiểm tra điều kiện mua nhà ở xã hội đối với căn hộ C1-01-02.",
+          "3. Thông tin, tài liệu (nếu có) về kết quả thi hành án dân sự đối với Bản án dân sự phúc thẩm số 45/2025/DS-PT ngày 16/01/2025."
+        ]
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_phap_ly": [
+      "- **Luật nội dung đã khóa:** Bộ luật Dân sự năm 2015 (Điều 123, 126, 131, 357, 418, 423, 424, 427, 468); Luật Nhà ở năm 2014 (Điều 49, 51, 58, 62, 63); Luật Kinh doanh bất động sản năm 2014 (Điều 54, 55, 56, 57); Nghị định 100/2015/NĐ-CP và Nghị định 49/2021/NĐ-CP.",
+      "- **Luật tố tụng đã khóa:** Bộ luật Tố tụng dân sự năm 2015 (sửa đổi, bổ sung năm 2025); Nghị quyết 01/2025/NQ-HĐTP (tự động kích hoạt cho giai đoạn GĐT sau 01/7/2025); Nghị quyết 326/2016/UBTVQH14; Nghị quyết 01/2019/NQ-HĐTP."
+    ],
+    "buoc_2_thu_ly": [
+      "- **Thẩm quyền:** Bản án phúc thẩm số 45/2025/DS-PT ngày 16/01/2025 của TAND tỉnh Bến Tre thuộc thẩm quyền xem xét theo thủ tục giám đốc thẩm của Tòa án nhân dân tối cao.",
+      "- **Thời hiệu:** Còn thời hiệu giám đốc thẩm 03 năm (tính từ 16/01/2025 đến 16/01/2028 theo khoản 1 Điều 334 BLTTDS 2015).",
+      "- **Tiền sử giải quyết:** VKSND tối cao đã ban hành Thông báo số 727/TB-VKS-DS ngày 13/01/2026 không kháng nghị GĐT."
+    ],
+    "buoc_2_tinh_trang_tha": [
+      "Chưa rõ tình trạng thi hành án dân sự (TB 727/TB-VKS-DS có nơi nhận gửi Phòng THADS khu vực 5 Vĩnh Long)."
+    ],
+    "buoc_3_timeline": {
+      "headers": [
+        "Mốc thời gian",
+        "Sự kiện pháp lý / Tố tụng",
+        "Bút lục"
+      ],
+      "rows": [
+        [
+          "31/5/2020",
+          "Bà Tuyền ký Phiếu đăng ký đặt mua căn hộ C1-01-02 (NƠXH, 86 m2), đặt cọc 50.000.000 đồng",
+          "BL 32–33"
+        ],
+        [
+          "02/8/2020",
+          "Ký HĐ mua bán căn hộ C1-01-02/2020/HĐMBCH-PN, giá gồm VAT 1.625.400.000 đồng, dự kiến bàn giao 12/2020",
+          "BL 21–28"
+        ],
+        [
+          "25/5/2022–08/9/2022",
+          "Sở Xây dựng và Cục QLN&TTBĐS Bộ Xây dựng không chấp thuận cho Công ty Phương Nam dành 20% sàn NƠXH bán thương mại",
+          "BL 49–56"
+        ],
+        [
+          "07/9/2022",
+          "Lập BB đối chiếu công nợ tính đến 31/7/2022: đã thanh toán 1.595.400.000 đồng, chiết khấu 30.600.000 đồng, còn lại 0 đồng",
+          "BL 29"
+        ],
+        [
+          "08/11/2022",
+          "Công ty Phương Nam ra Thông báo 162/2022/CV-PN xác định bà Tuyền không đủ điều kiện mua căn hộ",
+          "Nêu tại đơn & BA"
+        ],
+        [
+          "02/9/2023",
+          "Bà Tuyền khởi kiện đòi 1.595.400.000 đồng gốc và phạt vi phạm từ 01/01/2021 đến 01/9/2023",
+          "BL 12–13"
+        ],
+        [
+          "06/6/2024",
+          "BA ST số 79/2024/DS-ST (TAND TP Bến Tre) tuyên hủy HĐ, buộc trả 2.450.534.400 đồng và 81.010.700 đồng án phí",
+          "BL 151–153"
+        ],
+        [
+          "16/01/2025",
+          "BA PT số 45/2025/DS-PT (TAND tỉnh Bến Tre) bác kháng cáo, giữ nguyên BA ST (tuyên thêm 300.000 đồng án phí không giá ngạch)",
+          "BL 190–194"
+        ],
+        [
+          "13/01/2026",
+          "VKSNDTC ra Thông báo số 727/TB-VKS-DS không kháng nghị giám đốc thẩm",
+          "Trang 1"
+        ]
+      ]
+    },
+    "buoc_3_van_de_cot_loi": {
+      "headers": [
+        "Nhóm yêu cầu",
+        "Phương diện cốt lõi",
+        "Nội dung cần kiểm tra"
+      ],
+      "rows": [
+        [
+          "Yêu cầu khởi kiện (NĐ)",
+          "Tố tụng & Chứng cứ",
+          "Bổ sung yêu cầu hủy HĐ tại phiên tòa ST (Đ244 BLTTDS); chứng cứ chứng minh thời điểm nộp đủ tiền trước 01/7/2021 (BL 29, 140)"
+        ],
+        [
+          "Yêu cầu khởi kiện (NĐ)",
+          "Nội dung & Số học",
+          "Hiệu lực HĐ mua bán NƠXH; áp dụng đồng thời hủy HĐ (Đ427) và phạt 0,05%/ngày x 1.072 ngày; án phí ST"
+        ],
+        [
+          "Yêu cầu phản tố (BĐ)",
+          "Không có",
+          "Bị đơn chỉ kháng cáo xin tuyên HĐ vô hiệu do nhầm lẫn và không tính phạt vi phạm"
+        ],
+        [
+          "Yêu cầu độc lập (NLQ)",
+          "Không có",
+          "Không có người liên quan tham gia tố tụng"
+        ]
+      ]
+    },
+    "buoc_4_danh_gia_toan_dien": {
+      "to_tung": "TAND TP Bến Tre thụ lý, giải quyết đúng thẩm quyền; xét xử vắng mặt tại ST và PT đúng Đ227, Đ228, Đ296 BLTTDS. Tuy nhiên, việc nguyên đơn bổ sung yêu cầu hủy hợp đồng tại phiên tòa ST khi bị đơn vắng mặt (Đ244 BLTTDS) và việc Quyết định BA PT tuyên giữ nguyên BA ST nhưng lại tự thêm 300.000 đồng án phí ST không giá ngạch (không phân tích ở phần Nhận định) là thiếu chặt chẽ.",
+      "chung_cu": "Lỗ hổng lớn: Đại diện nguyên đơn thừa nhận không nhớ ngày nộp đủ tiền và không còn giữ biên bản giao nhận tiền nào (BL 140). BB đối chiếu công nợ ngày 07/9/2022 (BL 29) chỉ xác nhận số tiền đã nộp tính đến ngày 31/7/2022. Tòa án hai cấp chưa thu thập sao kê tài khoản BIDV để xác định đến ngày 01/7/2021 bà Tuyền đã nộp đủ 1.595.400.000 đồng hay chưa; chưa thu thập TB 162/2022/CV-PN và hồ sơ điều kiện mua NƠXH.",
+      "noi_dung": "Yêu cầu hoàn trả tiền gốc 1.595.400.000 đồng là có cơ sở (lý do nhầm lẫn và bất khả kháng của bị đơn không có căn cứ). Tuy nhiên, việc vừa hủy bỏ hợp đồng (Đ427 BLDS) vừa duy trì phạt chậm bàn giao 0,05%/ngày (18,25%/năm) kéo dài 1.072 ngày đến ngày xét xử ST (855.134.400 đồng = 53,6% tiền gốc) khi chưa chứng minh được mốc thanh toán trước 01/7/2021 và chưa làm rõ tính hợp pháp của hợp đồng bán NƠXH là chưa vững chắc.",
+      "quyet_dinh_tha": "Phép nhân 1.595.400.000 x 0,05% x 1.072 ngày = 855.134.400 đồng và phép cộng 2.450.534.400 đồng đúng số học; án phí ST 81.010.700 đồng khớp NQ 326/2016 (làm tròn từ 81.010.688 đồng). Tuy nhiên, mâu thuẫn về 300.000 đồng án phí không giá ngạch tại Quyết định BA PT."
+    },
+    "buoc_4_kiem_tra_so_hoc": {
+      "headers": [
+        "Khoản mục",
+        "Bản án ST/PT",
+        "Kiểm tra số học chuẩn",
+        "Kết luận"
+      ],
+      "rows": [
+        [
+          "Tiền gốc hoàn trả",
+          "1.595.400.000 đồng",
+          "Khớp BB đối chiếu công nợ 07/9/2022 (BL 29)",
+          "Đúng (chú ý 1.625.400.000 - 30.600.000 = 1.594.800.000 nhưng hai bên chốt đã nộp 1.595.400.000)"
+        ],
+        [
+          "Số ngày phạt (01/7/2021–06/6/2024)",
+          "1.072 ngày",
+          "184 + 365 + 365 + 158 = 1.072 ngày (tính cả 2 đầu mút)",
+          "Đúng phép đếm lịch dương"
+        ],
+        [
+          "Tiền phạt vi phạm",
+          "855.134.400 đồng",
+          "1.595.400.000 x 0,05% x 1.072 = 855.134.400 đồng",
+          "Đúng phép nhân; thiếu căn cứ mốc 01/7/2021"
+        ],
+        [
+          "Án phí ST có giá ngạch",
+          "81.010.700 đồng",
+          "72.000.000 + 2% x 450.534.400 = 81.010.688 đồng",
+          "Đúng (làm tròn lên 12 đồng)"
+        ],
+        [
+          "Án phí ST không giá ngạch",
+          "ST: không; PT: 300.000 đồng",
+          "BA PT tuyên thêm dù tuyên giữ nguyên BA ST",
+          "Mâu thuẫn Nhận định và Quyết định BA PT"
+        ]
+      ]
+    },
+    "buoc_4_ma_tran": {
+      "headers": [
+        "Mã & Nội dung đơn",
+        "Phán quyết ST/PT",
+        "Chứng cứ (BL)",
+        "Điều luật",
+        "Nhận xét"
+      ],
+      "rows": [
+        [
+          "Y1: Tuyên HĐ vô hiệu do nhầm lẫn",
+          "Bác; tuyên hủy HĐ, trả gốc 1.595.400.000 đ",
+          "HĐ 02/8/2020 (BL 21–28); BB công nợ (BL 29); CV SXD/BXD (BL 49–56)",
+          "Đ126, 123, 423, 427 BLDS; Đ55, 57 Luật KDBĐS 2014",
+          "Lý do nhầm lẫn không có căn cứ; tiền gốc vẫn phải trả đủ"
+        ],
+        [
+          "Y2: Bác phạt vi phạm 855.134.400 đ",
+          "Bác kháng cáo; giữ nguyên phạt 855.134.400 đ",
+          "Lời khai ông Hoài (BL 140); BB công nợ (BL 29); Đ9.1, 11, 12.6 HĐ",
+          "Đ418, 427 BLDS 2015",
+          "Bất khả kháng & Đ12.6 không có cơ sở; nhưng thiếu chứng cứ nộp đủ trước 01/7/2021"
+        ]
+      ]
+    },
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Mức độ",
+        "Kết luận"
+      ],
+      "rows": [
+        [
+          "Hoàn trả gốc 1.595.400.000 đ",
+          "Không có căn cứ kháng nghị",
+          "Giữ nguyên nghĩa vụ hoàn trả gốc"
+        ],
+        [
+          "Phạt vi phạm 855.134.400 đ",
+          "Vi phạm chứng cứ & áp dụng PL / Cần xác minh",
+          "Cơ sở chính để xem xét Kháng nghị GĐT hoặc Yêu cầu bổ sung sao kê"
+        ],
+        [
+          "Bổ sung 300.000 đ án phí tại QĐ PT",
+          "Sai sót kỹ thuật nhỏ",
+          "Nếu không kháng nghị thì nêu rút kinh nghiệm"
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": [
+      "Lập luận phản biện chống Kháng nghị: Chính Công ty Phương Nam ký BB đối chiếu công nợ ngày 07/9/2022 (BL 29), vắng mặt suốt quá trình sơ thẩm và không xuất trình chứng từ chứng minh bà Tuyền nộp tiền sau 01/7/2021; VKSNDTC đã ban hành TB 727/TB-VKS-DS ngày 13/01/2026 không kháng nghị GĐT.",
+      "Bộ lọc 3 câu hỏi Đ326 BLTTDS: Khoản phạt 855.134.400 đ chiếm 35% tổng nghĩa vụ phải trả, ảnh hưởng trực tiếp đến quyền lợi bị đơn nên không phải lỗi kỹ thuật nhỏ; cần cân nhắc giữa 3 phương án độc lập đã trình."
+    ]
+  }
+}
