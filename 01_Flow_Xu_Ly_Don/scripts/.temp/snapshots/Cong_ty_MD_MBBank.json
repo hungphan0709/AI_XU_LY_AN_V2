@@ -1,0 +1,423 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "ho_ten_tham_phan": "Tăng",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tkv": "Trà",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "loai_vu_an": "dân sự",
+    "tieu_de_vu_an": "Tranh chấp yêu cầu tuyên bố hợp đồng dịch vụ bán đấu giá tài sản vô hiệu; hủy kết quả bán đấu giá tài sản; bồi thường thiệt hại ngoài hợp đồng",
+    "quan_he_tranh_chap": "Tranh chấp yêu cầu tuyên bố hợp đồng dịch vụ bán đấu giá tài sản vô hiệu; hủy kết quả bán đấu giá tài sản; bồi thường thiệt hại ngoài hợp đồng",
+    "so_ba_st": "160/2023/DS-ST",
+    "ngay_ba_st": "21/11/2023",
+    "toa_an_st": "Tòa án nhân dân thị xã Trảng Bàng, tỉnh Tây Ninh",
+    "so_ba_pt": "234/2024/DS-PT",
+    "ngay_ba_pt": "27/5/2024",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Tây Ninh",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "da_rut_ho_so": true,
+    "tinh_trang_tha": "Chưa rõ (đương sự đề nghị tạm dừng thi hành án; tài sản chưa bàn giao cho người trúng đấu giá)",
+    "luat_da_khoa": "Nội dung: BLDS 2015, Luật Đất đai 2013, Luật Đấu giá tài sản 2016, Luật Các TCTD 2010 (sđbs 2017), Luật Giá 2012, NQ 42/2017/QH14, TT 01/2020/TT-NHNN, NĐ 45/2014/NĐ-CP (TT 19/VBHN-BTC), TT 78/2014/TT-BTC | Tố tụng: BLTTDS 2015 (sđbs 2025), NQ 326/2016/UBTVQH14, NQ 01/2025/NQ-HĐTP, QC 75",
+    "nam_trinh": "2026",
+    "ngay_trinh": "",
+    "thang_trinh": "",
+    "ngay_ky": "",
+    "thang_ky": "",
+    "nam_ky": "2026",
+    "che_do_rut_gon": false
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D",
+        "nam_sinh": "",
+        "dia_chi": "Tổ 13, ấp Tân Thuận, xã Hưng Thuận, thị xã Trảng Bàng, tỉnh Tây Ninh",
+        "mo_ta": "Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D, địa chỉ: Tổ 13, ấp Tân Thuận, xã Hưng Thuận, thị xã Trảng Bàng, tỉnh Tây Ninh",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo pháp luật",
+            "thong_tin": "Bà Dương Thị Thanh Hà, Chủ tịch Hội đồng quản trị kiêm Tổng Giám đốc",
+            "dia_chi": "",
+            "mo_ta": "Bà Dương Thị Thanh Hà, Chủ tịch Hội đồng quản trị kiêm Tổng Giám đốc"
+          },
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Bà Nguyễn Minh Hòa, sinh năm 1959",
+            "dia_chi": "Số 81/21, đường 12, phường An Khánh, thành phố Thủ Đức, Thành phố Hồ Chí Minh",
+            "mo_ta": "Bà Nguyễn Minh Hòa, sinh năm 1959; địa chỉ: Số 81/21, đường 12, phường An Khánh, thành phố Thủ Đức, Thành phố Hồ Chí Minh"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Ngân hàng Thương mại Cổ phần Quân đội (MB Bank)",
+        "nam_sinh": "",
+        "dia_chi": "Số 18 Lê Văn Lương, phường Trung Hòa, quận Cầu Giấy, thành phố Hà Nội",
+        "mo_ta": "Ngân hàng Thương mại Cổ phần Quân đội (MB Bank), địa chỉ: Số 18 Lê Văn Lương, phường Trung Hòa, quận Cầu Giấy, thành phố Hà Nội",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo pháp luật",
+            "thong_tin": "Ông Lưu Trung Thái, Chủ tịch Hội đồng quản trị",
+            "dia_chi": "",
+            "mo_ta": "Ông Lưu Trung Thái, Chủ tịch Hội đồng quản trị"
+          },
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Nguyễn Văn Tiến, Chuyên viên tố tụng và ông Phạm Quí Mã Lâm, Phó phòng Phòng thu hồi nợ, Công ty TNHH Quản lý nợ và Khai thác tài sản – Ngân hàng TMCP Quân đội",
+            "dia_chi": "",
+            "mo_ta": "Ông Nguyễn Văn Tiến, Chuyên viên tố tụng và ông Phạm Quí Mã Lâm, Phó phòng Phòng thu hồi nợ, Công ty TNHH Quản lý nợ và Khai thác tài sản – Ngân hàng TMCP Quân đội"
+          }
+        ]
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Công ty Trách nhiệm hữu hạn Quản lý nợ và Khai thác tài sản – Ngân hàng Thương mại Cổ phần Quân đội (MBAMC)",
+        "nam_sinh": "",
+        "dia_chi": "Tòa nhà MB, tầng 08, số 03 Liễu Giai, phường Liễu Giai, quận Ba Đình, thành phố Hà Nội",
+        "mo_ta": "Công ty Trách nhiệm hữu hạn Quản lý nợ và Khai thác tài sản – Ngân hàng Thương mại Cổ phần Quân đội (MBAMC), địa chỉ: Tòa nhà MB, tầng 08, số 03 Liễu Giai, phường Liễu Giai, quận Ba Đình, thành phố Hà Nội",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ngân hàng Thương mại Cổ phần Quân đội – Chi nhánh Nam Sài Gòn",
+        "nam_sinh": "",
+        "dia_chi": "Tầng trệt, Tòa nhà M-Building, số 09, đường số 8, khu A, đô thị mới Nam thành phố, phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh",
+        "mo_ta": "Ngân hàng Thương mại Cổ phần Quân đội – Chi nhánh Nam Sài Gòn, địa chỉ: Tầng trệt, Tòa nhà M-Building, số 09, đường số 8, khu A, đô thị mới Nam thành phố, phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Công ty Đấu giá Hợp danh Đông Nam",
+        "nam_sinh": "",
+        "dia_chi": "Số 56 Hiền Vương, phường Phú Thạnh, quận Tân Phú, Thành phố Hồ Chí Minh",
+        "mo_ta": "Công ty Đấu giá Hợp danh Đông Nam, địa chỉ: Số 56 Hiền Vương, phường Phú Thạnh, quận Tân Phú, Thành phố Hồ Chí Minh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats",
+        "nam_sinh": "",
+        "dia_chi": "Số 12, hẻm 8, đường Trương Quyền, khu phố 5, phường 1, thành phố Tây Ninh, tỉnh Tây Ninh",
+        "mo_ta": "Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats, địa chỉ: Số 12, hẻm 8, đường Trương Quyền, khu phố 5, phường 1, thành phố Tây Ninh, tỉnh Tây Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ủy ban nhân dân tỉnh Tây Ninh",
+        "nam_sinh": "",
+        "dia_chi": "Số 136, đường Trần Hưng Đạo, phường 2, thành phố Tây Ninh, tỉnh Tây Ninh",
+        "mo_ta": "Ủy ban nhân dân tỉnh Tây Ninh, địa chỉ: Số 136, đường Trần Hưng Đạo, phường 2, thành phố Tây Ninh, tỉnh Tây Ninh",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D",
+    "dia_chi_nguoi_gui": "Tổ 13, ấp Tân Thuận, xã Hưng Thuận, thị xã Trảng Bàng, tỉnh Tây Ninh"
+  },
+  "muc_1_tom_tat": [
+    "Theo đơn khởi kiện ngày 06/01/2022 và quá trình giải quyết vụ án, nguyên đơn Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D (viết tắt là Công ty M.D) trình bày: Công ty M.D được Ủy ban nhân dân tỉnh Tây Ninh cấp Giấy chứng nhận đầu tư ngày 27/3/2012 và giao 852.932,3 m2 đất tại ấp Tân Thuận, xã Hưng Thuận, thị xã Trảng Bàng theo Quyết định số 1505/QĐ-UBND ngày 31/7/2012, được giảm 70% tiền sử dụng đất theo Nghị định số 61/2010/NĐ-CP và đã nộp 30% theo quy định, được cấp 05 Giấy chứng nhận quyền sử dụng đất ngày 19/11/2013 (số BM 189206, BM 189207, BM 189208, BM 189209, BM 189211). Từ năm 2017 đến năm 2018, Công ty M.D ký 03 Hợp đồng tín dụng vay vốn tại Ngân hàng Thương mại Cổ phần Quân đội – Chi nhánh Nam Sài Gòn (Hợp đồng số 9460.17.281.3269508.TD ngày 29/5/2017 vay 26.500.000.000 đồng; Hợp đồng số 12735.17.281.3269508.TD ngày 12/7/2017 vay 918.400 USD; Hợp đồng số 34605.18.281.3269508.TD ngày 05/12/2018 vay 310.570 USD) và thế chấp toàn bộ quyền sử dụng đất, tài sản gắn liền với đất (Giấy chứng nhận số CĐ 540182 cấp ngày 20/12/2017) cùng máy móc, thiết bị hình thành trong tương lai theo các hợp đồng thế chấp ký ngày 05/6/2017, 12/7/2017, 09/01/2018 và 05/12/2018.",
+    "Do Công ty M.D vi phạm nghĩa vụ trả nợ quá hạn từ ngày 09/8/2019, ngày 26/3/2020 Công ty M.D ký biên bản bàn giao tài sản thế chấp cho Công ty TNHH Quản lý nợ và Khai thác tài sản – Ngân hàng TMCP Quân đội (MBAMC) xử lý thu hồi nợ. Ngày 30/9/2020, Công ty Cổ phần Thẩm định giá và Giám định chất lượng Việt Nam (VIVC) lập Chứng thư thẩm định giá số 0930032020/CT-VIVC xác định tổng giá trị tài sản bảo đảm là 146.735.193.000 đồng. Sau hai lần đấu giá tại Công ty Đấu giá Hợp danh Minh Pháp không thành (giá khởi điểm 146.800.000.000 đồng, sau giảm còn 132.120.000.000 đồng), ngày 29/11/2021 MBAMC ký Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS với Công ty Đấu giá Hợp danh Đông Nam với giá khởi điểm 132.120.000.000 đồng. Ngày 18/12/2021, tại phiên đấu giá chỉ có 01 đơn vị tham gia là Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats đã trúng đấu giá với giá 132.120.000.000 đồng; Công ty Nutri Meats mới thanh toán 57.424.000.000 đồng, còn nợ 74.696.000.000 đồng, hai bên chưa ký hợp đồng mua bán tài sản đấu giá và tài sản chưa bàn giao.",
+    "Công ty M.D khởi kiện cho rằng Ngân hàng TMCP Quân đội và MBAMC lẽ ra phải cơ cấu lại nợ theo Thông tư số 01/2020/TT-NHNN do dịch Covid-19, không được phát mãi tài sản; việc thẩm định giá giảm 70% tiền sử dụng đất, bỏ sót giá trị nhà máy sữa và bán đấu giá chỉ có 01 người tham gia không có văn bản đồng ý của Công ty M.D là trái pháp luật. Tại phiên tòa sơ thẩm, đại diện Công ty M.D rút một phần yêu cầu (không yêu cầu gia hạn nợ gốc, giữ nguyên hợp đồng thế chấp và giao trả lại tài sản), chỉ giữ lại 03 yêu cầu: tuyên Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS ngày 29/11/2021 vô hiệu; hủy kết quả bán đấu giá tài sản ngày 18/12/2021; buộc Ngân hàng TMCP Quân đội, MBAMC, Công ty Đấu giá Hợp danh Đông Nam và UBND tỉnh Tây Ninh bồi thường thiệt hại chênh lệch định giá là 360.676.597.000 đồng (căn cứ Chứng thư thẩm định giá ngày 09/10/2023 của Công ty TNHH Thẩm định giá MHD định giá 492.796.597.000 đồng).",
+    "Bị đơn Ngân hàng TMCP Quân đội không đồng ý với toàn bộ yêu cầu khởi kiện của nguyên đơn, không có yêu cầu phản tố, khẳng định Công ty M.D đã quá hạn trả nợ từ năm 2019 và tự ký biên bản bàn giao tài sản thế chấp ngày 26/3/2020; trình tự thẩm định giá và bán đấu giá (kể cả đấu giá 01 người theo Điều 49 Luật Đấu giá tài sản) đã thực hiện đúng quy định pháp luật và có đại diện Công ty M.D tham gia ký biên bản đấu giá.",
+    "Người có quyền lợi, nghĩa vụ liên quan là Ủy ban nhân dân tỉnh Tây Ninh có yêu cầu khởi kiện độc lập (ngày 28/4/2023 và bổ sung ngày 08/9/2023): trường hợp Tòa án công nhận việc bán đấu giá tài sản là hợp pháp thì buộc Công ty M.D nộp lại 70% tiền sử dụng đất đã được miễn, giảm là 35.745.512.790 đồng và buộc Ngân hàng TMCP Quân đội nộp thuế thu nhập doanh nghiệp từ chuyển nhượng bất động sản là 19.627.840.000 đồng. Công ty Nutri Meats có đơn yêu cầu độc lập ngày 19/10/2023 đề nghị buộc Công ty M.D bàn giao tài sản trúng đấu giá."
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tại Bản án dân sự sơ thẩm số 160/2023/DS-ST ngày 21/11/2023, Tòa án nhân dân thị xã Trảng Bàng, tỉnh Tây Ninh quyết định:",
+    "so_tham_quyet_dinh": [
+      "- Không chấp nhận toàn bộ yêu cầu khởi kiện của Công ty M.D về việc tuyên Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS ngày 29/11/2021 vô hiệu, hủy kết quả bán đấu giá ngày 18/12/2021 và đòi bồi thường 360.676.597.000 đồng; tuyên bố hợp đồng dịch vụ đấu giá và kết quả đấu giá ngày 18/12/2021 có hiệu lực pháp luật.",
+      "- Chấp nhận yêu cầu độc lập của UBND tỉnh Tây Ninh: Buộc Công ty M.D trả lại cho UBND tỉnh Tây Ninh 35.745.512.790 đồng tiền sử dụng đất; buộc Ngân hàng TMCP Quân đội có nghĩa vụ trả lại cho UBND tỉnh Tây Ninh 19.627.840.000 đồng; buộc Công ty Nutri Meats có nghĩa vụ nộp số tiền 55.373.352.790 đồng đang giữ của Công ty M.D và Ngân hàng TMCP Quân đội tại Chi cục Thi hành án dân sự thị xã Trảng Bàng để thực hiện nghĩa vụ đối với UBND tỉnh Tây Ninh.",
+      "- Về chi phí định giá tài sản: Công ty M.D phải chịu 495.000.000 đồng (đã nộp xong). Về án phí sơ thẩm: Công ty M.D phải chịu 612.722.000 đồng (được trừ 302.200.000 đồng tạm ứng, còn phải nộp 310.522.000 đồng); Ngân hàng TMCP Quân đội phải chịu 127.628.000 đồng. Đối với yêu cầu độc lập của Công ty Nutri Meats, phần nhận định cho rằng hai bên chưa ký hợp đồng mua bán tài sản đấu giá nên không đặt ra xem xét giải quyết nhưng không tuyên trong phần quyết định."
+    ],
+    "so_tham_ghi_chu": [],
+    "phuc_tham_tieu_de": "2. Sau khi xét xử sơ thẩm, Công ty M.D và Ngân hàng TMCP Quân đội kháng cáo. Tại Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024, Tòa án nhân dân tỉnh Tây Ninh quyết định:",
+    "phuc_tham_quyet_dinh": [
+      "- Không chấp nhận kháng cáo của Công ty M.D và kháng cáo của Ngân hàng TMCP Quân đội.",
+      "- Giữ nguyên Bản án sơ thẩm về nội dung giải quyết tranh chấp, sửa phần án phí sơ thẩm: Công ty M.D chỉ phải chịu 300.000 đồng án phí không giá ngạch và 468.676.500 đồng án phí có giá ngạch (trừ tạm ứng 302.200.000 đồng, còn phải nộp 166.776.500 đồng); Ngân hàng TMCP Quân đội không phải chịu án phí sơ thẩm.",
+      "- Tuyên buộc Công ty M.D trả lại cho UBND tỉnh Tây Ninh 35.745.512.790 đồng tiền sử dụng đất; buộc Ngân hàng TMCP Quân đội phải thanh toán cho UBND tỉnh Tây Ninh 19.627.840.000 đồng thuế thu nhập do chuyển nhượng bất động sản (kèm nghĩa vụ chịu lãi chậm thi hành án theo khoản 2 Điều 468 BLDS), nhưng bỏ sót phần tuyên buộc Công ty Nutri Meats nộp 55.373.352.790 đồng tại Chi cục Thi hành án dân sự thị xã Trảng Bàng.",
+      "- Công ty M.D phải chịu 495.000.000 đồng chi phí thẩm định giá và 300.000 đồng án phí phúc thẩm; Ngân hàng TMCP Quân đội phải chịu 300.000 đồng án phí phúc thẩm."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Sau khi xét xử phúc thẩm, Công ty M.D có đơn đề nghị xem xét theo thủ tục giám đốc thẩm ngày 19/6/2024 gửi Chánh án TAND cấp cao tại Thành phố Hồ Chí Minh (công văn đến số 4063 ngày 26/6/2024) và đơn ngày 23/6/2025 gửi Chánh án Tòa án nhân dân tối cao."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Trong đơn đề nghị giám đốc thẩm, Công ty M.D đề nghị hủy Bản án phúc thẩm số 234/2024/DS-PT nêu trên và tạm dừng thi hành án với các lý do chính sau:",
+    "cac_ly_do": [
+      "Tòa án cấp phúc thẩm sử dụng Chứng thư thẩm định giá ngày 30/9/2020 của VIVC (146.735.193.000 đồng, sau giảm giá còn 132.120.000.000 đồng) mà không sử dụng Chứng thư thẩm định giá ngày 09/10/2023 của Công ty MHD do Tòa án trưng cầu (492.796.597.000 đồng); cho rằng VIVC tự ý nhân 30% giá đất (trừ 70% ưu đãi) và bỏ sót nhà máy chế biến sữa (15.198.516.789 đồng).",
+      "Việc tổ chức bán đấu giá ngày 18/12/2021 trong thời điểm dịch Covid-19, giảm giá 5% và chỉ có 01 người tham gia nhưng không có văn bản đồng ý của Công ty M.D là vi phạm điểm b khoản 5 Điều 9, Điều 49, Điều 72 Luật Đấu giá tài sản.",
+      "Công ty Nutri Meats chậm thanh toán 75 tỷ đồng còn lại vi phạm Điều 5.2 Hợp đồng dịch vụ đấu giá số 36/2021 và điểm b khoản 2 Điều 48 Luật Đấu giá tài sản nên phải xem như từ chối mua và hủy kết quả đấu giá.",
+      "Buộc Ngân hàng TMCP Quân đội (25%), MBAMC (25%) và Công ty Nutri Meats (50%) liên đới bồi thường thiệt hại 360.676.597.000 đồng theo Điều 70 Luật Đấu giá tài sản và khoản 3 Điều 133 BLDS 2015; phản đối việc tuyên Ngân hàng TMCP Quân đội nộp 19.627.840.000 đồng thuế TNDN thay cho Công ty M.D.",
+      "Phản đối việc buộc Công ty M.D chịu 495.000.000 đồng chi phí định giá tài sản theo khoản 1 Điều 165 BLTTDS 2015."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "ten": "Tra_loi_don",
+      "loai": "tra_loi_don",
+      "metadata": {
+        "ly_do_trinh": "Không kháng nghị giám đốc thẩm, trả lời đơn đề nghị của Công ty M.D (kèm kiến nghị rút kinh nghiệm về thiếu sót trong tuyên án)"
+      },
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Khoản vay của Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D tại Ngân hàng Thương mại Cổ phần Quân đội đã quá hạn trả nợ từ ngày 09/8/2019 (trước thời điểm bùng phát dịch Covid-19) và chính Công ty M.D đã tự nguyện ký biên bản bàn giao tài sản thế chấp cho MBAMC ngày 26/3/2020 để xử lý thu hồi nợ. Vì vậy, việc Ngân hàng TMCP Quân đội và MBAMC tiến hành xử lý tài sản bảo đảm theo thỏa thuận trong các hợp đồng thế chấp, đúng quy định tại các Điều 299, 303 Bộ luật Dân sự năm 2015 và Nghị quyết số 42/2017/QH14 là có căn cứ; Công ty M.D không thuộc trường hợp bắt buộc cơ cấu lại thời hạn trả nợ theo Thông tư số 01/2020/TT-NHNN.",
+          "Về việc thẩm định giá tài sản, trước khi tổ chức đấu giá, MBAMC thuê Công ty Cổ phần Thẩm định giá và Giám định chất lượng Việt Nam lập Chứng thư số 0930032020/CT-VIVC ngày 30/9/2020 (bút lục 931–936) xác định giá trị tài sản là 146.735.193.000 đồng phù hợp với thời điểm xử lý nợ năm 2020. Việc chứng thư hiệu chỉnh 30% đơn giá quyền sử dụng đất là phản ánh đúng thực tế Công ty M.D được Nhà nước giảm 70% tiền sử dụng đất và mới nộp 30%, khi chuyển nhượng phải hoàn trả 70% tiền sử dụng đất vào ngân sách. Chứng thư thẩm định giá ngày 09/10/2023 của Công ty TNHH Thẩm định giá MHD được lập theo yêu cầu của đương sự sau thời điểm bán đấu giá gần hai năm nên Tòa án hai cấp không lấy làm căn cứ hủy kết quả đấu giá năm 2021 là có cơ sở.",
+          "Về trình tự, thủ tục bán đấu giá, sau hai lần thông báo đấu giá tại Công ty Đấu giá Hợp danh Minh Pháp không có người mua và giảm giá theo quy định xuống còn 132.120.000.000 đồng, MBAMC ký Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS ngày 29/11/2021 với Công ty Đấu giá Hợp danh Đông Nam. Tại phiên đấu giá ngày 18/12/2021 chỉ có 01 người đăng ký tham gia là Công ty Nutri Meats, Công ty Đấu giá Đông Nam đã xin ý kiến và được MBAMC (người có tài sản đấu giá theo Điều 5 Luật Đấu giá tài sản) đồng ý bằng văn bản ngày 17/12/2021 là đúng Điều 49 Luật Đấu giá tài sản năm 2016. Mặt khác, tại Biên bản làm việc ngày 08/12/2021, chính bà Dương Thị Thanh Hà – đại diện theo pháp luật của Công ty M.D đã thừa nhận không có chứng cứ chứng minh tiêu cực, thông đồng và bà Hà cũng trực tiếp tham dự, ký tên vào Biên bản đấu giá tài sản ngày 18/12/2021 (bút lục 343–345). Việc Công ty Nutri Meats mới thanh toán 57.424.000.000 đồng và tạm hoãn nộp 74.696.000.000 đồng là do chờ Tòa án giải quyết tranh chấp khởi kiện của chính Công ty M.D và được bên có tài sản chấp thuận, không phải lỗi từ chối mua tài sản.",
+          "Từ các căn cứ trên, Tòa án hai cấp không chấp nhận yêu cầu tuyên hợp đồng dịch vụ đấu giá vô hiệu, không hủy kết quả bán đấu giá ngày 18/12/2021, bác yêu cầu bồi thường thiệt hại 360.676.597.000 đồng và buộc Công ty M.D chịu 495.000.000 đồng chi phí định giá tài sản theo khoản 1 Điều 165 Bộ luật Tố tụng dân sự năm 2015 là có căn cứ, đúng pháp luật.",
+          "Tuy nhiên, qua nghiên cứu hồ sơ cho thấy Tòa án cấp phúc thẩm còn có thiếu sót khi bỏ sót phần quyết định buộc Công ty Nutri Meats nộp số tiền 55.373.352.790 đồng tại Chi cục Thi hành án dân sự thị xã Trảng Bàng (vốn đã tuyên tại Bản án sơ thẩm), tuyên buộc Ngân hàng TMCP Quân đội thanh toán 19.627.840.000 đồng thuế thu nhập doanh nghiệp cho Ủy ban nhân dân tỉnh Tây Ninh kèm lãi suất chậm thi hành án theo Điều 468 Bộ luật Dân sự khi việc chuyển nhượng chưa hoàn tất, bỏ lửng yêu cầu độc lập của Công ty Nutri Meats và buộc Công ty M.D chịu 300.000 đồng án phí phúc thẩm dù có sửa án phí sơ thẩm; cần rút kinh nghiệm chung đối với Tòa án hai cấp."
+        ],
+        "de_xuat_chot": "Không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh; ban hành Thông báo giải quyết đơn trả lời Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D.",
+        "du_thao_y_kien_tham_phan": [
+          "Nhất trí với phân tích và đề xuất của Thẩm tra viên: Toàn bộ các lý do khiếu nại của Công ty M.D về hủy hợp đồng dịch vụ đấu giá, hủy kết quả đấu giá ngày 18/12/2021, đòi bồi thường 360.676.597.000 đồng và chi phí định giá 495.000.000 đồng đều không có căn cứ. Đề nghị Chánh án TANDTC không kháng nghị theo thủ tục giám đốc thẩm và thông báo trả lời đơn cho Công ty M.D; đồng thời lưu ý rút kinh nghiệm đối với Tòa án cấp phúc thẩm về kỹ thuật tuyên án đối với nghĩa vụ nộp tiền của Công ty Nutri Meats và thuế TNDN."
+        ]
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề nghị xem xét theo thủ tục giám đốc thẩm của Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D đối với Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh về vụ án “Tranh chấp yêu cầu tuyên bố hợp đồng dịch vụ bán đấu giá tài sản vô hiệu; hủy kết quả bán đấu giá tài sản; bồi thường thiệt hại ngoài hợp đồng” với bị đơn Ngân hàng Thương mại Cổ phần Quân đội.",
+        "Theo hồ sơ vụ án, Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D ký 03 Hợp đồng tín dụng vay vốn tại Ngân hàng TMCP Quân đội – Chi nhánh Nam Sài Gòn và thế chấp toàn bộ 852.932,3 m2 đất, tài sản gắn liền với đất cùng máy móc thiết bị. Do khoản vay quá hạn từ ngày 09/8/2019, ngày 26/3/2020 Công ty M.D ký biên bản bàn giao tài sản thế chấp cho MBAMC xử lý thu hồi nợ. Sau khi thẩm định giá tại Chứng thư số 0930032020/CT-VIVC ngày 30/9/2020 (146.735.193.000 đồng) và đấu giá không thành, ngày 29/11/2021 MBAMC ký Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS với Công ty Đấu giá Hợp danh Đông Nam (giá khởi điểm 132.120.000.000 đồng). Ngày 18/12/2021, Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats trúng đấu giá với giá 132.120.000.000 đồng.",
+        "Xét thấy: Khoản vay của Công ty M.D quá hạn trước thời điểm dịch Covid-19 và đã tự nguyện bàn giao tài sản xử lý nợ nên không thuộc diện bắt buộc cơ cấu lại nợ theo Thông tư số 01/2020/TT-NHNN. Chứng thư thẩm định giá ngày 30/9/2020 phù hợp thời điểm xử lý tài sản và phản ánh đúng tỷ lệ 30% tiền sử dụng đất Công ty đã nộp; Chứng thư ngày 09/10/2023 của Công ty MHD lập sau khi đấu giá gần hai năm không phải căn cứ hủy kết quả đấu giá năm 2021. Tại phiên đấu giá ngày 18/12/2021, việc bán đấu giá chỉ có 01 người tham gia đã được MBAMC đồng ý bằng văn bản ngày 17/12/2021 theo Điều 49 Luật Đấu giá tài sản; đại diện theo pháp luật của Công ty M.D đã thừa nhận không có chứng cứ tiêu cực ngày 08/12/2021 và trực tiếp ký Biên bản đấu giá ngày 18/12/2021. Việc Công ty Nutri Meats tạm hoãn nộp số tiền còn lại do chờ giải quyết tranh chấp và được bên có tài sản đồng ý không phải căn cứ hủy kết quả đấu giá. Do yêu cầu khởi kiện không được chấp nhận nên Tòa án hai cấp bác yêu cầu bồi thường 360.676.597.000 đồng và buộc Công ty M.D chịu 495.000.000 đồng chi phí định giá theo khoản 1 Điều 165 Bộ luật Tố tụng dân sự năm 2015 là có căn cứ.",
+        "Vì vậy, không có căn cứ kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh. Tòa án nhân dân tối cao thông báo để Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D biết."
+      ]
+    },
+    {
+      "ma": "2",
+      "ten": "Khang_nghi_GDT",
+      "loai": "khang_nghi",
+      "metadata": {
+        "ly_do_trinh": "Kháng nghị giám đốc thẩm một phần Bản án phúc thẩm và sơ thẩm (về phần giải quyết yêu cầu độc lập của UBND tỉnh Tây Ninh và Công ty Nutri Meats)"
+      },
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Về yêu cầu khởi kiện của Công ty Cổ phần Giống và Thực phẩm sữa Trang trại M.D đòi hủy Hợp đồng dịch vụ đấu giá tài sản số 36/2021/HĐDV-ĐGTS ngày 29/11/2021, hủy kết quả bán đấu giá tài sản ngày 18/12/2021, đòi bồi thường 360.676.597.000 đồng và phản đối chịu 495.000.000 đồng chi phí định giá: Các yêu cầu này của nguyên đơn không có căn cứ vì nợ quá hạn từ ngày 09/8/2019, Công ty M.D đã tự bàn giao tài sản ngày 26/3/2020, chứng thư thẩm định giá ngày 30/9/2020 (bút lục 931–936) phù hợp thời điểm đấu giá, thủ tục đấu giá 01 người ngày 18/12/2021 được MBAMC đồng ý theo Điều 49 Luật Đấu giá tài sản và có chữ ký của đại diện theo pháp luật Công ty M.D (bút lục 343–345).",
+          "2) Tuy nhiên, đối với phần giải quyết yêu cầu độc lập của Ủy ban nhân dân tỉnh Tây Ninh và Công ty Nutri Meats, Tòa án hai cấp có vi phạm nghiêm trọng trong việc áp dụng pháp luật và thủ tục tố tụng ảnh hưởng trực tiếp đến quyền lợi đương sự và khả năng thi hành án: Thứ nhất, theo khoản 4 Điều 17 Thông tư số 78/2014/TT-BTC và Điều 12 Nghị quyết số 42/2017/QH14, thuế thu nhập doanh nghiệp từ chuyển nhượng bất động sản thế chấp phát sinh khi hoàn thành việc chuyển nhượng, bàn giao tài sản và được trích nộp vào ngân sách nhà nước thông qua cơ quan thuế từ tiền bán đấu giá thu được. Hiện Công ty Nutri Meats mới nộp 57.424.000.000 đồng, còn giữ lại 74.696.000.000 đồng và chưa ký hợp đồng mua bán tài sản đấu giá, nhưng Tòa án cấp phúc thẩm lại tuyên buộc Ngân hàng TMCP Quân đội thanh toán ngay 19.627.840.000 đồng cho Ủy ban nhân dân tỉnh Tây Ninh kèm nghĩa vụ chịu lãi chậm thi hành án theo khoản 2 Điều 468 Bộ luật Dân sự là không đúng bản chất pháp luật thuế.",
+          "3) Thứ hai, Bản án sơ thẩm đã tuyên buộc Công ty Nutri Meats có nghĩa vụ nộp số tiền 55.373.352.790 đồng (tổng của 35.745.512.790 đồng tiền sử dụng đất và 19.627.840.000 đồng thuế TNDN) đang giữ tại Chi cục Thi hành án dân sự thị xã Trảng Bàng để thực hiện nghĩa vụ cho Ủy ban nhân dân tỉnh Tây Ninh; nhưng Bản án phúc thẩm giữ nguyên nội dung giải quyết tranh chấp lại bỏ sót toàn bộ đoạn quyết định này đối với Công ty Nutri Meats, đồng thời vẫn buộc Công ty M.D trả 35.745.512.790 đồng và Ngân hàng TMCP Quân đội thanh toán 19.627.840.000 đồng kèm lãi suất chậm thi hành án, dẫn đến bế tắc nguồn tiền thi hành án. Ngoài ra, Tòa án hai cấp cũng chưa tuyên xử lý dứt điểm yêu cầu độc lập ngày 19/10/2023 của Công ty Nutri Meats về việc giao tài sản trúng đấu giá theo Điều 266 Bộ luật Tố tụng dân sự."
+        ],
+        "de_xuat_chot": "Kháng nghị theo thủ tục giám đốc thẩm theo hướng hủy một phần Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh và một phần Bản án dân sự sơ thẩm số 160/2023/DS-ST ngày 21/11/2023 của Tòa án nhân dân thị xã Trảng Bàng về phần giải quyết yêu cầu độc lập của Ủy ban nhân dân tỉnh Tây Ninh và Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats; giao hồ sơ vụ án cho Tòa án nhân dân khu vực có thẩm quyền tại tỉnh Tây Ninh xét xử sơ thẩm lại phần này theo đúng quy định pháp luật.",
+        "quyet_dinh_khang_nghi": [
+          "1. Kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh và Bản án dân sự sơ thẩm số 160/2023/DS-ST ngày 21/11/2023 của Tòa án nhân dân thị xã Trảng Bàng, tỉnh Tây Ninh về phần giải quyết yêu cầu độc lập của Ủy ban nhân dân tỉnh Tây Ninh và Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats.",
+          "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm, hủy một phần Bản án dân sự phúc thẩm số 234/2024/DS-PT và một phần Bản án dân sự sơ thẩm số 160/2023/DS-ST nêu trên về phần giải quyết yêu cầu độc lập của Ủy ban nhân dân tỉnh Tây Ninh và Công ty Cổ phần Chăn nuôi chế biến thực phẩm Nutri Meats; giao hồ sơ vụ án cho Tòa án nhân dân có thẩm quyền xét xử sơ thẩm lại phần bị hủy theo đúng quy định của pháp luật.",
+          "3. Tạm đình chỉ thi hành Bản án dân sự phúc thẩm số 234/2024/DS-PT ngày 27/5/2024 của Tòa án nhân dân tỉnh Tây Ninh đối với các nghĩa vụ tài chính tại Mục 3.3 và 3.4 phần Quyết định cho đến khi có quyết định giám đốc thẩm."
+        ],
+        "du_thao_y_kien_tham_phan": [
+          "Nhất trí phương án dự phòng Kháng nghị giám đốc thẩm một phần: giữ nguyên phần giải quyết công nhận tính hợp pháp của hợp đồng dịch vụ đấu giá và kết quả đấu giá ngày 18/12/2021; chỉ kháng nghị hủy phần giải quyết yêu cầu độc lập của UBND tỉnh Tây Ninh và Công ty Nutri Meats để bảo đảm áp dụng đúng quy định về thuế TNDN, hoàn trả tiền sử dụng đất từ nguồn tiền đấu giá còn lại và khả năng thi hành án."
+        ]
+      },
+      "ky_duyet": {
+        "chuc_danh": "CHÁNH ÁN",
+        "ho_ten_nguoi_ky": "Chánh án Tòa án nhân dân tối cao"
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_phap_ly": [
+      "- **Luật nội dung khóa:** BLDS 2015 (Đ299, 303, 320, 323, 584–589); Luật Đất đai 2013 (Đ174); Luật Đấu giá tài sản 2016 (Đ9, 47, 48, 49, 70, 72); Luật Các TCTD 2010 (sđbs 2017); Luật Giá 2012; Nghị quyết 42/2017/QH14 (Đ4, 7, 12); Thông tư 01/2020/TT-NHNN; Nghị định 45/2014/NĐ-CP (Thông tư 19/VBHN-BTC); Thông tư 78/2014/TT-BTC (Đ16, 17).",
+      "- **Luật tố tụng & Chuyển tiếp 01/7/2025:** BLTTDS 2015 (sửa đổi, bổ sung năm 2025); Nghị quyết 326/2016/UBTVQH14; Nghị quyết 01/2025/NQ-HĐTP (TANDTC tiếp nhận thẩm quyền GĐT đối với bản án phúc thẩm của TAND cấp tỉnh); Quy chế 75/TANDTC."
+    ],
+    "buoc_2_thu_ly": [
+      "- **Chủ thể & Thời hiệu:** Công ty M.D là nguyên đơn, có quyền đề nghị GĐT (Đ328 BLTTDS). BA PT tuyên ngày 27/5/2024, thời hiệu GĐT 03 năm đến 27/5/2027 (Đ334 BLTTDS) -> Còn thời hiệu.",
+      "- **Thẩm quyền:** BA PT của TAND tỉnh Tây Ninh -> Thuộc thẩm quyền GĐT của TANDTC theo NQ 01/2025/NQ-HĐTP.",
+      "- **Thủ tục & Chế độ HS:** Thuộc thủ tục Giám đốc thẩm; đã rút hồ sơ gốc đầy đủ bút lục."
+    ],
+    "buoc_2_tinh_trang_tha": "Chưa rõ tình trạng thi hành án thực tế tại Chi cục THADS thị xã Trảng Bàng; Công ty M.D đang đề nghị tạm dừng thi hành án. Theo hồ sơ, tài sản chưa bàn giao cho Công ty Nutri Meats và hai bên chưa ký hợp đồng mua bán tài sản đấu giá.",
+    "buoc_3_timeline": {
+      "headers": [
+        "Mốc thời gian",
+        "Sự kiện pháp lý / Tố tụng chính"
+      ],
+      "rows": [
+        [
+          "31/7/2012 – 19/11/2013",
+          "QĐ 1505/QĐ-UBND giao 852.932,3 m2 đất giảm 70% tiền SDĐ; cấp 05 GCNQSDĐ."
+        ],
+        [
+          "2017 – 2018",
+          "Công ty M.D ký 03 HĐTD và 04 HĐ thế chấp QSDĐ, tài sản gắn liền đất, máy móc với MB Bank."
+        ],
+        [
+          "09/8/2019 – 26/3/2020",
+          "Khoản vay quá hạn (09/8/2019); M.D ký biên bản bàn giao TSĐB cho MBAMC xử lý (26/3/2020)."
+        ],
+        [
+          "30/9/2020 – 29/11/2021",
+          "VIVC định giá 146,735 tỷ; đấu giá tại Minh Pháp 02 lần không thành; ký HĐDV số 36/2021 với Đông Nam (132,12 tỷ)."
+        ],
+        [
+          "08/12/2021 – 18/12/2021",
+          "Bà Hà thừa nhận không có chứng cứ tiêu cực (08/12); đấu giá 01 người thành 132,12 tỷ cho Nutri Meats (18/12)."
+        ],
+        [
+          "06/01/2022 – 19/10/2023",
+          "M.D khởi kiện; UBND tỉnh Tây Ninh (28/4/2023) & Nutri Meats (19/10/2023) có yêu cầu độc lập; MHD định giá 492,796 tỷ (09/10/2023)."
+        ],
+        [
+          "21/11/2023 – 27/5/2024",
+          "TAND TX Trảng Bàng tuyên BA ST 160/2023/DS-ST; TAND tỉnh Tây Ninh tuyên BA PT 234/2024/DS-PT."
+        ],
+        [
+          "19/6/2024 – 23/6/2025",
+          "M.D gửi đơn GĐT đến TANDCC TP.HCM (19/6/2024) và Chánh án TANDTC (23/6/2025)."
+        ]
+      ]
+    },
+    "buoc_3_van_de_cot_loi": {
+      "headers": [
+        "Nhóm yêu cầu (Đ200/201 BLTTDS)",
+        "Vấn đề pháp lý cốt lõi trên 4 phương diện"
+      ],
+      "rows": [
+        [
+          "1. Khởi kiện của Nguyên đơn (Công ty M.D)",
+          "Rút yêu cầu gia hạn nợ/trả tài sản tại phiên tòa ST; giữ 03 yêu cầu: vô hiệu HĐDV đấu giá 36/2021, hủy kết quả đấu giá 18/12/2021, đòi BTTH 360,676 tỷ (thẩm định giá VIVC vs MHD, đấu giá 01 người Đ49, chậm thanh toán Đ48, chi phí định giá Đ165)."
+        ],
+        [
+          "2. Phản tố của Bị đơn (MB Bank)",
+          "Không có yêu cầu phản tố."
+        ],
+        [
+          "3. Yêu cầu độc lập của Người liên quan",
+          "UBND tỉnh Tây Ninh đòi hoàn trả 70% tiền SDĐ (35,745 tỷ) và thuế TNDN (19,627 tỷ); Công ty Nutri Meats yêu cầu giao tài sản đấu giá (bị bỏ lửng ở phần Quyết định ST/PT)."
+        ]
+      ]
+    },
+    "buoc_4_danh_gia_toan_dien": {
+      "to_tung": [
+        "Xác định quan hệ tranh chấp Dân sự thay vì KDTM nhưng không làm sai lệch thẩm quyền xét xử.",
+        "Bản án sơ thẩm bỏ lửng yêu cầu độc lập ngày 19/10/2023 của Công ty Nutri Meats (chỉ nhận định không đặt ra xem xét, không tuyên trong Phần Quyết định theo Đ266 BLTTDS)."
+      ],
+      "chung_cu": [
+        "Chứng thư VIVC (30/9/2020, BL 931–936) phù hợp thời điểm đấu giá và giải thích rõ việc hiệu chỉnh 30% giá đất; Chứng thư MHD (10/2023) không có giá trị hồi tố hủy đấu giá 2021.",
+        "Hồ sơ có đầy đủ BB làm việc 08/12/2021 (bà Hà thừa nhận không có chứng cứ tiêu cực) và BB đấu giá 18/12/2021 (BL 343–345 có chữ ký bà Hà)."
+      ],
+      "noi_dung": [
+        "Việc bác yêu cầu hủy đấu giá và BTTH của Công ty M.D là có căn cứ (quá hạn trước dịch Covid-19, tự bàn giao TS, MBAMC đồng ý đấu giá 01 người theo Đ49 Luật ĐGTS).",
+        "Giải quyết yêu cầu độc lập của UBND tỉnh Tây Ninh có sai sót nghiêm trọng: buộc MB Bank nộp ngay 19,627 tỷ thuế TNDN trực tiếp cho UBND tỉnh kèm lãi Đ468 BLDS khi chưa thu đủ tiền đấu giá và chưa ký hợp đồng mua bán tài sản (trái K4 Đ17 TT 78/2014, Đ12 NQ 42/2017)."
+      ],
+      "quyet_dinh_tha": [
+        "BA PT bỏ sót đoạn buộc Công ty Nutri Meats nộp 55.373.352.790 đồng tại Chi cục THADS thị xã Trảng Bàng (vốn có ở BA ST BL 1245), gây mất nguồn tiền thi hành án cho nghĩa vụ nộp tiền SDĐ và thuế TNDN.",
+        "Mâu thuẫn giữa Nhận định [10], [11] (xác định chưa hoàn thành chuyển nhượng, nói không cần sửa) với Phần Quyết định 3.3, 3.4 (tự sửa câu chữ và buộc chịu lãi chậm THA)."
+      ]
+    },
+    "buoc_4_kiem_tra_so_hoc": {
+      "headers": [
+        "Hạng mục",
+        "Số liệu trong BA",
+        "Kiểm tra đối chiếu",
+        "Kết luận"
+      ],
+      "rows": [
+        [
+          "Chênh lệch định giá",
+          "360.676.597.000đ",
+          "492.796.597.000 - 132.120.000.000 = 360.676.597.000đ",
+          "Khớp"
+        ],
+        [
+          "Tiền đấu giá Nutri Meats",
+          "Đã nộp 57,424 tỷ; nợ 74,696 tỷ",
+          "57.424.000.000 + 74.696.000.000 = 132.120.000.000đ",
+          "Khớp"
+        ],
+        [
+          "Tổng nghĩa vụ tài chính UBND",
+          "55.373.352.790đ",
+          "35.745.512.790 (SDĐ) + 19.627.840.000 (Thuế) = 55.373.352.790đ",
+          "Khớp"
+        ],
+        [
+          "Án phí ST của Công ty M.D",
+          "468.976.500đ (còn nộp 166.776.500đ)",
+          "300.000 + (112tr + 0,1% x 356.676.597.000) - 302.200.000 = 166.776.500đ",
+          "Khớp (NQ 326)"
+        ],
+        [
+          "Án phí PT của Công ty M.D",
+          "300.000đ",
+          "BA PT sửa án phí ST cho M.D nhưng vẫn buộc chịu 300.000đ (K2 Đ29 NQ 326)",
+          "Sai sót nhỏ"
+        ]
+      ]
+    },
+    "buoc_4_ma_tran": {
+      "headers": [
+        "Mã & Nội dung đơn",
+        "Phán quyết ST/PT",
+        "Chứng cứ (BL)",
+        "Điều luật áp dụng",
+        "Đánh giá"
+      ],
+      "rows": [
+        [
+          "YĐ1: Dùng VIVC 2020 thay MHD 2023",
+          "Bác yêu cầu",
+          "BL 931–936",
+          "Luật Giá 2012; NQ 42/2017",
+          "Không có căn cứ"
+        ],
+        [
+          "YĐ2: Hủy HĐDV 36/2021 & KQ đấu giá",
+          "Bác yêu cầu",
+          "BL 343–345; BB 08/12/2021",
+          "Đ49 Luật ĐGTS; Đ299, 303 BLDS",
+          "Không có căn cứ"
+        ],
+        [
+          "YĐ3: Nutri Meats chậm nộp 74,696 tỷ",
+          "Bác yêu cầu",
+          "Văn bản hoãn chờ Tòa",
+          "Đ48 Luật ĐGTS",
+          "Không có căn cứ"
+        ],
+        [
+          "YĐ4: BTTH 360,676 tỷ & thuế 19,627 tỷ",
+          "Bác BTTH; buộc MB nộp thuế",
+          "Đấu giá hợp pháp; TT 78/2014",
+          "Đ584 BLDS; K4 Đ17 TT 78/2014",
+          "BTTH sai; phần thuế có vi phạm"
+        ],
+        [
+          "YĐ5: Chi phí định giá 495 triệu",
+          "Buộc M.D chịu",
+          "Yêu cầu định giá của M.D",
+          "K1 Đ165 BLTTDS",
+          "Không có căn cứ"
+        ]
+      ]
+    },
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Mức độ vi phạm",
+        "Hướng xử lý"
+      ],
+      "rows": [
+        [
+          "Yêu cầu hủy đấu giá & BTTH của M.D",
+          "Không có căn cứ",
+          "Không kháng nghị phần này (PA 1 & PA 2 thống nhất)"
+        ],
+        [
+          "Phần thuế TNDN 19,627 tỷ, tiền SDĐ 35,745 tỷ & bỏ sót nghĩa vụ Nutri Meats",
+          "Vi phạm nghiêm trọng ảnh hưởng THA",
+          "PA 1: Nêu rút kinh nghiệm tại Mục IV.1 | PA 2: Kháng nghị GĐT một phần"
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": [
+      "Nếu chọn Trả lời đơn (PA 1): Cần giải trình trước Tổ 05 Thẩm phán về việc bản án PT bỏ sót nghĩa vụ nộp 55,373 tỷ của Nutri Meats có thể gây vướng mắc thi hành án đối với 35,745 tỷ tiền SDĐ của M.D và 19,627 tỷ thuế TNDN của MB Bank.",
+      "Nếu chọn Kháng nghị GĐT một phần (PA 2): Cần lưu ý MB Bank, UBND tỉnh Tây Ninh và Nutri Meats không có đơn khiếu nại; nên kiểm tra tình trạng thi hành án thực tế trước khi ký ban hành chính thức."
+    ]
+  },
+  "muc_4_de_xuat": {
+    "noi_dung_phan_tich": [],
+    "_phan_tich_from_kn": false,
+    "de_xuat_chot": "",
+    "du_thao_y_kien_tham_phan": [],
+    "cac_muc_phan_tich": []
+  }
+}
