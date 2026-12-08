@@ -29,6 +29,7 @@ _ORIG_STDOUT = sys.stdout
 
 ERRORS = []
 WARNINGS = []
+VBTG_CODE_RE = re.compile(r"^\|\s*`([a-z0-9_]+)`\s*\|", re.MULTILINE)
 
 
 def ok(msg):
@@ -407,6 +408,23 @@ def check_6_template_schema_and_placeholder_parity():
         if f'"{mf}"' not in schema_txt and f"'{mf}'" not in schema_txt:
             err(f"payload_schema.py thiếu khai báo trường metadata cốt lõi: '{mf}'")
             local_errs += 1
+
+    # 6.5 Kiểm tra đồng bộ danh mục loại Văn bản trung gian giữa 06_template_van_ban_trung_gian.md và export_dossier.VBTG_TITLES
+    vbtg_md_txt = read_text(os.path.join(cfg.FLOW_DIR, "06_template_van_ban_trung_gian.md"))
+    md_vbtg_codes = set(VBTG_CODE_RE.findall(vbtg_md_txt))
+    import export_dossier
+    code_vbtg_codes = set(export_dossier.VBTG_TITLES.keys())
+    if not md_vbtg_codes:
+        err("Không đọc được danh sách mã `loai_van_ban` trong 06_template_van_ban_trung_gian.md")
+        local_errs += 1
+    elif md_vbtg_codes != code_vbtg_codes:
+        err(
+            f"Lệch mã loại Văn bản trung gian giữa 06_template_van_ban_trung_gian.md ({sorted(md_vbtg_codes)}) "
+            f"và export_dossier.VBTG_TITLES ({sorted(code_vbtg_codes)})"
+        )
+        local_errs += 1
+    else:
+        ok(f"Toàn bộ {len(code_vbtg_codes)} loại Văn bản trung gian khớp 100% giữa tài liệu mẫu và export_dossier.py")
 
     if local_errs == 0:
         ok("Placeholders giữa tài liệu Markdown, phôi Word và Schema JSON ăn khớp, 0 placeholder mồ côi")

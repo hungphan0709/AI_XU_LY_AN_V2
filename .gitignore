@@ -1,0 +1,21 @@
+# Python bytecode & cache (tránh xung đột Python 3.12 Windows vs Python 3.14 Ubuntu)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache ảnh PDF scan & payload tạm (vẫn giữ lại scripts/.temp/snapshots/ cho Giai đoạn 2)
+01_Flow_Xu_Ly_Don/scripts/.temp/rendered_cache/
+01_Flow_Xu_Ly_Don/scripts/.temp/payload_*.json
+01_Flow_Xu_Ly_Don/scripts/.temp/_smoke_*
+
+# File khóa tạm của Microsoft Word / Excel & LibreOffice
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.xls
+.~lock.*#
+
+# File rác hệ điều hành (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store

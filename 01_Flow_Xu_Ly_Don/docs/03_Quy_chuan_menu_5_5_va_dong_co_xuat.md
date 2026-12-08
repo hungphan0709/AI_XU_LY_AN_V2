@@ -40,7 +40,7 @@ Tại Checkpoint 5.5, sau khi trình bày Bảng Rà Soát Tiếng Việt 6 nhó
 ### 4. Kịch bản 4: `Early Exit` (tại Bước 2) hoặc 01 phương án `TRUNG GIAN`
 ```text
 🛑 CHECKPOINT 5.5 — CHỌN VĂN BẢN CẦN XUẤT (VĂN BẢN TRUNG GIAN / EARLY EXIT):
-1. Văn bản trung gian (Chuyển đơn / Rút hồ sơ / Yêu cầu bổ sung / Báo cáo CQ chuyển đơn)
+1. Văn bản trung gian (Chuyển đơn / Rút hồ sơ / Yêu cầu bổ sung / Báo cáo CQ chuyển đơn / Đính chính Đ268)
 2. Văn bản trung gian + Báo cáo 6 Bước
 👉 Mời chọn số (1 hoặc 2).
 ```
@@ -84,4 +84,4 @@ Khi Thẩm tra viên chọn số tại Checkpoint 5.5, lệnh thực thi Bước
    - Xuất các file Word tương ứng chuẩn phôi XML gốc.
    - Lưu snapshot tái nạp Giai đoạn 2 vào `.temp/snapshots/<ten_slug>.json`.
    - Cập nhật mục lục `03_Ket_qua_Xu_ly/README.md`.
-   - Xóa file payload tạm trong `.temp/`.
+   - Xóa file payload tạm và dọn cache ảnh PDF scan (`rendered_cache/`) trong `.temp/` (giữ nguyên `snapshots/`).

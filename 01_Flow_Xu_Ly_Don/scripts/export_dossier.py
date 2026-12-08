@@ -8,13 +8,14 @@ Chức năng:
 - Tự động gom toàn bộ văn bản của cùng 1 hồ sơ vào 03_Ket_qua_Xu_ly/<Số>_Vu_<case_slug>/ (01_ = mới nhất)
   với cơ chế đổi tên có Rollback an toàn khi file/thư mục đang mở.
 - Tích hợp --dry-run, File-lock check, kiểm tra sót placeholder/[CẦN ĐIỀN], đối chiếu chéo đa văn bản
-  và chỉ dọn file payload tạm sau khi xuất THÀNH CÔNG.
+  và chỉ dọn file payload tạm + cache ảnh PDF scan (rendered_cache) sau khi xuất THÀNH CÔNG.
 """
 import argparse
 from datetime import datetime
 import json
 import os
 import re
+import shutil
 import sys
 import docx
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -235,6 +236,27 @@ def is_safe_temp_payload(payload_path, snap_path=None):
     return abs_payload != abs_temp
 
 
+def _cleanup_rendered_cache():
+    """Dọn sạch thư mục .temp/rendered_cache/ sau khi xuất xong hồ sơ (giữ nguyên snapshots/ và __pycache__/)."""
+    abs_cache = os.path.abspath(cfg.RENDERED_CACHE_DIR)
+    abs_temp = os.path.abspath(cfg.TEMP_DIR)
+    abs_snaps = os.path.abspath(cfg.SNAPSHOTS_DIR)
+    if not os.path.isdir(abs_cache):
+        return
+    try:
+        if os.path.commonpath([abs_cache, abs_temp]) != abs_temp:
+            return
+        if abs_cache in (abs_temp, abs_snaps):
+            return
+    except ValueError:
+        return
+    try:
+        shutil.rmtree(abs_cache)
+        print(f"[CLEANUP] Đã dọn cache ảnh PDF scan: {abs_cache}")
+    except OSError as e:
+        print(f"[WARN] Không thể dọn cache ảnh PDF scan ({abs_cache}): {e}")
+
+
 def build_thong_bao(payload, output_path, dry_run=False, allow_draft=False):
     """Xuất Thông báo giải quyết đơn theo chuẩn Thẩm phán TANDTC duyệt ký (TB 383/679)."""
     template_path = cfg.BASE_THONG_BAO_TEMPLATE
@@ -420,6 +442,7 @@ VBTG_TITLES = {
     "de_xuat_rut_ho_so": ("PHIẾU ĐỀ XUẤT RÚT HỒ SƠ VỤ ÁN", "Về việc đề nghị rút hồ sơ vụ án để nghiên cứu giải quyết đơn"),
     "yeu_cau_bo_sung": ("THÔNG BÁO", "Về việc yêu cầu bổ sung tài liệu, chứng cứ kèm theo đơn"),
     "bao_cao_co_quan_chuyen_don": ("CÔNG VĂN BÁO CÁO", "Về kết quả giải quyết đơn do cơ quan có thẩm quyền chuyển đến"),
+    "yeu_cau_dinh_chinh": ("CÔNG VĂN YÊU CẦU KIỂM TRA, ĐÍNH CHÍNH", "Về việc kiểm tra, đính chính bản án, quyết định theo Điều 268 Bộ luật Tố tụng dân sự"),
 }
 
 
@@ -725,7 +748,7 @@ def main():
     parser.add_argument("--with-report", action="store_true", help="Xuất kèm Báo cáo toàn diện 6 bước")
     parser.add_argument("--dry-run", action="store_true", help="Chỉ kiểm tra cấu trúc dữ liệu, không ghi file")
     parser.add_argument("--allow-draft", action="store_true", help="Cho phép xuất bản nháp khi còn thẻ [CẦN ĐIỀN...]")
-    parser.add_argument("--keep-temp", action="store_true", help="Giữ lại file payload tạm sau khi chạy xong")
+    parser.add_argument("--keep-temp", action="store_true", help="Giữ lại file payload tạm và cache ảnh PDF scan (rendered_cache) sau khi chạy xong")
     parser.add_argument("--sync-index", action="store_true", help="Đồng bộ lại mục lục 03_Ket_qua_Xu_ly/README.md theo thư mục hiện có")
     args = parser.parse_args()
 
@@ -845,18 +868,14 @@ def main():
         print("=" * 50)
 
     finally:
-        if (
-            export_succeeded
-            and not args.keep_temp
-            and not args.dry_run
-            and os.path.exists(args.payload)
-            and is_safe_temp_payload(args.payload, snap_path)
-        ):
-            try:
-                os.remove(args.payload)
-                print(f"[CLEANUP] Đã xóa an toàn file payload tạm: {args.payload}")
-            except Exception:
-                pass
+        if export_succeeded and not args.keep_temp and not args.dry_run:
+            if os.path.exists(args.payload) and is_safe_temp_payload(args.payload, snap_path):
+                try:
+                    os.remove(args.payload)
+                    print(f"[CLEANUP] Đã xóa an toàn file payload tạm: {args.payload}")
+                except OSError as e:
+                    print(f"[WARN] Không thể xóa file payload tạm ({args.payload}): {e}")
+            _cleanup_rendered_cache()
 
 
 if __name__ == "__main__":

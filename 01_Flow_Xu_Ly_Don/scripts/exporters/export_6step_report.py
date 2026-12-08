@@ -37,6 +37,7 @@ COLOR_MUTED = RGBColor(90, 90, 90)      # Gray caption
 LIST_PREFIX_RE = re.compile(r"^(?:[-•*]|\d+[\.\)])\s")
 TABLE_SEP_RE = re.compile(r"^:?-{2,}:?$")
 CALLOUT_TITLE_RE = re.compile(r"\*\*\[(.*?)\]\*\*")
+INLINE_MD_RE = re.compile(r"(\*\*.*?\*\*|\*[^*]+\*|`[^`]+`)")
 
 
 def set_run_font(run, size_pt=13, bold=False, italic=False, color=COLOR_TEXT):
@@ -45,8 +46,7 @@ def set_run_font(run, size_pt=13, bold=False, italic=False, color=COLOR_TEXT):
 
 def add_formatted_runs(p, text, default_size=13, default_color=COLOR_TEXT):
     """Phân giải chuỗi có **in đậm**, *in nghiêng* và `mã/nhãn` thành các run sạch đẹp (không sót backtick)."""
-    pattern = re.compile(r"(\*\*.*?\*\*|\*[^*]+\*|`[^`]+`)")
-    parts = pattern.split(text)
+    parts = INLINE_MD_RE.split(text)
     for part in parts:
         if not part:
             continue

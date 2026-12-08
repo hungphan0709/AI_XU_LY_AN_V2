@@ -106,14 +106,14 @@ Mọi AI Agent trong repository này **BẮT BUỘC TUÂN THỦ 100% QUY TRÌNH 
 ### 🔹 Bước 6: Xuất File Word (.docx) Qua Động Cơ Master (< 3 Giây, 01 Turn)
 *(In khối `[TRẠNG THÁI HỒ SƠ ĐÃ KHÓA]`).*
 1. Không đọc lại file demo; CẤM tự viết script Python mới.
-2. Ánh xạ lựa chọn 5.5 → `--option` của `export_dossier.py` (`to_trinh`, `khang_nghi`, `bo_khang_nghi`, `thong_bao`, `bo_tra_loi_don`, `da_phuong_an`, `trung_gian`, `bao_cao_6_buoc`) *(tra cứu tại [Quy chuẩn export](../01_Flow_Xu_Ly_Don/docs/03_Quy_chuan_menu_5_5_va_dong_co_xuat.md))*.
+2. Ánh xạ lựa chọn 5.5 → `--option` của `export_dossier.py` (`to_trinh`, `khang_nghi`, `bo_khang_nghi`, `thong_bao`, `bo_tra_loi_don`, `da_phuong_an`, `da_phuong_an_to_trinh`, `trung_gian`, `bao_cao_6_buoc`) *(tra cứu tại [Quy chuẩn export](../01_Flow_Xu_Ly_Don/docs/03_Quy_chuan_menu_5_5_va_dong_co_xuat.md))*.
 3. Thực thi trong **01 turn duy nhất** đúng 2 thao tác:
    - `write_file` lưu dữ liệu vào `01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json`.
    - `run_command` gọi duy nhất:
      ```bash
      python 01_Flow_Xu_Ly_Don/scripts/export_dossier.py --payload "01_Flow_Xu_Ly_Don/scripts/.temp/payload_<ten_vu>.json" --option <che_do> --case-slug "<ten_slug>" [--with-report]
      ```
-4. `export_dossier.py` kiểm tra file-lock, xếp `01_Vu_<ten_slug>/` *(tách `Phuong_an_*` nếu đa phương án)*, lưu snapshot Giai đoạn 2, cập nhật mục lục và xóa payload tạm. Báo cáo kèm link từng file.
+4. `export_dossier.py` kiểm tra file-lock, xếp `01_Vu_<ten_slug>/` *(tách `Phuong_an_*` nếu đa phương án)*, lưu snapshot Giai đoạn 2, cập nhật mục lục và xóa payload tạm + cache ảnh PDF scan. Báo cáo kèm link từng file.
 
 ---
 
