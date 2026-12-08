@@ -14,8 +14,8 @@ import time
 import docx
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths_config as cfg  # noqa: F401
-import docx_utils as du
+from core import paths_config as cfg  # noqa: F401
+from core import docx_utils as du
 
 du.ensure_utf8_stdout()
 

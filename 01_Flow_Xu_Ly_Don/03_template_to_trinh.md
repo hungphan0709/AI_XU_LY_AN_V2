@@ -4,7 +4,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 > 🔴 **QUY TẮC BẮT BUỘC (MANDATORY ENGINE):**
 > - Khi xuất Tờ trình `.docx` ở Bước 6 (lưu vào [`03_Ket_qua_Xu_ly/`](../03_Ket_qua_Xu_ly/) theo thư mục con từng vụ án `<Số>_Vu_<ten_vu>/`), hệ thống hỗ trợ 2 chế độ:
->   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (gọi [`export_to_trinh.py`](scripts/export_to_trinh.py)) nạp phôi XML gốc [`base_to_trinh_tandtc.docx`](templates/base_to_trinh_tandtc.docx), tự động dựng bảng đương sự, kiểm tra nhất quán và bảo toàn 100% VML.
+>   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (gọi [`export_to_trinh.py`](scripts/exporters/export_to_trinh.py)) nạp phôi XML gốc [`base_to_trinh_tandtc.docx`](templates/base_to_trinh_tandtc.docx), tự động dựng bảng đương sự, kiểm tra nhất quán và bảo toàn 100% VML.
 >   2. **Chế độ Phôi Mẫu Trực Quan (Tùy chọn):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu phẳng vào [`demo_phoi_to_trinh_truc_quan.docx`](templates/demo_phoi_to_trinh_truc_quan.docx) khi muốn tự tùy biến bố cục bằng Microsoft Word.
 > - **TUYỆT ĐỐI NGHIÊM CẤM** dựng chay từ trang Word trống hoặc dùng PowerShell COM scripting.
 
@@ -145,7 +145,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ## 3. Chuẩn Cấu Trúc Dữ Liệu JSON Đầu Vào (Step 5.5 $\rightarrow$ Step 6 Schema)
 
-Sau khi User chọn rõ phương án xuất văn bản tại **Menu động Bước 5.5** *(ví dụ: `1` – Chỉ Tờ trình, `3` – Trọn bộ, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_to_trinh.py`](scripts/export_to_trinh.py))*:
+Sau khi User chọn rõ phương án xuất văn bản tại **Menu động Bước 5.5** *(ví dụ: `1` – Chỉ Tờ trình, `3` – Trọn bộ, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_to_trinh.py`](scripts/exporters/export_to_trinh.py))*:
 
 ```json
 {
@@ -216,13 +216,13 @@ Khi chạy độc lập `export_to_trinh.py` (ngoài động cơ Master [`export
 
 ```powershell
 # Bước 1: Dry-run kiểm tra lỗi placeholder & tính nhất quán dữ liệu (chưa ghi file)
-python 01_Flow_Xu_Ly_Don\scripts\export_to_trinh.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly\<Số>_Vu_<ten_vu>\<ten_file>.docx" --dry-run
+python 01_Flow_Xu_Ly_Don/scripts/exporters/export_to_trinh.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly/<Số>_Vu_<ten_vu>/<ten_file>.docx" --dry-run
 
 # Bước 2: Xuất file .docx chính thức (có File-lock check chống ghi đè file đang mở trong Word)
-python 01_Flow_Xu_Ly_Don\scripts\export_to_trinh.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly\<Số>_Vu_<ten_vu>\<ten_file>.docx"
+python 01_Flow_Xu_Ly_Don/scripts/exporters/export_to_trinh.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly/<Số>_Vu_<ten_vu>/<ten_file>.docx"
 ```
 
-**4 chốt kiểm soát tự động bên trong [`export_to_trinh.py`](scripts/export_to_trinh.py):**
+**4 chốt kiểm soát tự động bên trong [`export_to_trinh.py`](scripts/exporters/export_to_trinh.py):**
 1. **Bảo toàn VML (`replace_para_text_preserve_vml`):** Thay chữ ở Bảng 1 nhưng giữ nguyên 100% 2 đường kẻ ngang `<v:line>` / `<w:pict>`.
 2. **File-lock Check:** Phát hiện nếu file `.docx` đích đang mở trong Microsoft Word để dừng an toàn.
 3. **Placeholder Scan:** Quét 100% đoạn văn và bảng lồng, đảm bảo **0 placeholder** `{{...}}` bị sót.

@@ -4,7 +4,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 > 🔴 **QUY TẮC BẮT BUỘC (MANDATORY ENGINE):**
 > - Khi xuất Quyết định Kháng nghị `.docx` ở Bước 6 (lưu vào [`03_Ket_qua_Xu_ly/`](../03_Ket_qua_Xu_ly/) theo thư mục con từng vụ án `<Số>_Vu_<ten_vu>/`), hệ thống hỗ trợ 2 chế độ:
->   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (gọi [`export_khang_nghi.py`](scripts/export_khang_nghi.py)) nạp phôi XML gốc [`base_khang_nghi_tandtc.docx`](templates/base_khang_nghi_tandtc.docx), bảo toàn 100% 2 đường kẻ VML và chân trang chẵn/lẻ.
+>   1. **Chế độ Động Cơ Master Tự Động (Mặc định khuyên dùng theo `AGENTS.md`):** Sử dụng [`export_dossier.py`](scripts/export_dossier.py) (gọi [`export_khang_nghi.py`](scripts/exporters/export_khang_nghi.py)) nạp phôi XML gốc [`base_khang_nghi_tandtc.docx`](templates/base_khang_nghi_tandtc.docx), bảo toàn 100% 2 đường kẻ VML và chân trang chẵn/lẻ.
 >   2. **Chế độ Phôi Mẫu Trực Quan (Tùy chọn):** Sử dụng [`universal_visual_filler.py`](scripts/universal_visual_filler.py) rót dữ liệu phẳng vào [`demo_phoi_khang_nghi_truc_quan.docx`](templates/demo_phoi_khang_nghi_truc_quan.docx) khi muốn tự tùy biến bố cục bằng chuột.
 > - **TUYỆT ĐỐI NGHIÊM CẤM** dựng chay từ file Word trống hoặc dùng PowerShell COM scripting.
 
@@ -116,7 +116,7 @@ Tài liệu này là **Single Source of Truth duy nhất** tổng hợp toàn b�
 
 ## 3. Chuẩn Cấu Trúc Dữ Liệu JSON Đầu Vào (Step 5.5 $\rightarrow$ Step 6 Schema)
 
-Sau khi User chọn rõ phương án xuất Quyết định Kháng nghị tại **Menu động Bước 5.5** *(ví dụ: `2` – Chỉ QĐ Kháng nghị, `3` – Trọn bộ Kháng nghị, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_khang_nghi.py`](scripts/export_khang_nghi.py))*:
+Sau khi User chọn rõ phương án xuất Quyết định Kháng nghị tại **Menu động Bước 5.5** *(ví dụ: `2` – Chỉ QĐ Kháng nghị, `3` – Trọn bộ Kháng nghị, hoặc chế độ đa phương án)*, AI lưu payload JSON vào `01_Flow_Xu_Ly_Don/scripts/.temp/` theo cấu trúc dưới đây để truyền vào [`export_dossier.py`](scripts/export_dossier.py) *(gọi [`export_khang_nghi.py`](scripts/exporters/export_khang_nghi.py))*:
 
 ```json
 {
@@ -184,13 +184,13 @@ Khi chạy độc lập `export_khang_nghi.py` (ngoài động cơ Master [`expo
 
 ```powershell
 # Bước 1: Dry-run kiểm tra placeholder & tính nhất quán dữ liệu (chưa ghi file)
-python 01_Flow_Xu_Ly_Don\scripts\export_khang_nghi.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly\<Số>_Vu_<ten_vu>\<ten_file>.docx" --dry-run
+python 01_Flow_Xu_Ly_Don/scripts/exporters/export_khang_nghi.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly/<Số>_Vu_<ten_vu>/<ten_file>.docx" --dry-run
 
 # Bước 2: Xuất file .docx chính thức (có File-lock check chống ghi đè file đang mở)
-python 01_Flow_Xu_Ly_Don\scripts\export_khang_nghi.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly\<Số>_Vu_<ten_vu>\<ten_file>.docx"
+python 01_Flow_Xu_Ly_Don/scripts/exporters/export_khang_nghi.py --input "<path_to_payload.json>" --output "03_Ket_qua_Xu_ly/<Số>_Vu_<ten_vu>/<ten_file>.docx"
 ```
 
-**4 chốt kiểm soát tự động bên trong [`export_khang_nghi.py`](scripts/export_khang_nghi.py):**
+**4 chốt kiểm soát tự động bên trong [`export_khang_nghi.py`](scripts/exporters/export_khang_nghi.py):**
 1. **Bảo toàn 2 đường kẻ VML (`replace_para_runs_preserve_vml`):** Thay chữ ở Bảng 1 nhưng giữ nguyên 100% VML shape dưới tên cơ quan và `Line 5` dưới Tiêu ngữ.
 2. **File-lock Check:** Phát hiện file đích đang mở trong Microsoft Word để dừng an toàn.
 3. **Placeholder Scan:** Đảm bảo 0 placeholder `{{...}}` bị sót trong toàn bộ văn bản và bảng.

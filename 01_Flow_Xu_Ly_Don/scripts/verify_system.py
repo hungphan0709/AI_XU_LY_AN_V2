@@ -16,8 +16,8 @@ from urllib.parse import unquote
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths_config as cfg
-import docx_utils as du
+from core import paths_config as cfg
+from core import docx_utils as du
 
 du.ensure_utf8_stdout()
 _ORIG_STDOUT = sys.stdout
@@ -99,16 +99,16 @@ def check_3_stale_refs_and_hardcoded_paths():
 
     scan_files = [
         os.path.join(cfg.ROOT_DIR, "README.md"),
-        os.path.join(cfg.ROOT_DIR, "kiem_tra_moi_truong.bat"),
         cfg.AGENTS_MD_PATH,
     ]
-    for folder in [cfg.FLOW_DIR, cfg.OUTPUT_ROOT_DIR, cfg.LEGAL_DOCS_DIR, cfg.WORKFLOW_DOCS_DIR]:
+    os_tools_dir = os.path.join(cfg.ROOT_DIR, "00_Cong_cu_He_dieu_hanh")
+    for folder in [os_tools_dir, cfg.FLOW_DIR, cfg.OUTPUT_ROOT_DIR, cfg.LEGAL_DOCS_DIR, cfg.WORKFLOW_DOCS_DIR]:
         if not os.path.exists(folder):
             continue
         for root, dirs, files in os.walk(folder):
             dirs[:] = [d for d in dirs if not d.startswith(".") and d != "__pycache__"]
             for fn in files:
-                if os.path.splitext(fn)[1].lower() in (".md", ".py", ".json", ".svg", ".html", ".bat", ".txt"):
+                if os.path.splitext(fn)[1].lower() in (".md", ".py", ".json", ".svg", ".html", ".bat", ".sh", ".txt"):
                     scan_files.append(os.path.join(root, fn))
 
     stale_hits = []
@@ -139,11 +139,12 @@ def check_3_stale_refs_and_hardcoded_paths():
 
 def check_4_python_scripts_and_fallbacks():
     print("\n[4] Kiểm tra cú pháp Python & chống hardcode tên người ký mặc định")
-    py_files = [
-        os.path.join(cfg.SCRIPTS_DIR, fn)
-        for fn in sorted(os.listdir(cfg.SCRIPTS_DIR))
-        if fn.endswith(".py")
-    ]
+    py_files = []
+    for root, dirs, files in os.walk(cfg.SCRIPTS_DIR):
+        dirs[:] = sorted(d for d in dirs if not d.startswith(".") and d != "__pycache__")
+        for fn in sorted(files):
+            if fn.endswith(".py") and fn != "__init__.py":
+                py_files.append(os.path.join(root, fn))
     compiled_ok = True
     for pf in py_files:
         try:
@@ -175,8 +176,8 @@ def check_4_python_scripts_and_fallbacks():
 def check_5_templates_integrity():
     print("\n[5] Kiểm tra phôi Word (.docx): dung lượng, VML, cấu trúc DOM & chuẩn placeholder ASCII")
     from docx import Document
-    import export_to_trinh
-    import export_khang_nghi
+    from exporters import export_to_trinh
+    from exporters import export_khang_nghi
 
     required = [
         ("base_to_trinh_tandtc.docx", 200, True),
@@ -306,15 +307,15 @@ def check_6_case_registry_and_order():
 def check_7_dry_run_smoke_tests():
     print("\n[7] Kiểm thử tự động end-to-end (Dry-run, tương thích chéo Schema & bảo toàn định dạng)")
     from docx import Document
-    import export_to_trinh
-    import export_khang_nghi
-    import export_6step_report
+    from exporters import export_to_trinh
+    from exporters import export_khang_nghi
+    from exporters import export_6step_report
     import export_dossier
-    import payload_schema as ps
-    import sync_legal_knowledge as slk
+    from core import payload_schema as ps
+    from tools import sync_legal_knowledge as slk
 
-    demo_tt_path = os.path.join(cfg.SCRIPTS_DIR, "demo_payload.json")
-    demo_kn_path = os.path.join(cfg.SCRIPTS_DIR, "demo_khang_nghi_payload.json")
+    demo_tt_path = os.path.join(cfg.DEMO_DIR, "demo_payload.json")
+    demo_kn_path = os.path.join(cfg.DEMO_DIR, "demo_khang_nghi_payload.json")
     local_errs = 0
 
     with open(demo_tt_path, "r", encoding="utf-8") as f:
@@ -701,7 +702,7 @@ def check_7_dry_run_smoke_tests():
 
 def check_8_semantic_and_linkage_integrity():
     print("\n[8] Kiểm định liên kết nội dung, thuật ngữ & cầu nối hệ thống (verify_linkages.py)")
-    import verify_linkages as vl
+    from tools import verify_linkages as vl
     vl.ERRORS.clear()
     vl.WARNINGS.clear()
     sink = io.StringIO()

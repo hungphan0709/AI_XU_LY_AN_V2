@@ -90,7 +90,7 @@ flowchart TD
    - Hồ sơ do người dùng nạp vào thư mục `02_Ho_so/`.
    - Hệ thống quét, đồng bộ kho tri thức qua `sync_legal_knowledge.py` và khóa văn bản pháp lý áp dụng tại Bước 1.
 
-2. **Phân vùng 2 - Động cơ xử lý (`scripts/fast_reader.py`, `scripts/sync_legal_knowledge.py` & `.agents/AGENTS.md`):**
+2. **Phân vùng 2 - Động cơ xử lý (`scripts/fast_reader.py`, `scripts/tools/sync_legal_knowledge.py` & `.agents/AGENTS.md`):**
    - `fast_reader.py` đọc sạch nội dung văn bản text hoặc ghép đôi trang scan (`--stitch 2`) để đọc song song trong 1 turn.
    - `AGENTS.md` duy trì trạng thái cố định qua 6 bước (+ Cổng khóa 5.5) và 8 điểm dừng (Human Checkpoints).
 
@@ -104,14 +104,14 @@ flowchart TD
      + [demo_phoi_khang_nghi_truc_quan.docx](templates/demo_phoi_khang_nghi_truc_quan.docx) (Mẫu Kháng nghị trực quan)
      + [demo_phoi_thong_bao_truc_quan.docx](templates/demo_phoi_thong_bao_truc_quan.docx) (Mẫu Thông báo trả lời đơn trực quan)
    - `base_to_trinh_tandtc.docx`, `base_khang_nghi_tandtc.docx` và `base_thong_bao_tld_tandtc.docx` lưu giữ phôi XML gốc (đường kẻ VML, lề A4, footer).
-   - `payload_schema.py` & `docx_utils.py` cung cấp chuẩn hóa dữ liệu (Single Payload Contract) và xử lý XML/Font/VML dùng chung; `demo_payload.json` và `demo_khang_nghi_payload.json` minh họa cấu trúc mẫu; `case_registry.json` lưu mốc ngày tạo các hồ sơ để xếp thứ tự mới nhất lên đầu.
+   - `scripts/core/payload_schema.py` & `scripts/core/docx_utils.py` cung cấp chuẩn hóa dữ liệu (Single Payload Contract) và xử lý XML/Font/VML dùng chung; `scripts/demo/demo_payload.json` và `scripts/demo/demo_khang_nghi_payload.json` minh họa cấu trúc mẫu; `case_registry.json` lưu mốc ngày tạo các hồ sơ để xếp thứ tự mới nhất lên đầu.
 
 4. **Phân vùng 4 - Động cơ xuất hồ sơ Master, Cấu hình tập trung & Kiểm định (`scripts/`):**
-   - `paths_config.py`: Điểm cấu hình đường dẫn tập trung duy nhất cho mọi script khi tái cấu trúc.
-   - `verify_system.py`: Bộ kiểm định tự động toàn vẹn hệ thống (link, dung lượng `AGENTS.md`, phôi Word, placeholder ASCII, cú pháp Python, thứ tự ngày tạo, dry-run end-to-end).
-   - `export_dossier.py`: Động cơ Master xuất trọn gói mọi loại văn bản (Tờ trình chi tiết, Kháng nghị, Thông báo trả lời đơn, Văn bản trung gian, Báo cáo 6 bước — hỗ trợ đa phương án 2–4+ tách thư mục con `Phuong_an_*`) trong < 1s chỉ với 1 lệnh CLI duy nhất, tự xếp `01_` mới nhất và lưu snapshot Giai đoạn 2.
-   - `universal_visual_filler.py`: Động cơ rót dữ liệu vào Phôi Mẫu Word Trực Quan trong < 0.2s (hỗ trợ tự tách đoạn khi có nhiều dòng).
-   - `export_to_trinh.py`, `export_khang_nghi.py`, `export_6step_report.py`: Các công cụ xuất tự động theo phôi XML gốc.
+   - **4 Cổng CLI chính ở gốc `scripts/`:** `fast_reader.py`, `export_dossier.py`, `universal_visual_filler.py`, `verify_system.py`.
+   - **`scripts/core/`:** `paths_config.py` (điểm cấu hình đường dẫn tập trung duy nhất), `docx_utils.py`, `payload_schema.py`.
+   - **`scripts/exporters/`:** `export_to_trinh.py`, `export_khang_nghi.py`, `export_6step_report.py` (các công cụ xuất tự động theo phôi XML gốc).
+   - **`scripts/tools/`:** `verify_linkages.py`, `sync_legal_knowledge.py`, `build_base_template.py`, `build_base_khang_nghi.py`, `audit_optimization.py`.
+   - **`scripts/demo/`:** `demo_payload.json`, `demo_khang_nghi_payload.json`.
    - Dữ liệu payload JSON tạm và cache ảnh render được lưu gọn trong `scripts/.temp/` và tự động dọn sạch.
 
 5. **Phân vùng 5 - Đầu ra hoàn chỉnh (`03_Ket_qua_Xu_ly/`):**

@@ -5,6 +5,9 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 
+# Keep Unix LF line endings for Linux/macOS shell scripts so bash never breaks on git pull
+*.sh text eol=lf
+
 # Treat Office, PDF, and image assets strictly as binary
 *.docx binary
 *.doc binary

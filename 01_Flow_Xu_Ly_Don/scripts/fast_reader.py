@@ -21,8 +21,8 @@ import threading
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths_config as cfg
-import docx_utils as du
+from core import paths_config as cfg
+from core import docx_utils as du
 
 du.ensure_utf8_stdout()
 

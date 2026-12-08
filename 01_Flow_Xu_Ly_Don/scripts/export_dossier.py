@@ -22,9 +22,9 @@ from docx.shared import Cm
 
 # Setup paths via centralized paths_config (Single Source of Truth)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths_config as cfg
-import docx_utils as du
-import payload_schema as ps
+from core import paths_config as cfg
+from core import docx_utils as du
+from core import payload_schema as ps
 
 du.ensure_utf8_stdout()
 
@@ -37,9 +37,9 @@ TEMP_DIR = cfg.TEMP_DIR
 os.makedirs(OUTPUT_ROOT_DIR, exist_ok=True)
 os.makedirs(TEMP_DIR, exist_ok=True)
 
-import export_to_trinh
-import export_khang_nghi
-import export_6step_report
+from exporters import export_to_trinh
+from exporters import export_khang_nghi
+from exporters import export_6step_report
 
 # Tái xuất hàm chuyển đổi 6 bước để tương thích ngược
 payload_to_6step_markdown = ps.payload_to_6step_markdown
