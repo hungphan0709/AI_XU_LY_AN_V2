@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "ho_ten_tham_phan": "Thẩm phán Thái",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tkv": "Thẩm tra viên",
+    "che_do_rut_gon": false,
+    "da_rut_ho_so": true,
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "loai_vu_an": "dân sự",
+    "tieu_de_vu_an": "Tranh chấp hợp đồng hợp tác giữa bà Trần Thị Liễu và ông Đặng Hồng Thảo",
+    "quan_he_tranh_chap": "Tranh chấp hợp đồng hợp tác",
+    "so_ba_st": "55/2025/DS-ST",
+    "ngay_ba_st": "11/9/2025",
+    "toa_an_st": "Tòa án nhân dân khu vực 6 – Cà Mau",
+    "loai_ban_an_st": "dân sự sơ thẩm",
+    "so_ba_pt": "533/2026/DS-PT",
+    "ngay_ba_pt": "13/8/2026",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Cà Mau",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "dia_danh": "Hà Nội",
+    "ngay_trinh": "17",
+    "thang_trinh": "12",
+    "nam_trinh": "2026",
+    "ngay_ky": "17",
+    "thang_ky": "12",
+    "nam_ky": "2026",
+    "so_to_trinh": "    /TTr-GĐT-DS",
+    "so_quyet_dinh": "    /2026/KN-DS",
+    "so_thong_bao": "    /TB-TANDTC-GĐT",
+    "nguoi_de_nghi": "Bà Trần Thị Liễu, Ông Trương Văn Pháp",
+    "dia_chi_nguoi_gui": "Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là số 209A, đường Hoàng Văn Thụ, Khóm 6, phường Bạc Liêu, tỉnh Cà Mau)"
+  },
+  "ky_duyet": {
+    "chuc_danh_nguoi_ky": "CHÁNH ÁN",
+    "ho_ten_nguoi_ky": "Chánh án Tòa án nhân dân tối cao"
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Bà Trần Thị Liễu",
+        "nam_sinh": "1961",
+        "dia_chi": "Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Bà Trần Thị Liễu, sinh năm 1961, địa chỉ: Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Trần Thanh Ngân, sinh năm 1959;",
+            "dia_chi": "Ấp Tân Phú A, xã Tân Bình, thành phố Cần Thơ",
+            "mo_ta": "Ông Trần Thanh Ngân, sinh năm 1959, địa chỉ: Ấp Tân Phú A, xã Tân Bình, thành phố Cần Thơ"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Ông Đặng Hồng Thảo",
+        "nam_sinh": "1963",
+        "dia_chi": "Số 153CC/4, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Ông Đặng Hồng Thảo, sinh năm 1963, địa chỉ: Số 153CC/4, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": []
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Ông Trương Văn Pháp",
+        "nam_sinh": "1960",
+        "dia_chi": "Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Ông Trương Văn Pháp, sinh năm 1960, địa chỉ: Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Trương Thị Hoàng Yến",
+        "nam_sinh": "1969",
+        "dia_chi": "Số 153/4CC, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Bà Trương Thị Hoàng Yến, sinh năm 1969, địa chỉ: Số 153/4CC, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Trương Hoàng Phượng",
+        "nam_sinh": "1970",
+        "dia_chi": "Số 153/4CC, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Bà Trương Hoàng Phượng, sinh năm 1970, địa chỉ: Số 153/4CC, khóm 2, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Trương Hoàng Triều (sn 1931), bà Lê Thị Na (sn 1947) và các thành viên hộ gia đình",
+        "nam_sinh": "",
+        "dia_chi": "Khóm 1, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "mo_ta": "Ông Trương Hoàng Triều (sn 1931), bà Lê Thị Na (sn 1947) và các thành viên hộ gia đình, địa chỉ: Khóm 1, phường 7, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là phường Bạc Liêu, tỉnh Cà Mau)",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Bà Trần Thị Liễu, Ông Trương Văn Pháp",
+    "dia_chi_nguoi_gui": "Số 209A, đường Hoàng Văn Thụ, Khóm 3, Phường 3, thành phố Bạc Liêu, tỉnh Bạc Liêu (nay là số 209A, đường Hoàng Văn Thụ, Khóm 6, phường Bạc Liêu, tỉnh Cà Mau)"
+  },
+  "muc_1_tom_tat": [
+    "Nguyên đơn bà Trần Thị Liễu (cùng người có quyền lợi, nghĩa vụ liên quan là chồng bà Liễu – ông Trương Văn Pháp) trình bày: Ngày 01/01/2021, vợ chồng bà ký Hợp đồng hợp tác với ông Đặng Hồng Thảo để đầu tư nuôi tôm công nghệ cao trên thửa đất diện tích 41.217,9m² (thửa 131, tờ bản đồ 16-1) tại xã Vĩnh Trạch Đông, thành phố Bạc Liêu (nay là phường Hiệp Thành, tỉnh Cà Mau) do vợ chồng bà thuê của bà Trương Hoàng Phượng. Theo thỏa thuận, vốn đầu tư dự kiến là 6.000.000.000 đồng, trong đó bà Liễu đứng ra vay ngân hàng 3.000.000.000 đồng, các bên cùng chịu trách nhiệm khoản vay và lãi phát sinh, chi phí trong quá trình đầu tư chia 50/50. Sau khi hợp tác, bà Liễu vay Ngân hàng TMCP Bưu điện Liên Việt 3.500.000.000 đồng và ứng tiền nhiều lần cho ông Thảo tổng cộng 2.352.000.000 đồng (sau bổ sung thành 2.922.000.000 đồng), cùng nhiều khoản vay ngoài và chi phí thức ăn, thuốc thủy sản, nhân công với tổng chi phí bà Liễu kê khai là 11.528.045.184 đồng. Do nuôi tôm thất bại, bà Liễu khởi kiện và khởi kiện bổ sung yêu cầu chấm dứt hợp đồng hợp tác ngày 01/01/2021; buộc ông Thảo và vợ là bà Trương Thị Hoàng Yến liên đới trả lại 50% tổng chi phí (5.764.022.592 đồng), hoàn trả đất và các khoản tiền mượn; tại quá trình giải quyết vụ án bà Liễu không yêu cầu nhận đất mà đồng ý giao công trình trên đất cho ông Thảo hoặc nhận lại công trình theo thỏa thuận.",
+    "Bị đơn ông Đặng Hồng Thảo trình bày: Hợp đồng hợp tác ngày 01/01/2021 là do ông ký theo đề nghị của ông Pháp để bổ sung hồ sơ vay vốn ngân hàng, không phải thỏa thuận thực tế. Thỏa thuận miệng thực tế giữa hai bên là vợ chồng ông Pháp, bà Liễu bỏ toàn bộ vốn đầu tư công trình nuôi tôm, còn ông Thảo góp công sức lao động, kỹ thuật nuôi và đất; chi phí nuôi tôm và lợi nhuận sau khi trừ chi phí được chia 50/50. Quá trình thực hiện, ông đã chi đầu tư xây dựng và chi phí nuôi trồng tổng cộng 3.464.657.000 đồng nhưng chỉ thực nhận từ bà Liễu 2.220.000.000 đồng; doanh thu 04 vụ tôm là 2.557.710.000 đồng do bà Liễu, ông Pháp quản lý. Ông Thảo đồng ý chấm dứt hợp đồng hợp tác nhưng không đồng ý các yêu cầu khởi kiện còn lại của bà Liễu; đồng thời có đơn phản tố và phản tố bổ sung yêu cầu vợ chồng bà Liễu, ông Pháp trả tổng cộng 2.652.953.000 đồng (gồm 1.244.657.000 đồng tiền chênh lệch chi phí, 1.278.855.000 đồng là 50% tiền thu hoạch tôm và 129.441.000 đồng vật tư bổ sung), yêu cầu hủy Hợp đồng thuê đất ngày 01/01/2020 giữa ông Pháp và bà Trương Hoàng Phượng; đối với yêu cầu bồi thường 2.880.000.000 đồng thiệt hại lợi nhuận, ông Thảo không yêu cầu giải quyết trong vụ án này.",
+    "Người có quyền lợi, nghĩa vụ liên quan bà Trương Hoàng Phượng ban đầu có đơn yêu cầu độc lập đề nghị hủy Hợp đồng thuê đất ngày 25/5/2021 giữa bà với ông Đặng Hồng Thảo, nhưng đến ngày 04/7/2025 và tại phiên tòa sơ thẩm đã rút toàn bộ yêu cầu độc lập. Các thành viên hộ gia đình ông Trương Hoàng Triều, bà Lê Thị Na thống nhất giao đất lại cho gia đình và không yêu cầu giải quyết hợp đồng thuê đất trong vụ án này. Chủ hộ kinh doanh Triệu Nghĩ (ông Triệu Thế Anh) xác nhận có bán thức ăn tôm cho ông Pháp, bà Liễu còn nợ 143.000.000 đồng nhưng không yêu cầu giải quyết trong vụ án này."
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tòa án cấp sơ thẩm (Bản án số 55/2025/DS-ST ngày 11/9/2025 của Tòa án nhân dân khu vực 6 – Cà Mau) tuyên xử:",
+    "so_tham_quyet_dinh": [
+      "Chấp nhận một phần yêu cầu khởi kiện của nguyên đơn bà Trần Thị Liễu và một phần yêu cầu phản tố của bị đơn ông Đặng Hồng Thảo.",
+      "Tuyên bố chấm dứt Hợp đồng (thỏa thuận) hợp tác giữa ông Đặng Hồng Thảo với ông Trương Văn Pháp và bà Trần Thị Liễu.",
+      "Buộc ông Đặng Hồng Thảo trả cho bà Trần Thị Liễu và ông Trương Văn Pháp số tiền 1.169.844.365 đồng; ông Thảo được quyền sở hữu các tài sản là công trình nuôi tôm công nghệ cao gắn liền trên thửa đất 131, tờ bản đồ số 16-1.",
+      "Không chấp nhận yêu cầu của bà Liễu về việc yêu cầu ông Thảo trả số tiền 4.594.178.227 đồng; không chấp nhận yêu cầu của ông Thảo đòi bà Liễu và ông Pháp trả 2.652.953.000 đồng.",
+      "Đình chỉ yêu cầu độc lập của bà Trương Hoàng Phượng về hủy Hợp đồng thuê đất ngày 25/5/2021; chấp nhận yêu cầu phản tố bổ sung của ông Thảo hủy Hợp đồng thuê đất ngày 01/01/2020 giữa bà Phượng với ông Pháp; quyết định chi phí thẩm định, định giá và miễn án phí cho các đương sự cao tuổi."
+    ],
+    "so_tham_ghi_chu": [
+      "Sau khi xét xử sơ thẩm, ngày 25/9/2025 ông Đặng Hồng Thảo có đơn kháng cáo; ngày 26/9/2025 bà Trần Thị Liễu và ông Trương Văn Pháp có đơn kháng cáo."
+    ],
+    "phuc_tham_tieu_de": "2. Tòa án cấp phúc thẩm (Bản án số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau) tuyên xử:",
+    "phuc_tham_quyet_dinh": [
+      "Không chấp nhận kháng cáo của ông Trương Văn Pháp và bà Trần Thị Liễu; chấp nhận một phần kháng cáo của ông Đặng Hồng Thảo; sửa Bản án sơ thẩm số 55/2025/DS-ST ngày 11/9/2025.",
+      "Tuyên bố chấm dứt Hợp đồng (thỏa thuận) hợp tác giữa ông Đặng Hồng Thảo với ông Trương Văn Pháp và bà Trần Thị Liễu.",
+      "Không chấp nhận một phần yêu cầu khởi kiện của bà Liễu về việc buộc ông Thảo và bà Yến trả cho bà Liễu, ông Pháp số tiền 5.764.062.592 đồng.",
+      "Ghi nhận sự tự nguyện thỏa thuận giao cho bà Liễu và ông Pháp được quyền sở hữu các tài sản là công trình nuôi tôm công nghệ cao gắn liền trên thửa đất 131.",
+      "Chấp nhận một phần yêu cầu phản tố của ông Đặng Hồng Thảo, buộc bà Trần Thị Liễu và ông Trương Văn Pháp có nghĩa vụ trả cho ông Thảo số tiền 417.257.635 đồng; không chấp nhận phần yêu cầu của ông Thảo đòi bà Liễu, ông Pháp trả 2.235.695.365 đồng.",
+      "Giữ nguyên các quyết định về đình chỉ yêu cầu độc lập của bà Phượng, hủy Hợp đồng thuê đất ngày 01/01/2020, chi phí thẩm định định giá (mỗi bên chịu 662.500 đồng) và miễn án phí sơ thẩm, phúc thẩm cho các đương sự."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Ngày 04/9/2026 và ngày 05/10/2026, bà Trần Thị Liễu và ông Trương Văn Pháp có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Sau khi xét xử phúc thẩm, bà Trần Thị Liễu và ông Trương Văn Pháp có đơn đề nghị kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau với các nội dung chính sau:",
+    "cac_ly_do": [
+      "Thứ nhất, Tòa án cấp phúc thẩm bỏ khoản chi phí đầu tư xây dựng công trình 1.287.102.000 đồng (1/2 của 2.574.204.000 đồng) nhưng vẫn giữ nguyên cách chia đôi doanh thu gộp 04 vụ tôm (2.557.710.000 đồng / 2 = 1.278.855.000 đồng) như một khoản \"lợi nhuận\" giao cho ông Thảo, dẫn đến đảo ngược nghĩa vụ buộc bà Liễu, ông Pháp phải trả cho ông Thảo 417.257.635 đồng trong khi dự án thua lỗ nặng, không có lợi nhuận để chia.",
+      "Thứ hai, Tòa án hai cấp không công nhận hiệu lực Hợp đồng hợp tác ngày 01/01/2021 và không buộc ông Thảo chia 50% nghĩa vụ trả lãi vay ngân hàng là trái với quy định pháp luật.",
+      "Thứ ba, Tòa án cấp phúc thẩm bác đơn ngày 22/7/2026 yêu cầu giám định bổ sung chữ viết \"1. Tỷ\" trong sổ theo dõi (bút lục 516) trên mẫu chữ viết tự nhiên trong hồ sơ là vi phạm Điều 102 Bộ luật Tố tụng dân sự.",
+      "Thứ tư, đề nghị buộc ông Thảo trả lại 1.000.000.000 đồng ký nhận ngày 08/01/2022, trả đủ 1.500.000.000 đồng rút ngày 07/5/2022 và chấp nhận cho bà Liễu, ông Pháp các khoản đã chi cho Đại lý Biên Thu (175.510.000 đồng), Thạch Hưng (247.000.000 đồng), Thạch Thi (567.000.000 đồng) và Thạch Thia (120.524.000 đồng); đồng thời đề nghị tạm đình chỉ thi hành Bản án phúc thẩm."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "A",
+      "ten": "Khang_nghi",
+      "loai": "khang_nghi",
+      "tieu_de_2": "KHÁNG NGHỊ GIÁM ĐỐC THẨM",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Về hiệu lực Hợp đồng hợp tác ngày 01/01/2021 và các khoản tiền giao nhận, chi phí: Tòa án hai cấp xác định Hợp đồng hợp tác ghi ngày 01/01/2021 thực chất được lập để bổ sung hồ sơ vay vốn ngân hàng (do căn cước công dân của ông Pháp trong hợp đồng cấp ngày 10/5/2021 và khoản vay giải ngân từ tháng 12/2021), còn thỏa thuận hợp tác thực tế giữa các bên là thỏa thuận miệng: vợ chồng bà Liễu, ông Pháp chịu vốn đầu tư xây dựng công trình, ông Thảo góp công sức, kỹ thuật và đất, chi phí vận hành và lợi nhuận chia đôi 50/50. Vì vậy, việc không buộc ông Thảo chịu 50% tiền lãi vay ngân hàng là có căn cứ. Đối với khoản 1.000.000.000 đồng ghi \"1. Tỷ\" ngày 08/01/2022 (bút lục 516), ngoài Kết luận giám định số 648/KL-KTHS ngày 10/7/2026 không đủ cơ sở kết luận, bà Liễu không chứng minh được mục đích chi và cũng không kê khai khoản này trong đơn khởi kiện ban đầu, đơn bổ sung cũng như biên bản công khai chứng cứ ngày 09/6/2025. Đối với khoản 1.500.000.000 đồng rút ngày 07/5/2022, sao kê ngân hàng và chứng cứ cho thấy ông Thảo đã nộp lại 1.000.000.000 đồng vào tài khoản bà Liễu nên chỉ buộc ông Thảo chịu trách nhiệm 500.000.000 đồng (cộng 450.000.000 đồng chuyển khoản khác là 950.000.000 đồng) là phù hợp. Các khoản chi cho Đại lý Biên Thu (175.510.000 đồng) và Thạch Hưng, Thạch Thi, Thạch Thia (934.524.000 đồng) đều đã được xác minh trực tiếp qua chủ đại lý và chính quyền địa phương, trùng khớp bảng kê chi của ông Thảo nên Tòa án chấp nhận cho ông Thảo là có cơ sở.",
+          "2) Tuy nhiên, Tòa án cấp phúc thẩm có sai lầm nghiêm trọng trong việc xác định chi phí dự án và phân chia doanh thu/lợi nhuận hợp tác: Theo thỏa thuận hợp tác được chính Bản án phúc thẩm ghi nhận (mục [2.7]), bên bà Liễu và ông Pháp bỏ toàn bộ chi phí đầu tư xây dựng công trình nuôi tôm công nghệ cao (2.574.204.000 đồng), ông Thảo phụ trách kỹ thuật nuôi và đất, thu hoạch trừ hết chi phí, lời chia đôi. Khi chấm dứt hợp tác, hai bên thỏa thuận giao toàn bộ công trình trên đất cho bà Liễu, ông Pháp sở hữu với giá trị còn lại tại thời điểm định giá là 600.000.000 đồng (tức chi phí đầu tư xây dựng thực tế bị khấu hao, thua lỗ riêng phần công trình là 1.974.204.000 đồng). Cùng với tổng chi phí vận hành 04 vụ tôm là 2.261.696.269 đồng (bà Liễu chi 1.396.649.500 đồng, ông Thảo chi 865.046.769 đồng), tổng chi phí toàn bộ dự án lên tới 4.235.900.269 đồng, trong khi tổng doanh thu 04 vụ tôm chỉ đạt 2.557.710.000 đồng — dự án thua lỗ khoảng 1.678.190.269 đồng, hoàn toàn không có lợi nhuận để phân chia.",
+          "3) Thế nhưng, tại mục [2.7] và phần đối trừ nghĩa vụ của Bản án phúc thẩm, sau khi sửa án sơ thẩm để buộc bà Liễu, ông Pháp tự chịu toàn bộ 2.574.204.000 đồng chi phí đầu tư công trình (bỏ khoản 1.287.102.000 đồng mà cấp sơ thẩm buộc ông Thảo phải trả), Tòa án cấp phúc thẩm vẫn giữ nguyên cách chia đôi tổng doanh thu gộp 04 vụ tôm (2.557.710.000 đồng / 2 = 1.278.855.000 đồng) giao cho ông Thảo hưởng, rồi lấy khoản này trừ đi số tiền ông Thảo phải hoàn trả bà Liễu (595.796.000 đồng tiền ứng thừa + 265.801.365 đồng chênh lệch chi phí vận hành = 861.597.365 đồng), từ đó đảo ngược nghĩa vụ buộc bà Liễu, ông Pháp phải trả ngược lại cho ông Thảo 417.257.635 đồng. Việc tách rời hoàn toàn khoản lỗ đầu tư xây dựng công trình phục vụ riêng cho dự án để một mình bà Liễu gánh chịu gần 2 tỷ đồng, trong khi vẫn chia cho ông Thảo phần lãi gộp vận hành từ doanh thu tôm mà không xét lại thỏa thuận chịu lỗ theo quy định tại các Điều 504, 505, 506, 507 Bộ luật Dân sự năm 2015 là không bảo đảm công bằng, mâu thuẫn với chính diễn biến tại phiên tòa phúc thẩm (khi Viện kiểm sát nhân dân tỉnh Cà Mau cũng xác định dự án không có lãi nên không chia lợi nhuận và đề nghị buộc ông Thảo là bên có nghĩa vụ thanh toán). Sai lầm này làm thay đổi hoàn toàn bản chất nghĩa vụ thanh toán của các bên, xâm phạm nghiêm trọng quyền lợi hợp pháp của bà Liễu và ông Pháp, cần kháng nghị theo thủ tục giám đốc thẩm để hủy Bản án phúc thẩm (về phần giải quyết nghĩa vụ thanh toán hợp đồng hợp tác) giao Tòa án nhân dân tỉnh Cà Mau xét xử phúc thẩm lại."
+        ],
+        "de_xuat_chot": "Kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau theo hướng hủy Bản án phúc thẩm (về phần giải quyết nghĩa vụ thanh toán hợp đồng hợp tác) để xét xử phúc thẩm lại; đồng thời tạm đình chỉ thi hành Bản án phúc thẩm nêu trên cho đến khi có quyết định giám đốc thẩm.",
+        "quyet_dinh_khang_nghi": [
+          "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau về vụ án \"Tranh chấp hợp đồng hợp tác\" giữa nguyên đơn là bà Trần Thị Liễu với bị đơn là ông Đặng Hồng Thảo.",
+          "2. Đề nghị Tòa án nhân dân tối cao xét xử giám đốc thẩm theo hướng hủy Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau về phần giải quyết nghĩa vụ thanh toán hợp đồng hợp tác, giao hồ sơ vụ án cho Tòa án nhân dân tỉnh Cà Mau xét xử phúc thẩm lại theo đúng quy định của pháp luật.",
+          "3. Tạm đình chỉ thi hành Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau cho đến khi có quyết định giám đốc thẩm."
+        ]
+      },
+      "xet_thay": [
+        "[1]. Về hiệu lực Hợp đồng hợp tác ngày 01/01/2021 và các khoản tiền giao nhận, chi phí: Tòa án hai cấp xác định Hợp đồng hợp tác ghi ngày 01/01/2021 được lập nhằm bổ sung hồ sơ vay vốn ngân hàng (CCCD của ông Pháp cấp ngày 10/5/2021, giải ngân từ tháng 12/2021), thực tế các bên thỏa thuận miệng về việc bà Liễu, ông Pháp chịu vốn đầu tư công trình, ông Thảo góp công sức kỹ thuật và đất, chi phí vận hành và lợi nhuận chia 50/50. Do đó, việc không buộc ông Thảo chịu 50% tiền lãi vay ngân hàng là có căn cứ. Tương tự, các khoản 1.000.000.000 đồng tại bút lục 516, 500.000.000 đồng trong khoản rút ngày 07/5/2022 và các khoản chi cho Đại lý Biên Thu (175.510.000 đồng), Thạch Hưng, Thạch Thi, Thạch Thia (934.524.000 đồng) đã được Tòa án hai cấp thu thập, xác minh và đánh giá phù hợp chứng cứ khách quan.",
+        "[2]. Tuy nhiên, Tòa án cấp phúc thẩm có sai lầm nghiêm trọng trong việc hạch toán chi phí đầu tư dự án và phân chia doanh thu/lợi nhuận hợp tác theo các Điều 504, 505, 506, 507 Bộ luật Dân sự năm 2015: Theo thỏa thuận hợp tác được ghi nhận tại mục [2.7] Bản án phúc thẩm, bên bà Liễu, ông Pháp đầu tư xây dựng công trình nuôi tôm công nghệ cao (2.574.204.000 đồng), ông Thảo phụ trách kỹ thuật và đất, thu hoạch trừ hết chi phí, lời chia đôi. Khi chấm dứt hợp tác, hai bên thỏa thuận giao toàn bộ công trình cho bà Liễu, ông Pháp sở hữu với giá trị còn lại là 600.000.000 đồng (phần khấu hao, lỗ đầu tư xây dựng là 1.974.204.000 đồng). Cộng với chi phí vận hành 04 vụ tôm là 2.261.696.269 đồng, tổng chi phí dự án lên tới 4.235.900.269 đồng trong khi tổng doanh thu 04 vụ tôm chỉ đạt 2.557.710.000 đồng, tức dự án bị lỗ 1.678.190.269 đồng và không phát sinh lợi nhuận.",
+        "[3]. Sau khi sửa án sơ thẩm để buộc bà Liễu, ông Pháp tự chịu toàn bộ 2.574.204.000 đồng chi phí đầu tư xây dựng (bỏ khoản 1.287.102.000 đồng mà sơ thẩm buộc ông Thảo trả), Tòa án cấp phúc thẩm lại tiếp tục chia đôi tổng doanh thu gộp 04 vụ tôm (1.278.855.000 đồng) cho ông Thảo hưởng và đối trừ với 861.597.365 đồng ông Thảo phải hoàn trả bà Liễu (595.796.000 đồng tiền ứng thừa và 265.801.365 đồng chênh lệch chi phí vận hành), dẫn tới đảo ngược nghĩa vụ buộc bà Liễu, ông Pháp phải trả ngược cho ông Thảo 417.257.635 đồng. Việc tách rời phần lỗ đầu tư xây dựng bắt một bên chịu 100% nhưng vẫn chia cho bên kia phần lãi gộp từ doanh thu tôm là không đúng thỏa thuận, mâu thuẫn nội tại và trái với bản chất cùng hưởng lợi, cùng chịu rủi ro của hợp đồng hợp tác, cần phải hủy Bản án phúc thẩm về phần nghĩa vụ thanh toán để xét xử phúc thẩm lại."
+      ]
+    },
+    {
+      "ma": "B",
+      "ten": "Tra_loi_don",
+      "loai": "tra_loi_don",
+      "tieu_de_2": "THÔNG BÁO GIẢI QUYẾT ĐƠN ĐỀ NGHỊ GIÁM ĐỐC THẨM",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Về hiệu lực Hợp đồng hợp tác ngày 01/01/2021 và nghĩa vụ trả lãi vay ngân hàng: Hồ sơ vụ án thể hiện căn cước công dân của ông Trương Văn Pháp ghi trong hợp đồng cấp ngày 10/5/2021 và khoản vay tại Ngân hàng TMCP Bưu điện Liên Việt giải ngân từ tháng 12/2021, chứng tỏ hợp đồng ghi ngày 01/01/2021 được lập nhằm hoàn thiện thủ tục vay vốn ngân hàng, không phản ánh thời điểm và nội dung thỏa thuận hợp tác thực tế. Hai cấp Tòa án xác định các bên thỏa thuận miệng về việc bà Liễu, ông Pháp bỏ vốn đầu tư xây dựng công trình, ông Thảo góp công sức kỹ thuật và đất, chi phí nuôi tôm và lợi nhuận chia 50/50 nên không buộc ông Thảo chịu 50% tiền lãi vay ngân hàng là có căn cứ.",
+          "2) Về khoản 1.000.000.000 đồng ngày 08/01/2022 (bút lục 516), khoản 1.500.000.000 đồng rút ngày 07/5/2022 và các khoản chi của ông Thảo: Ngoài Kết luận giám định số 648/KL-KTHS ngày 10/7/2026 không đủ cơ sở kết luận chữ viết \"1. Tỷ\" là của ông Thảo, bản thân bà Liễu không chứng minh được mục đích chi của khoản tiền lớn này và không kê khai trong đơn khởi kiện ban đầu, đơn bổ sung cũng như biên bản công khai chứng cứ ngày 09/6/2025; do đó việc cấp phúc thẩm không chấp nhận yêu cầu giám định bổ sung/lại và bác yêu cầu đòi 1.000.000.000 đồng là có cơ sở. Đối với khoản 1.500.000.000 đồng ngày 07/5/2022, sao kê tài khoản chứng minh ông Thảo đã nộp lại 1.000.000.000 đồng vào tài khoản của bà Liễu nên chỉ buộc ông Thảo chịu trách nhiệm 500.000.000 đồng là đúng thực tế. Các khoản chi cho Đại lý Biên Thu (175.510.000 đồng) và Thạch Hưng, Thạch Thi, Thạch Thia (934.524.000 đồng) đã được xác minh trực tiếp qua chủ đại lý và Trưởng ấp sở tại, phù hợp bảng kê của ông Thảo nên Tòa án chấp nhận cho ông Thảo là có căn cứ.",
+          "3) Về cách tính doanh thu và chi phí vận hành của Tòa án cấp phúc thẩm: Theo thỏa thuận miệng được Tòa án hai cấp công nhận, bà Liễu và ông Pháp chịu vốn đầu tư xây dựng công trình (và khi chấm dứt hợp tác đã nhận lại toàn bộ công trình gắn liền với đất trị giá 600.000.000 đồng), còn chi phí vận hành 04 vụ tôm (2.261.696.269 đồng) và doanh thu 04 vụ tôm (2.557.710.000 đồng) được chia đôi 50/50. Về mặt số học khâu vận hành, ông Thảo đã bị buộc hoàn trả phần chênh lệch chi phí vận hành còn thiếu (265.801.365 đồng để đủ 50% là 1.130.848.134 đồng) và hoàn trả tiền ứng xây dựng còn thừa (595.796.000 đồng), tổng cộng 861.597.365 đồng; sau đó đối trừ với 50% doanh thu thu hoạch (1.278.855.000 đồng), kết quả bà Liễu, ông Pháp phải trả cho ông Thảo 417.257.635 đồng. Thực chất khâu nuôi trồng có lãi gộp vận hành 296.013.731 đồng (chia đôi là 148.006.866 đồng). Tuy nhiên, Bản án phúc thẩm có thiếu sót về cách diễn đạt khi gọi 1.278.855.000 đồng là \"lợi nhuận\" (thực chất là 1/2 doanh thu đã đối trừ riêng 1/2 chi phí vận hành) và sai sót số học 40.000 đồng ở phần quyết định không chấp nhận yêu cầu khởi kiện của bà Liễu (ghi 5.764.062.592 đồng thay vì 5.764.022.592 đồng), nhưng các thiếu sót này không làm thay đổi nghĩa vụ thanh toán 417.257.635 đồng nên không cần thiết phải kháng nghị (Tòa án cấp phúc thẩm cần rút kinh nghiệm và đính chính số liệu theo Điều 268 Bộ luật Tố tụng dân sự)."
+        ],
+        "de_xuat_chot": "Không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau; ban hành Thông báo giải quyết đơn trả lời cho bà Trần Thị Liễu và ông Trương Văn Pháp."
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề nghị xem xét theo thủ tục giám đốc thẩm của bà Trần Thị Liễu và ông Trương Văn Pháp đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau về vụ án \"Tranh chấp hợp đồng hợp tác\" giữa nguyên đơn là bà Trần Thị Liễu với bị đơn là ông Đặng Hồng Thảo.",
+        "Sau khi nghiên cứu đơn và hồ sơ vụ án, Tòa án nhân dân tối cao thấy rằng:",
+        "Thứ nhất, về hiệu lực Hợp đồng hợp tác ngày 01/01/2021 và khoản lãi vay ngân hàng: Căn cứ tài liệu, chứng cứ trong hồ sơ (CCCD của ông Trương Văn Pháp ghi trong hợp đồng cấp ngày 10/5/2021, khoản vay ngân hàng giải ngân từ tháng 12/2021), có cơ sở xác định văn bản hợp đồng ngày 01/01/2021 được lập nhằm bổ sung hồ sơ vay vốn ngân hàng; thỏa thuận hợp tác thực tế giữa các bên là vợ chồng bà Liễu, ông Pháp chịu vốn đầu tư công trình, ông Thảo góp công sức, kỹ thuật và đất, chi phí nuôi tôm và doanh thu chia 50/50. Do đó, Tòa án hai cấp không buộc ông Thảo chịu 50% tiền lãi vay ngân hàng là có căn cứ.",
+        "Thứ hai, về các khoản tiền giao nhận và chi phí tranh chấp: Đối với khoản 1.000.000.000 đồng ghi \"1. Tỷ\" ngày 08/01/2022 tại bút lục 516, Kết luận giám định số 648/KL-KTHS ngày 10/7/2026 kết luận không đủ cơ sở xác định là chữ viết của ông Thảo, đồng thời bà Liễu không chứng minh được mục đích chi và không kê khai trong đơn khởi kiện ban đầu, đơn bổ sung cũng như biên bản công khai chứng cứ ngày 09/6/2025 nên không có cơ sở chấp nhận. Đối với khoản 1.500.000.000 đồng rút ngày 07/5/2022, sao kê tài khoản ngân hàng thể hiện ông Thảo đã nộp lại 1.000.000.000 đồng vào tài khoản của bà Liễu nên chỉ buộc ông Thảo chịu trách nhiệm 500.000.000 đồng là đúng thực tế. Các khoản chi cho Đại lý Biên Thu (175.510.000 đồng) và Thạch Hưng, Thạch Thi, Thạch Thia (934.524.000 đồng) đã được Tòa án xác minh hợp pháp, phù hợp chứng cứ và bảng kê chi của ông Thảo.",
+        "Thứ ba, về hạch toán chi phí nuôi tôm và tiền thu hoạch 04 vụ tôm: Bà Liễu và ông Pháp đã nhận lại toàn bộ công trình nuôi tôm gắn liền với đất trị giá 600.000.000 đồng theo thỏa thuận tại phiên tòa phúc thẩm. Đối với khâu vận hành nuôi trồng, tổng chi phí 2.261.696.269 đồng đã được chia đôi (mỗi bên chịu 1.130.848.134 đồng, buộc ông Thảo bù 265.801.365 đồng cùng 595.796.000 đồng tiền ứng xây dựng còn thừa, tổng cộng 861.597.365 đồng) trước khi đối trừ với 50% doanh thu 04 vụ tôm là 1.278.855.000 đồng, dẫn đến nghĩa vụ bà Liễu, ông Pháp phải trả cho ông Thảo 417.257.635 đồng là đúng quy định pháp luật.",
+        "Vì các lẽ trên, Tòa án nhân dân tối cao không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của Tòa án nhân dân tỉnh Cà Mau. Tòa án nhân dân tối cao thông báo để bà Trần Thị Liễu và ông Trương Văn Pháp biết."
+      ]
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_tom_tat": [
+      "Hồ sơ vụ án \"Tranh chấp hợp đồng hợp tác\" giữa nguyên đơn bà Trần Thị Liễu (sn 1961) và bị đơn ông Đặng Hồng Thảo (sn 1963), người liên quan ông Trương Văn Pháp (sn 1960), bà Trương Thị Hoàng Yến, bà Trương Hoàng Phượng và hộ gia đình ông Trương Hoàng Triều, bà Lê Thị Na.",
+      "Khóa luật nội dung: BLDS 2015 (Đ.117, 124, 504–512), Luật HNGĐ 2014 (Đ.27, 37), Luật Đất đai 2013.",
+      "Khóa luật tố tụng: BLTTDS 2015 (sđbs 2025), NQ 01/2025/NQ-HĐTP (Auto-Trigger sau mốc 01/7/2025), NQ 326/2016/UBTVQH14, Quy chế 75 / TB 383 / TB 679."
+    ],
+    "buoc_2_tham_quyen": [
+      "Có 02 đơn đề nghị GĐT (số 10699 ngày 04/9/2026 và số 16706 ngày 05/10/2026); không có công văn chuyển đơn; đã rút hồ sơ gốc đầy đủ bút lục (282 trang).",
+      "Bản án bị khiếu nại là Bản án phúc thẩm số 533/2026/DS-PT ngày 13/8/2026 của TAND tỉnh Cà Mau (xét xử PT đối với Bản án ST số 55/2025/DS-ST ngày 11/9/2025 của TAND Khu vực 6 – Cà Mau). Còn thời hiệu và thuộc thẩm quyền giải quyết GĐT của Chánh án TANDTC theo NQ 01/2025/NQ-HĐTP."
+    ],
+    "buoc_2_tinh_trang_tha": "Chưa rõ tình trạng thi hành án (người gửi đơn có đề nghị tạm đình chỉ thi hành Bản án phúc thẩm).",
+    "buoc_3_timeline": [
+      "01/01/2020: Ông Pháp ký HĐ thuê 41.217,9 m² đất với bà Phượng.",
+      "01/01/2021: Lập văn bản HĐ hợp tác (thực tế thỏa thuận miệng và giải ngân từ tháng 12/2021).",
+      "25/5/2021: Bà Phượng ký HĐ thuê đất với ông Thảo tại UBND xã Vĩnh Trạch Đông.",
+      "11/12/2021 – 4/2023: Giao nhận tiền ứng, đầu tư xây dựng công trình và nuôi 04 vụ tôm (doanh thu 2.557.710.000 đồng).",
+      "24/4/2023: TAND TP Bạc Liêu thụ lý sơ thẩm số 186/2023/TLST-DS; 01/7/2025 chuyển tiếp TAND Khu vực 6 – Cà Mau.",
+      "11/9/2025: Bản án sơ thẩm số 55/2025/DS-ST buộc ông Thảo trả bà Liễu, ông Pháp 1.169.844.365 đồng.",
+      "10/7/2026: KLGĐ số 648/KL-KTHS kết luận không đủ cơ sở xác định chữ viết \"1. Tỷ\" tại BL 516 là của ông Thảo.",
+      "13/8/2026: Bản án phúc thẩm số 533/2026/DS-PT sửa án sơ thẩm, buộc bà Liễu, ông Pháp trả ông Thảo 417.257.635 đồng.",
+      "04/9/2026 & 05/10/2026: Bà Liễu, ông Pháp nộp đơn đề nghị giám đốc thẩm."
+    ],
+    "buoc_4_bon_tru_cot": [
+      "Trụ cột 1 (Tố tụng & Thẩm quyền): Chuyển tiếp đúng thẩm quyền theo NQ 01/2025/NQ-HĐTP; đưa đủ người tham gia tố tụng; đình chỉ yêu cầu độc lập đã rút của bà Phượng; bác giám định bổ sung/lại Đ.102 BLTTDS chưa làm thay đổi bản chất khoản 1 tỷ.",
+      "Trụ cột 2 (Chứng cứ): Khoản 1 tỷ (BL 516), 500 triệu (trong 1,5 tỷ ngày 07/5/2022), Biên Thu (175,51 triệu), Thạch Hưng/Thi/Thia (934,524 triệu) được thu thập, xác minh đầy đủ qua sao kê, KLGĐ và chính quyền địa phương.",
+      "Trụ cột 3 (Nội dung): Sai lầm nghiêm trọng của Bản án PT khi buộc bà Liễu chịu 100% chi phí đầu tư công trình (2.574.204.000 đ, thực lỗ 1.974.204.000 đ sau trừ 600 tr tài sản) nhưng vẫn chia đôi doanh thu gộp 2.557.710.000 đ cho ông Thảo hưởng (1.278.855.000 đ), đảo ngược nghĩa vụ thành bà Liễu trả ông Thảo 417.257.635 đ trong khi dự án lỗ 1.678.190.269 đ.",
+      "Trụ cột 4 (Quyết định & Số học): Tiền ứng 3.170.000.000 đ - xây dựng 2.574.204.000 đ = 595.796.000 đ; chi phí vận hành 2.261.696.269 đ / 2 = 1.130.848.134 đ (Thảo bù 265.801.365 đ); miễn án phí người cao tuổi đúng NQ 326/2016. Phát hiện sai số học 40.000 đ tại quyết định không chấp nhận của PT (ghi 5.764.062.592 đ thay vì 5.764.022.592 đ)."
+    ],
+    "buoc_5_phan_bien_nguoc": [
+      "Lập luận phản biện bảo vệ PT: Có thể tách vốn đầu tư cố định (bà Liễu góp và nhận lại công trình 600 tr) khỏi chi phí vận hành (2.261.696.269 đ) và doanh thu (2.557.710.000 đ), khi đó khâu vận hành có lãi gộp 296.013.731 đ chia đôi mỗi bên 148.006.866 đ; Bản án PT chỉ diễn đạt nhầm \"lợi nhuận\" thay vì \"1/2 doanh thu\".",
+      "Phản bác lại để bảo vệ Kháng nghị: Công trình ao nuôi tôm công nghệ cao chỉ phục vụ duy nhất dự án này và mất giá gần 2 tỷ đồng sau 04 vụ; thỏa thuận được PT ghi nhận là \"trừ hết chi phí, lời chia đôi\" chứ không tách riêng khấu hao đầu tư bắt một bên chịu 100% lỗ vốn. Việc đảo ngược nghĩa vụ hơn 1,27 tỷ đồng trái cả đề nghị của VKS PT cần Hội đồng GĐT xem xét lại."
+    ],
+    "buoc_5_du_thao_y_kien_tham_phan": [
+      "Phương án 1 (Ưu tiên): Nhất trí đề xuất của Thẩm tra viên, trình Chánh án TANDTC ban hành Quyết định kháng nghị giám đốc thẩm hủy Bản án phúc thẩm số 533/2026/DS-PT (về phần giải quyết nghĩa vụ thanh toán) giao TAND tỉnh Cà Mau xét xử phúc thẩm lại và tạm đình chỉ thi hành án.",
+      "Phương án 2 (Dự phòng): Trường hợp Tổ Thẩm phán thống nhất quan điểm tách riêng vốn đầu tư cố định và chi phí vận hành, nhất trí ban hành Thông báo giải quyết đơn không kháng nghị và lưu ý Tòa án cấp phúc thẩm rút kinh nghiệm, đính chính số liệu 40.000 đồng theo Điều 268 BLTTDS."
+    ]
+  },
+  "muc_4_de_xuat": {
+    "noi_dung_phan_tich": [],
+    "_phan_tich_from_kn": false,
+    "de_xuat_chot": "",
+    "du_thao_y_kien_tham_phan": [],
+    "cac_muc_phan_tich": []
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "dia_danh": "Hà Nội",
+    "ngay_trinh": "17",
+    "thang_trinh": "12",
+    "nam_trinh": "2026",
+    "loai_vu_an": "dân sự",
+    "quan_he_tranh_chap": "Tranh chấp quyền sử dụng đất",
+    "tieu_de_vu_an": "Tranh chấp quyền sử dụng đất",
+    "loai_ban_an_st": "dân sự sơ thẩm",
+    "so_ba_st": "141/2026/DS-ST",
+    "ngay_ba_st": "30/03/2026",
+    "toa_an_st": "Tòa án nhân dân Khu vực 1 - Cần Thơ",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "so_ba_pt": "965/2026/DS-PT",
+    "ngay_ba_pt": "07/08/2026",
+    "toa_an_pt": "Tòa án nhân dân thành phố Cần Thơ",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tkv": "[CẦN ĐIỀN HỌ TÊN THẨM TRA VIÊN]",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "ho_ten_tham_phan": "Thẩm phán Thái",
+    "da_rut_ho_so": true,
+    "toa_an_tinh": "Tòa án nhân dân thành phố Cần Thơ",
+    "toa_an_huyen": "Tòa án nhân dân Khu vực 1 - Cần Thơ",
+    "co_quan_thads": "Thi hành án dân sự thành phố Cần Thơ",
+    "vu_vksndtc": "Vụ 9 - Viện kiểm sát nhân dân tối cao",
+    "ngay_ky": "17",
+    "thang_ky": "12",
+    "nam_ky": "2026",
+    "che_do_rut_gon": false
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Cụ Nguyễn Văn Ba",
+        "nam_sinh": "1929 (chết ngày 09/12/2024)",
+        "dia_chi": "118/9/38 Trần Phú, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "mo_ta": "Cụ Nguyễn Văn Ba, sinh năm 1929 (chết ngày 09/12/2024), địa chỉ: 118/9/38 Trần Phú, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "dai_dien": []
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Ông Phan Minh Sang",
+        "nam_sinh": "1979",
+        "dia_chi": "206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "mo_ta": "Ông Phan Minh Sang, sinh năm 1979, địa chỉ: 206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Kim Thúy",
+        "nam_sinh": "1983",
+        "dia_chi": "206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "mo_ta": "Bà Nguyễn Thị Kim Thúy, sinh năm 1983, địa chỉ: 206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "dai_dien": []
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Bà Lại Thị Lệ Thùy",
+        "nam_sinh": "1957",
+        "dia_chi": "206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "mo_ta": "Bà Lại Thị Lệ Thùy, sinh năm 1957, địa chỉ: 206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [
+      {
+        "vai_tro": "Người kế thừa quyền, nghĩa vụ tố tụng của nguyên đơn",
+        "thong_tin": "Ông Nguyễn Văn Cọp, sinh năm 1974 và bà Nguyễn Thị Mỹ Châu, sinh năm 1968;",
+        "dia_chi": "118/9/38 Trần Phú, khu vực 1, phường Cái Khế, thành phố Cần Thơ",
+        "mo_ta": "Ông Nguyễn Văn Cọp, sinh năm 1974 và bà Nguyễn Thị Mỹ Châu, sinh năm 1968; địa chỉ: 118/9/38 Trần Phú, khu vực 1, phường Cái Khế, thành phố Cần Thơ"
+      }
+    ],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy",
+    "dia_chi_nguoi_gui": "206/41/11/1/2 Trần Phú (Sông Hậu), tổ 10, khu vực 1, phường Cái Khế, thành phố Cần Thơ"
+  },
+  "muc_1_tom_tat": [
+    {
+      "tieu_de": "Theo đơn khởi kiện ngày 31/7/2024 và quá trình giải quyết vụ án, nguyên đơn trình bày:",
+      "doan_van": [
+        "Năm 1970, cụ Nguyễn Văn Ba được dượng là cụ Tạ Văn Chức tặng cho phần đất tại Cồn Cái Khế (nay thuộc khu vực 1, phường Cái Khế, thành phố Cần Thơ). Cụ Ba quản lý, sử dụng ổn định, thực hiện nghĩa vụ thuế nông nghiệp từ năm 1976 và đứng tên kê khai tại Sổ mục kê năm 2000 đối với thửa đất số 154 (diện tích 660,5 m²) và thửa đất số 155 (diện tích 1.439,4 m²), tờ bản đồ số 69 (nay thuộc thửa 42, tờ bản đồ số 01). Do khu vực bị quy hoạch treo từ năm 1979 nên phần đất chưa được cấp giấy chứng nhận quyền sử dụng đất.",
+        "Năm 2011, cụ Ba cho vợ chồng cháu là ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy tạm mượn khoảng 48 m² đất để cất 04 căn nhà trọ cho thuê, hai bên thỏa thuận miệng nếu Nhà nước thu hồi giải tỏa thì ông Sang nhận tiền bồi thường tài sản trên đất, cụ Ba nhận tiền bồi thường về đất. Năm 2018, thực hiện dự án Đường Sông Hậu, Ủy ban nhân dân quận Ninh Kiều ban hành Quyết định số 8031/QĐ-UBND ngày 24/12/2018 thu hồi 35,2 m² đất (03 căn nhà trọ), cụ Ba nhận 77.830.000 đồng tiền bồi thường đất, còn ông Sang nhận 75.000.000 đồng tiền bồi thường vật kiến trúc. Ngày 02/01/2021, ông Nguyễn Văn Cọp (con ruột cụ Ba) giao thêm cho ông Sang 25.000.000 đồng để hỗ trợ tháo dỡ căn nhà trọ còn lại trả đất nhưng ông Sang không thực hiện.",
+        "Trong vụ án trước (giải quyết tại Bản án dân sự sơ thẩm số 242/2022/DS-ST ngày 16/11/2022 của Tòa án nhân dân quận Ninh Kiều và Bản án dân sự phúc thẩm số 160/2023/DS-PT ngày 17/4/2023 của Tòa án nhân dân thành phố Cần Thơ), căn cứ Bản trích đo địa chính số 140/TTKTTNMT ngày 26/9/2022, Tòa án mới buộc ông Sang và bà Thúy tháo dỡ nhà, trả lại cho cụ Ba phần đất diện tích 22,7 m² tại vị trí P và đã cưỡng chế thi hành án xong ngày 22/8/2023. Phần đất còn lại diện tích 41,2 m² tại vị trí O (nay xác định là vị trí A theo Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025) vợ chồng ông Sang tiếp tục chiếm giữ, xây dựng sửa chữa thành nhà cấp 4. Nay nguyên đơn (do ông Nguyễn Văn Cọp làm người giám hộ; sau khi cụ Ba mất ngày 09/12/2024 thì những người kế thừa quyền, nghĩa vụ tố tụng là ông Nguyễn Văn Cọp và bà Nguyễn Thị Mỹ Châu tiếp tục tham gia tố tụng) yêu cầu buộc ông Sang và bà Thúy tháo dỡ nhà, di dời vật dụng trả lại phần đất diện tích 41,2 m² nêu trên."
+      ]
+    },
+    {
+      "tieu_de": "Bị đơn ông Phan Minh Sang, bà Nguyễn Thị Kim Thúy và người có quyền lợi, nghĩa vụ liên quan bà Lại Thị Lệ Thùy trình bày:",
+      "doan_van": [
+        "Bị đơn không có yêu cầu phản tố, bà Lại Thị Lệ Thùy không có yêu cầu độc lập. Bị đơn và bà Thùy thống nhất cho rằng phần đất tranh chấp 41,2 m² thuộc khuôn viên 01 căn nhà và 01 công đất vườn do cha mẹ bị đơn (ông Phan Quế và bà Lại Thị Lệ Thùy) nhận sang nhượng của ông Nguyễn Thanh Cao và bà Phan Thị Mẹo theo Tờ sang nhượng ngày 22/11/1974, sau đó cha mẹ lập Giấy ủy quyền giao cho ông Sang quản lý, sử dụng ổn định từ trước đến nay. Bị đơn cho rằng phần đất tranh chấp đã được giải quyết trong vụ án trước nên nguyên đơn không có quyền khởi kiện lại, đồng thời bác bỏ giá trị Sổ mục kê năm 2000, Biên bản xác minh ngày 06/02/2020 và Giấy giao nhận tiền 25.000.000 đồng ngày 02/01/2021, đề nghị bác toàn bộ yêu cầu khởi kiện của nguyên đơn."
+      ]
+    }
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tại Bản án dân sự sơ thẩm số 141/2026/DS-ST ngày 30/03/2026 (được sửa chữa, bổ sung theo Quyết định số 276/2026/QĐ-SCBSBA ngày 15/09/2026), Tòa án nhân dân Khu vực 1 - Cần Thơ quyết định:",
+    "so_tham_quyet_dinh": [
+      "Chấp nhận yêu cầu khởi kiện của nguyên đơn cụ Nguyễn Văn Ba (có người kế thừa quyền, nghĩa vụ tố tụng là ông Nguyễn Văn Cọp và bà Nguyễn Thị Mỹ Châu).",
+      "Buộc ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy có trách nhiệm tháo dỡ nhà, di dời các vật dụng trả lại cho ông Nguyễn Văn Cọp và bà Nguyễn Thị Mỹ Châu phần đất có diện tích 41,2 m² (loại đất CLN) tại vị trí A theo Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025 của Văn phòng Đăng ký đất đai thành phố Cần Thơ, thuộc một phần thửa 86A và thửa 98A, tờ bản đồ số 116, khu vực 1, phường Cái Khế, thành phố Cần Thơ.",
+      "Về án phí dân sự sơ thẩm: Ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy phải chịu 39.660.000 đồng (tính có giá ngạch trên giá trị đất định giá 922.000.000 đồng). Về chi phí tố tụng: Ông Sang và bà Thúy phải trả lại cho ông Nguyễn Văn Cọp 19.300.000 đồng."
+    ],
+    "so_tham_ghi_chu": [
+      "Sau khi xét xử sơ thẩm, bị đơn ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy có đơn kháng cáo toàn bộ bản án sơ thẩm."
+    ],
+    "phuc_tham_tieu_de": "2. Tại Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 (được sửa chữa, bổ sung theo Quyết định số 259/QĐ-SCBSBA ngày 16/09/2026), Tòa án nhân dân thành phố Cần Thơ quyết định:",
+    "phuc_tham_quyet_dinh": [
+      "Không chấp nhận kháng cáo của bị đơn ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy; giữ nguyên Bản án dân sự sơ thẩm số 141/2026/DS-ST ngày 30/03/2026 của Tòa án nhân dân Khu vực 1 - Cần Thơ.",
+      "Án phí dân sự phúc thẩm: Ông Sang và bà Thúy mỗi người phải chịu 300.000 đồng (khấu trừ tiền tạm ứng án phí đã nộp)."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Sau khi xét xử phúc thẩm, ngày 04/09/2026, bị đơn ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Tại đơn đề nghị giám đốc thẩm ngày 04/09/2026, ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy cho rằng Tòa án hai cấp vi phạm nghiêm trọng thủ tục tố tụng và đánh giá chứng cứ không khách quan với các lý do:",
+    "cac_ly_do": [
+      "- Phần đất tranh chấp diện tích 41,2 m² đã được giải quyết bằng Bản án dân sự sơ thẩm số 242/2022/DS-ST và Bản án dân sự phúc thẩm số 160/2023/DS-PT đã có hiệu lực pháp luật (chỉ buộc trả 22,7 m² tại vị trí P), nay Tòa án thụ lý giải quyết lại là vi phạm điểm c khoản 1 Điều 192 và điểm g khoản 1 Điều 217 Bộ luật Tố tụng dân sự năm 2015.",
+      "- Nguồn gốc đất tranh chấp do cha mẹ bị đơn sang nhượng hợp pháp từ năm 1974 (Tờ sang nhượng ngày 22/11/1974) và ủy quyền cho bị đơn sử dụng ổn định; nguyên đơn không có giấy tờ hợp pháp về quyền sử dụng đất (Sổ mục kê năm 2000 không phải căn cứ xác lập quyền sử dụng đất).",
+      "- Tòa án hai cấp suy đoán bất lợi từ Biên bản xác minh ngày 06/02/2020 và Giấy giao tiền 25.000.000 đồng ngày 02/01/2021 để cho rằng bị đơn thừa nhận mượn đất là không đúng bản chất sự việc."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "ten": "Tra_loi_don",
+      "loai": "tra_loi_don",
+      "mo_ta": "Không kháng nghị giám đốc thẩm; trả lời đơn cho ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy (kèm nêu rút kinh nghiệm về án phí dân sự sơ thẩm).",
+      "che_do_rut_gon": false,
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Nguồn gốc phần đất tranh chấp diện tích 41,2 m² (vị trí A theo Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025, trước đây là vị trí O tại Bản trích đo địa chính số 140/TTKTTNMT ngày 26/9/2022) nằm trong tổng diện tích đất do cụ Nguyễn Văn Ba kê khai, thực hiện nghĩa vụ thuế nông nghiệp từ năm 1976–1977 (BL 323–324) và đứng tên tại Sổ mục kê năm 2000. Tại Biên bản xác minh ngày 06/02/2020 của Ủy ban nhân dân phường Cái Khế (BL 217–218), chính ông Phan Minh Sang đã trực tiếp ký xác nhận nội dung: “Nguồn gốc 06 phòng trọ trong đó có 03 phòng xây dựng trên đất ông Nguyễn Văn Ba... Thời điểm xây dựng vào năm 2012 do tôi tự xây dựng và cho thuê trọ đến nay”. Quá trình thực hiện dự án Đường Sông Hậu năm 2018, Nhà nước thu hồi 35,2 m² đất xây dựng 03 căn nhà trọ và bồi thường tiền đất 77.830.000 đồng cho cụ Ba, còn ông Sang chỉ nhận 75.000.000 đồng tiền bồi thường vật kiến trúc và không tranh chấp; đến ngày 02/01/2021, ông Sang tiếp tục nhận 25.000.000 đồng do ông Nguyễn Văn Cọp hỗ trợ để tháo dỡ phần nhà trọ còn lại trả đất (BL 01).",
+          "Đối với ý kiến của ông Sang và bà Thúy cho rằng phần đất 41,2 m² đã được giải quyết tại Bản án dân sự sơ thẩm số 242/2022/DS-ST và Bản án dân sự phúc thẩm số 160/2023/DS-PT nên không được thụ lý lại là không có cơ sở, bởi lẽ hai bản án nêu trên chỉ giải quyết và tuyên buộc bị đơn trả lại 22,7 m² đất tại vị trí P của Bản trích đo địa chính số 140/TTKTTNMT, chưa xem xét, giải quyết đối với phần đất 41,2 m² tại vị trí O (nay là vị trí A). Phía bị đơn viện dẫn Tờ sang nhượng 01 căn nhà và 01 công vườn ngày 22/11/1974 (BL 320) nhưng không chứng minh được ranh giới 41,2 m² tranh chấp nằm trong phần đất sang nhượng này; thực tế đất của ông Sang và bà Lại Thị Lệ Thùy đã được đo đạc, thu hồi và bồi thường riêng biệt tại các thửa 32, 33, 40 (BL 214, 233). Do đó, Tòa án hai cấp chấp nhận yêu cầu khởi kiện của nguyên đơn, buộc ông Sang và bà Thúy tháo dỡ nhà, di dời vật dụng trả lại 41,2 m² đất là có căn cứ, đúng pháp luật.",
+          "Tuy nhiên, trong vụ án này Tòa án hai cấp chỉ giải quyết tranh chấp quyền sử dụng đất của ai, không xem xét giải quyết giá trị tài sản nhưng lại buộc bị đơn chịu án phí dân sự sơ thẩm có giá ngạch là 39.660.000 đồng (thay vì án phí không có giá ngạch 300.000 đồng theo quy định tại điểm a khoản 2 Điều 27 Nghị quyết số 326/2016/UBTVQH14 ngày 30/12/2016 của Ủy ban Thường vụ Quốc hội) là có thiếu sót, cần rút kinh nghiệm. Do thiếu sót này chỉ về án phí, không làm thay đổi bản chất đường lối giải quyết nội dung vụ án và không thuộc nội dung đương sự đề nghị giám đốc thẩm nên không cần thiết phải kháng nghị."
+        ],
+        "de_xuat_chot": "Không có căn cứ kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ; đề nghị ban hành Thông báo trả lời đơn cho ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy."
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề ngày 04/09/2026 của ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ về vụ án “Tranh chấp quyền sử dụng đất” giữa nguyên đơn là cụ Nguyễn Văn Ba (có người kế thừa quyền, nghĩa vụ tố tụng là ông Nguyễn Văn Cọp, bà Nguyễn Thị Mỹ Châu) với bị đơn là ông Phan Minh Sang, bà Nguyễn Thị Kim Thúy.",
+        "Theo hồ sơ vụ án, phần đất tranh chấp diện tích 41,2 m² (loại đất CLN, vị trí A theo Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025, trước đây là vị trí O theo Bản trích đo địa chính số 140/TTKTTNMT ngày 26/9/2022) nằm trong tổng diện tích đất do cụ Nguyễn Văn Ba kê khai, nộp thuế nông nghiệp từ năm 1976–1977 và đứng tên Sổ mục kê năm 2000. Tại Biên bản xác minh ngày 06/02/2020 của Ủy ban nhân dân phường Cái Khế, chính ông Phan Minh Sang đã ký xác nhận có 03 phòng trọ xây dựng năm 2012 trên đất của cụ Ba. Khi Nhà nước thu hồi 35,2 m² đất để thực hiện dự án Đường Sông Hậu theo Quyết định số 8031/QĐ-UBND ngày 24/12/2018, cụ Ba là người nhận 77.830.000 đồng tiền bồi thường đất, còn ông Sang nhận 75.000.000 đồng tiền bồi thường vật kiến trúc và không tranh chấp; ngày 02/01/2021, ông Sang tiếp tục nhận 25.000.000 đồng do ông Nguyễn Văn Cọp hỗ trợ để tháo dỡ phần nhà trọ còn lại trả đất.",
+        "Đối với lý do ông Sang, bà Thúy cho rằng phần đất 41,2 m² đã được giải quyết bằng Bản án dân sự sơ thẩm số 242/2022/DS-ST ngày 16/11/2022 và Bản án dân sự phúc thẩm số 160/2023/DS-PT ngày 17/4/2023 là không có cơ sở, vì hai bản án nêu trên chỉ giải quyết buộc bị đơn trả lại 22,7 m² đất tại vị trí P của Bản trích đo địa chính số 140/TTKTTNMT, chưa giải quyết phần đất 41,2 m² tại vị trí O (nay là vị trí A). Việc ông, bà xuất trình Tờ sang nhượng ngày 22/11/1974 nhưng không chứng minh được phần đất 41,2 m² nằm trong ranh giới đất sang nhượng, trong khi phần đất gia đình ông, bà sử dụng đã được đo đạc, thu hồi và bồi thường riêng biệt tại các thửa 32, 33, 40. Vì vậy, Tòa án cấp sơ thẩm và Tòa án cấp phúc thẩm chấp nhận yêu cầu khởi kiện của nguyên đơn, buộc ông Sang và bà Thúy tháo dỡ nhà, di dời vật dụng trả lại 41,2 m² đất là có căn cứ, đúng quy định của pháp luật.",
+        "Do đó, không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ. Tòa án nhân dân tối cao thông báo để ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy được biết."
+      ]
+    },
+    {
+      "ma": "2",
+      "ten": "Khang_nghi_GDT",
+      "loai": "khang_nghi",
+      "mo_ta": "Kháng nghị giám đốc thẩm một phần Bản án phúc thẩm số 965/2026/DS-PT về phần án phí dân sự sơ thẩm (39.660.000 đồng xuống còn 300.000 đồng), giữ nguyên phần nội dung giải quyết tranh chấp quyền sử dụng đất.",
+      "tieu_de_2": "KHÁNG NGHỊ GIÁM ĐỐC THẨM",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Về nội dung tranh chấp quyền sử dụng đất diện tích 41,2 m² tại vị trí A (Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025): Căn cứ lời thừa nhận của ông Phan Minh Sang tại Biên bản xác minh ngày 06/02/2020 (BL 217–218), hồ sơ bồi thường dự án Đường Sông Hậu năm 2018 (QĐ 8031/QĐ-UBND, cụ Ba nhận 77.830.000 đồng tiền đất), Giấy giao nhận tiền 25.000.000 đồng ngày 02/01/2021 (BL 01) và Bản trích đo địa chính số 140/TTKTTNMT (BL 83), Tòa án hai cấp xác định phần đất 41,2 m² chưa được giải quyết tại vụ án trước và thuộc quyền sử dụng hợp pháp của cụ Ba, buộc bị đơn tháo dỡ nhà trả đất là có căn cứ, đúng pháp luật.",
+          "Tuy nhiên, về án phí dân sự sơ thẩm: Trong vụ án này, nguyên đơn chỉ khởi kiện yêu cầu bị đơn trả lại quyền sử dụng 41,2 m² đất; Tòa án hai cấp chỉ xem xét, quyết định quyền sử dụng đất thuộc về ai, không xem xét, giải quyết giá trị tài sản. Theo quy định tại điểm a khoản 2 Điều 27 Nghị quyết số 326/2016/UBTVQH14 ngày 30/12/2016 của Ủy ban Thường vụ Quốc hội, đương sự chỉ phải chịu án phí dân sự sơ thẩm như đối với trường hợp vụ án không có giá ngạch là 300.000 đồng. Việc Tòa án cấp sơ thẩm căn cứ Chứng thư thẩm định giá số 039/2025/1221/CT ngày 16/12/2025 (922.000.000 đồng) để buộc ông Sang và bà Thúy phải chịu án phí dân sự sơ thẩm có giá ngạch là 39.660.000 đồng và Tòa án cấp phúc thẩm giữ nguyên quyết định này là áp dụng sai pháp luật về án phí, làm tăng nghĩa vụ tài chính của bị đơn thêm 39.360.000 đồng."
+        ],
+        "de_xuat_chot": "Đề nghị Chánh án Tòa án nhân dân tối cao kháng nghị theo thủ tục giám đốc thẩm một phần Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ về phần án phí dân sự sơ thẩm, đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm sửa một phần bản án về án phí dân sự sơ thẩm từ 39.660.000 đồng xuống còn 300.000 đồng."
+      },
+      "xet_thay": [
+        "Về nội dung tranh chấp quyền sử dụng đất diện tích 41,2 m² (vị trí A theo Sơ đồ đo đạc hiện trạng thửa đất số 158/VPĐK.DV ngày 22/10/2025, trước đây là vị trí O theo Bản trích đo địa chính số 140/TTKTTNMT ngày 26/9/2022): Tòa án cấp sơ thẩm và Tòa án cấp phúc thẩm xác định phần đất này chưa được giải quyết tại Bản án dân sự sơ thẩm số 242/2022/DS-ST và Bản án dân sự phúc thẩm số 160/2023/DS-PT (chỉ giải quyết 22,7 m² tại vị trí P); căn cứ Biên bản xác minh ngày 06/02/2020 do ông Phan Minh Sang ký thừa nhận xây phòng trọ trên đất của cụ Nguyễn Văn Ba, việc nhận tiền bồi thường khi thu hồi đất năm 2018 và Giấy giao nhận 25.000.000 đồng ngày 02/01/2021 để buộc ông Sang và bà Nguyễn Thị Kim Thúy tháo dỡ nhà, di dời vật dụng trả lại 41,2 m² đất cho những người kế thừa quyền, nghĩa vụ tố tụng của cụ Ba là có căn cứ, đúng pháp luật.",
+        "Tuy nhiên, về phần án phí dân sự sơ thẩm: Trong vụ án này, nguyên đơn chỉ khởi kiện yêu cầu bị đơn trả lại quyền sử dụng 41,2 m² đất, không yêu cầu giải quyết giá trị tài sản; Tòa án cấp sơ thẩm và Tòa án cấp phúc thẩm chỉ xem xét, giải quyết quyền sử dụng đất của ai và buộc bị đơn giao trả đất. Căn cứ điểm a khoản 2 Điều 27 Nghị quyết số 326/2016/UBTVQH14 ngày 30/12/2016 của Ủy ban Thường vụ Quốc hội, trường hợp tranh chấp về quyền sử dụng đất mà Tòa án không xem xét giá trị, chỉ xem xét quyền sử dụng đất của ai thì đương sự phải chịu án phí dân sự sơ thẩm như đối với vụ án không có giá ngạch (300.000 đồng). Việc Tòa án cấp sơ thẩm tính án phí có giá ngạch trên giá trị quyền sử dụng đất định giá 922.000.000 đồng để buộc ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy phải chịu 39.660.000 đồng án phí dân sự sơ thẩm và Tòa án cấp phúc thẩm giữ nguyên quyết định này là áp dụng không đúng quy định pháp luật về án phí, gây thiệt hại trực tiếp đến quyền và lợi ích hợp pháp của bị đơn (nộp thừa 39.360.000 đồng)."
+      ],
+      "quyet_dinh": [
+        "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ về phần án phí dân sự sơ thẩm.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm sửa một phần Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ và Bản án dân sự sơ thẩm số 141/2026/DS-ST ngày 30/03/2026 của Tòa án nhân dân Khu vực 1 - Cần Thơ về phần án phí dân sự sơ thẩm theo hướng buộc ông Phan Minh Sang và bà Nguyễn Thị Kim Thúy chỉ phải chịu 300.000 đồng án phí dân sự sơ thẩm.",
+        "3. Tạm đình chỉ thi hành phần quyết định về án phí dân sự sơ thẩm (39.660.000 đồng) của Bản án dân sự phúc thẩm số 965/2026/DS-PT ngày 07/08/2026 của Tòa án nhân dân thành phố Cần Thơ cho đến khi có quyết định giám đốc thẩm."
+      ],
+      "ky_duyet": {
+        "chuc_danh_nguoi_ky": "KT. CHÁNH ÁN\nPHÓ CHÁNH ÁN",
+        "ho_ten_nguoi_ky": "[CẦN ĐIỀN HỌ TÊN NGƯỜI KÝ]"
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_danh_muc_kho_04": [
+      "BLTTDS 2015 (sửa đổi, bổ sung theo Luật số 85/2025/QH15): Điều 74, 157, 165, 192, 217, 326, 327, 331, 332, 334",
+      "Nghị quyết số 01/2025/NQ-HĐTP ngày 27/6/2025 của HĐTP TANDTC (Điều 2, 4, 7 — hiệu lực chuyển tiếp từ 01/7/2025)",
+      "Luật Đất đai năm 2024 (Điều 137, 235, 236) & BLDS năm 2015 (Điều 166)",
+      "Nghị quyết số 326/2016/UBTVQH14 ngày 30/12/2016 (điểm a khoản 2 Điều 27, Điều 29)",
+      "Nghị quyết số 04/2017/NQ-HĐTP ngày 05/5/2017 (Điều 7 — sự việc đã được giải quyết bằng bản án có hiệu lực)"
+    ],
+    "buoc_1_ai_tim": [
+      "Luật số 85/2025/QH15 sửa đổi, bổ sung BLTTDS & Nghị quyết 01/2025/NQ-HĐTP về thẩm quyền GĐT của TANDTC đối với bản án của TAND cấp tỉnh",
+      "Công văn 1568/BTNMT-ĐKTKĐĐ (25/4/2007) & Điều 137 Luật Đất đai 2024 về giá trị pháp lý của Sổ mục kê",
+      "Án lệ số 33/2020/AL về quyền sử dụng đất quản lý ổn định"
+    ],
+    "buoc_1_ma_tran": {
+      "headers": [
+        "Văn bản / Điều luật",
+        "Từ khóa tình tiết",
+        "Giải trình phù hợp",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "BLTTDS 2015 (sđbs Luật 85/2025/QH15) – Đ192, Đ217, Đ326",
+          "Trùng đối tượng (vị trí O / A 41,2 m²)",
+          "Kiểm tra điều kiện thụ lý với BA 242/2022 & 160/2023 và căn cứ GĐT.",
+          "Áp dụng"
+        ],
+        [
+          "NQ 01/2025/NQ-HĐTP – Đ2, Đ4, Đ7",
+          "BA ST 30/3/2026 (KV1), PT 07/8/2026 (Cần Thơ)",
+          "Xác định thẩm quyền GĐT của TANDTC đối với BA PT của TAND TP Cần Thơ.",
+          "Áp dụng"
+        ],
+        [
+          "Luật Đất đai 2024 (Đ137, Đ236) & BLDS 2015 (Đ166)",
+          "Sổ mục kê 2000, biên lai thuế 1976, Tờ sang nhượng 1974",
+          "Đánh giá nguồn gốc, quá trình quản lý sử dụng và nghĩa vụ trả đất.",
+          "Áp dụng"
+        ],
+        [
+          "NQ 326/2016/UBTVQH14 – điểm a k2 Đ27",
+          "Án phí DSST 39.660.000đ trên giá đất 922.000.000đ",
+          "Tranh chấp chỉ xem xét QSDĐ của ai chỉ chịu án phí không giá ngạch 300.000đ.",
+          "Áp dụng"
+        ]
+      ]
+    },
+    "buoc_1_khoa_luat": "Nội dung: Luật Đất đai 2024, BLDS 2005/2015, NQ 326/2016/UBTVQH14. Tố tụng: BLTTDS 2015 (sđbs Luật 85/2025/QH15), NQ 01/2025/NQ-HĐTP, NQ 04/2017/NQ-HĐTP.",
+    "buoc_2_thong_tin": [
+      "Tiền sử đơn: Đơn mới ngày 04/09/2026 (mã 8099/7-9, ghi chú TP Thái), không có công văn chuyển kèm hạn.",
+      "Chế độ hồ sơ: Đã có hồ sơ sao trích đầy đủ bút lục từ BL 01 đến BL 394.",
+      "Thẩm quyền & Thời hiệu: Còn thời hiệu 03 năm; Bản án PT của TAND TP Cần Thơ ban hành sau 01/7/2025 thuộc thẩm quyền GĐT của TANDTC.",
+      "Tình trạng THA: Đã khấu trừ 300.000đ án phí PT; chưa rõ tình trạng THA giao 41,2 m² đất, 19.300.000đ chi phí tố tụng và 39.660.000đ án phí ST."
+    ],
+    "buoc_3_timeline": [
+      "1970: Cụ Nguyễn Văn Ba được cụ Tạ Văn Chức tặng cho phần đất tại Cồn Cái Khế.",
+      "22/11/1974: Tờ sang nhượng 01 căn nhà và 01 công vườn giữa ông Cao, bà Mẹo cho ông Phan Quế (BL 320).",
+      "1976–1977 & 2000: Cụ Ba nộp thuế nông nghiệp (BL 323–324) và đứng tên Sổ mục kê thửa 154, 155 TBĐ 69.",
+      "2011–2012: Cụ Ba cho ông Sang mượn đất xây nhà trọ; năm 2018 thu hồi 35,2 m² (cụ Ba nhận 77.830.000đ tiền đất, ông Sang nhận 75.000.000đ tiền nhà).",
+      "06/02/2020: Biên bản xác minh của UBND P. Cái Khế — ông Sang ký xác nhận 03 phòng trọ xây trên đất cụ Ba (BL 217–218).",
+      "02/01/2021: Ông Cọp giao cho ông Sang 25.000.000đ hỗ trợ tháo dỡ nhà trọ trả đất (BL 01).",
+      "16/11/2022 – 17/04/2023 – 22/08/2023: Vụ án trước (BA 242/2022 & 160/2023) buộc trả 22,7 m² tại vị trí P (BL 83–92), đã cưỡng chế THA xong.",
+      "31/07/2024 – 09/12/2024: Ông Cọp khởi kiện đòi 41,2 m² vị trí O (BL 31–33); cụ Ba chết (BL 48).",
+      "30/03/2026 & 07/08/2026: BA ST 141/2026/DS-ST & BA PT 965/2026/DS-PT (kèm QĐ SCBSBA 276/2026 & 259/QĐ-SCBSBA ngày 15–16/09/2026).",
+      "04/09/2026: Bị đơn gửi đơn đề nghị GĐT (8099/7-9)."
+    ],
+    "buoc_3_cay_van_de": [
+      "Nhóm 1 (Yêu cầu khởi kiện): Đòi lại 41,2 m² đất CLN vị trí A (Sơ đồ 158/VPĐK.DV) thuộc thửa 86A + 98A TBĐ 116.",
+      "Nhóm 2 (Yêu cầu phản tố): Không có.",
+      "Nhóm 3 (Yêu cầu độc lập của bà Thùy): Không có."
+    ],
+    "buoc_4_danh_gia_toan_dien": {
+      "to_tung": "Thụ lý và chuyển tiếp thẩm quyền từ TAND quận Ninh Kiều sang TAND Khu vực 1 - Cần Thơ đúng NQ 01/2025/NQ-HĐTP. Đối tượng 41,2 m² (vị trí O/A) chưa được giải quyết tại vụ án trước (chỉ giải quyết 22,7 m² vị trí P) nên không vi phạm Đ192, Đ217 BLTTDS.",
+      "chung_cu": "Chứng cứ thu thập đầy đủ (Sơ đồ 158/VPĐK.DV, Chứng thư thẩm định giá 922.000.000đ, hồ sơ thu hồi đất 2018, BB xác minh 06/02/2020, Giấy giao tiền 02/01/2021). Lời thừa nhận trực tiếp của ông Sang tại BL 217–218 là chứng cứ quyết định.",
+      "noi_dung": "Xác định QSDĐ 41,2 m² thuộc phía cụ Ba và buộc bị đơn tháo dỡ nhà trả đất là đúng Điều 166 BLDS 2015 và Luật Đất đai 2024.",
+      "quyet_dinh_tha": "Quyết định khớp nhận định, bảo đảm thi hành án. Riêng phần án phí DSST buộc bị đơn chịu 39.660.000đ có giá ngạch là áp dụng sai điểm a khoản 2 Điều 27 NQ 326/2016/UBTVQH14."
+    },
+    "buoc_4_kiem_tra_so_hoc": {
+      "headers": [
+        "Khoản mục",
+        "Bản án tuyên",
+        "Đối chiếu quy định",
+        "Nhận xét"
+      ],
+      "rows": [
+        [
+          "Diện tích tranh chấp",
+          "41,2 m² (vị trí A)",
+          "63,9 m² (86A¹) - 22,7 m² (P) = 41,2 m² (O/A)",
+          "Chính xác"
+        ],
+        [
+          "Chi phí tố tụng",
+          "19.300.000đ",
+          "Nguyên đơn đã nộp tạm ứng 19.300.000đ, chi hết",
+          "Chính xác"
+        ],
+        [
+          "Án phí DSPT",
+          "300.000đ/người",
+          "Kháng cáo không được chấp nhận (Đ29 NQ 326/2016)",
+          "Chính xác"
+        ],
+        [
+          "Án phí DSST",
+          "39.660.000đ",
+          "Tranh chấp QSDĐ của ai, không xét giá trị → chỉ 300.000đ (Đ27.2.a NQ 326)",
+          "Sai sót: thu thừa 39.360.000đ"
+        ]
+      ]
+    },
+    "buoc_4_ma_tran": {
+      "headers": [
+        "Mã & Lý do trong đơn",
+        "Phán quyết ST/PT",
+        "Bút lục / Chứng cứ",
+        "Đánh giá"
+      ],
+      "rows": [
+        [
+          "Y1: Trùng BA 242/2022 & 160/2023",
+          "Bác bỏ; chỉ giải quyết 22,7 m² vị trí P trước đây",
+          "BL 83–92, BL 96–97",
+          "Không có căn cứ"
+        ],
+        [
+          "Y2: Nguồn gốc Tờ sang nhượng 1974",
+          "Bác bỏ; không chứng minh được ranh 41,2 m²",
+          "BL 214, 233, 320, 323–324",
+          "Không có căn cứ"
+        ],
+        [
+          "Y3: BB 06/02/2020 & Giấy 25.000.000đ",
+          "Ghi nhận lời tự khai ký nhận của ông Sang",
+          "BL 01, BL 217–218",
+          "Không có căn cứ"
+        ],
+        [
+          "Y4: Đo đạc diện tích 41,2 m²",
+          "Khớp giữa Sơ đồ 158/VPĐK.DV & Trích đo 140",
+          "BL 83, BL 194/340",
+          "Không có căn cứ"
+        ]
+      ]
+    },
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Mức độ",
+        "Hướng xử lý"
+      ],
+      "rows": [
+        [
+          "Các lý do Y1–Y4 trong đơn",
+          "Không có căn cứ",
+          "Giữ nguyên phần giải quyết nội dung giao trả 41,2 m² đất"
+        ],
+        [
+          "Án phí DSST 39.660.000đ (ngoài đơn)",
+          "Sai sót áp dụng điểm a k2 Đ27 NQ 326/2016",
+          "Phương án 1: Không kháng nghị, rút kinh nghiệm | Phương án 2: Kháng nghị GĐT một phần về án phí"
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": "Áp dụng Bộ lọc 3 câu hỏi (Đ326 BLTTDS): Sai sót án phí DSST (39.660.000đ vs 300.000đ) không làm thay đổi đường lối giải quyết nội dung vụ án (buộc trả 41,2 m² đất), nhưng làm tăng nghĩa vụ tài chính của chính người gửi đơn thêm 39.360.000đ. Do đó trình song song cả Phương án 1 (Trả lời đơn + rút kinh nghiệm) và Phương án 2 (Kháng nghị GĐT một phần về án phí) để lãnh đạo quyết định."
+  },
+  "muc_4_de_xuat": {
+    "du_thao_y_kien_tham_phan": [
+      "Nhất trí với phân tích về nội dung: hai cấp Tòa án buộc ông Sang, bà Thúy trả lại 41,2 m² đất tại vị trí A là có căn cứ. Đối với sai sót về án phí DSST (39.660.000đ), đề nghị cân nhắc giữa việc ban hành Thông báo không kháng nghị (nêu rút kinh nghiệm) hoặc kháng nghị GĐT một phần về án phí tùy theo chủ trương xử lý đối với lỗi án phí không ảnh hưởng đến đường lối giải quyết nội dung."
+    ],
+    "noi_dung_phan_tich": [],
+    "_phan_tich_from_kn": false,
+    "de_xuat_chot": "",
+    "cac_muc_phan_tich": []
+  }
+}

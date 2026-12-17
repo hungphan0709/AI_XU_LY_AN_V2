@@ -1,0 +1,571 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "dia_danh": "Hà Nội",
+    "ngay_trinh": "",
+    "thang_trinh": "",
+    "nam_trinh": "2026",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "tieu_de_vu_an": "Tranh chấp hợp đồng vay tài sản giữa bà Trương Tú Anh và bà Huỳnh Thị Hồng Hoa, ông Nguyễn Đức Thắng",
+    "quan_he_tranh_chap": "Tranh chấp hợp đồng vay tài sản",
+    "loai_vu_an": "dân sự",
+    "so_ba_st": "66/2025/DS-ST",
+    "ngay_ba_st": "26/9/2025",
+    "toa_an_st": "Tòa án nhân dân khu vực 6 – Đồng Nai",
+    "so_ba_pt": "389/2026/DS-PT",
+    "ngay_ba_pt": "02/6/2026",
+    "toa_an_pt": "Tòa án nhân dân thành phố Đồng Nai",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "da_rut_ho_so": true,
+    "tinh_trang_tha": "Chưa rõ tình trạng thi hành án",
+    "luat_da_khoa": "Nội dung [BLDS 2015, Luật HNGĐ 2014, NQ 01/2019/NQ-HĐTP] | Tố tụng [BLTTDS 2015 sđbs 2025, NQ 01/2025/NQ-HĐTP, QC 75, TB 383/679]",
+    "ho_ten_tkv": "[CẦN ĐIỀN]",
+    "chuc_danh_ky_tkv": "Thẩm tra viên",
+    "ho_ten_tham_phan": "Thẩm phán Thái",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "che_do_rut_gon": false,
+    "ngay_ky": "",
+    "thang_ky": "",
+    "nam_ky": "2026"
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Bà Trương Tú Anh",
+        "nam_sinh": "1981",
+        "dia_chi": "Ấp Gia Ray 8, xã Xuân Lộc, tỉnh Đồng Nai",
+        "mo_ta": "Bà Trương Tú Anh, sinh năm 1981, địa chỉ: Ấp Gia Ray 8, xã Xuân Lộc, tỉnh Đồng Nai",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Nguyễn Huy Việt, sinh năm 1986;",
+            "dia_chi": "12/8/22 khu phố 4, đường số 8, phường Hiệp Bình, Thành phố Hồ Chí Minh",
+            "mo_ta": "Ông Nguyễn Huy Việt, sinh năm 1986, địa chỉ: 12/8/22 khu phố 4, đường số 8, phường Hiệp Bình, Thành phố Hồ Chí Minh"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Bà Huỳnh Thị Hồng Hoa",
+        "nam_sinh": "1965",
+        "dia_chi": "Ấp Gia Ray 1, xã Xuân Lộc, tỉnh Đồng Nai",
+        "mo_ta": "Bà Huỳnh Thị Hồng Hoa, sinh năm 1965, địa chỉ: Ấp Gia Ray 1, xã Xuân Lộc, tỉnh Đồng Nai",
+        "dai_dien": [
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Ông Trần Văn Dầu, sinh năm 1981;",
+            "dia_chi": "41a/26 Đường Trục, khu phố 45, phường Bình Lợi Trung, Thành phố Hồ Chí Minh",
+            "mo_ta": "Ông Trần Văn Dầu, sinh năm 1981, địa chỉ: 41a/26 Đường Trục, khu phố 45, phường Bình Lợi Trung, Thành phố Hồ Chí Minh"
+          },
+          {
+            "vai_tro": "Người đại diện theo ủy quyền",
+            "thong_tin": "Bà Phùng Thị Mỹ Hằng, sinh năm 1988;",
+            "dia_chi": "Lầu 1, 141-143 Nguyễn Thị Nhung, Khu đô thị Vạn Phúc, phường Hiệp Bình, Thành phố Hồ Chí Minh",
+            "mo_ta": "Bà Phùng Thị Mỹ Hằng, sinh năm 1988, địa chỉ: Lầu 1, 141-143 Nguyễn Thị Nhung, Khu đô thị Vạn Phúc, phường Hiệp Bình, Thành phố Hồ Chí Minh"
+          }
+        ]
+      },
+      {
+        "ho_ten": "Ông Nguyễn Đức Thắng",
+        "nam_sinh": "1964",
+        "dia_chi": "Ấp Tân Hữu, xã Xuân Thành, tỉnh Đồng Nai",
+        "mo_ta": "Ông Nguyễn Đức Thắng, sinh năm 1964, địa chỉ: Ấp Tân Hữu, xã Xuân Thành, tỉnh Đồng Nai",
+        "dai_dien": []
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Bà Đặng Thị Khen",
+        "nam_sinh": "1967",
+        "dia_chi": "Ấp Xuân Hưng 1A, xã Xuân Lộc, tỉnh Đồng Nai",
+        "mo_ta": "Bà Đặng Thị Khen, sinh năm 1967, địa chỉ: Ấp Xuân Hưng 1A, xã Xuân Lộc, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Võ Long Triều",
+        "nam_sinh": "1975",
+        "dia_chi": "Ấp Chà Rang, xã Xuân Thành, tỉnh Đồng Nai",
+        "mo_ta": "Ông Võ Long Triều, sinh năm 1975, địa chỉ: Ấp Chà Rang, xã Xuân Thành, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Nguyễn Ngọc Bình",
+        "nam_sinh": "1975",
+        "dia_chi": "Phan Bội Châu, xã Bàu Hàm 2, huyện Thống Nhất, tỉnh Đồng Nai",
+        "mo_ta": "Ông Nguyễn Ngọc Bình, sinh năm 1975, địa chỉ: Phan Bội Châu, xã Bàu Hàm 2, huyện Thống Nhất, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Chương A Bình",
+        "nam_sinh": "1971",
+        "dia_chi": "Ấp Tân Bảo, xã Bảo Bình, huyện Cẩm Mỹ, tỉnh Đồng Nai",
+        "mo_ta": "Bà Chương A Bình, sinh năm 1971, địa chỉ: Ấp Tân Bảo, xã Bảo Bình, huyện Cẩm Mỹ, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Nguyễn Nhật Toàn",
+        "nam_sinh": "1989",
+        "dia_chi": "Ấp Tân Hữu, xã Xuân Thành, tỉnh Đồng Nai",
+        "mo_ta": "Ông Nguyễn Nhật Toàn, sinh năm 1989, địa chỉ: Ấp Tân Hữu, xã Xuân Thành, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Cảnh",
+        "nam_sinh": "1956",
+        "dia_chi": "Ấp Tân Bình, xã Bình Minh, huyện Trảng Bom, tỉnh Đồng Nai",
+        "mo_ta": "Bà Nguyễn Thị Cảnh, sinh năm 1956, địa chỉ: Ấp Tân Bình, xã Bình Minh, huyện Trảng Bom, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Ngô Văn Quý",
+        "nam_sinh": "1955",
+        "dia_chi": "322/97/21 khu phố 1, phường Trưng Dũng, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "mo_ta": "Ông Ngô Văn Quý, sinh năm 1955, địa chỉ: 322/97/21 khu phố 1, phường Trưng Dũng, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Lan",
+        "nam_sinh": "1957",
+        "dia_chi": "322/97/21 khu phố 1, phường Trưng Dũng, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "mo_ta": "Bà Nguyễn Thị Lan, sinh năm 1957, địa chỉ: 322/97/21 khu phố 1, phường Trưng Dũng, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Lê Thị Phượng",
+        "nam_sinh": "1957",
+        "dia_chi": "156/4, khu phố 2, phường Tân Mai, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "mo_ta": "Bà Lê Thị Phượng, sinh năm 1957, địa chỉ: 156/4, khu phố 2, phường Tân Mai, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Trần Long Tiên",
+        "nam_sinh": "1990",
+        "dia_chi": "78 Trần Nhật Duật, phường Đồng Xuân, quận Hoàn Kiếm, thành phố Hà Nội",
+        "mo_ta": "Ông Trần Long Tiên, sinh năm 1990, địa chỉ: 78 Trần Nhật Duật, phường Đồng Xuân, quận Hoàn Kiếm, thành phố Hà Nội",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Hoàng Yến",
+        "nam_sinh": "1980",
+        "dia_chi": "59/86 khu phố 7, phường Hố Nai, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "mo_ta": "Bà Nguyễn Thị Hoàng Yến, sinh năm 1980, địa chỉ: 59/86 khu phố 7, phường Hố Nai, thành phố Biên Hòa, tỉnh Đồng Nai",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Bà Huỳnh Thị Hồng Hoa",
+    "dia_chi_nguoi_gui": "Ấp Gia Ray 1, xã Xuân Lộc, tỉnh Đồng Nai"
+  },
+  "muc_1_tom_tat": [
+    {
+      "tieu_de": "1. Yêu cầu khởi kiện của nguyên đơn (bà Trương Tú Anh):",
+      "doan_van": [
+        "Theo Đơn khởi kiện ngày 26/5/2020, Đơn khởi kiện bổ sung ngày 06/7/2020 và lời trình bày của người đại diện hợp pháp, thông qua mối quan hệ làm ăn, từ tháng 9/2017 đến tháng 9/2018 bà Trương Tú Anh nhiều lần cho vợ chồng bà Huỳnh Thị Hồng Hoa, ông Nguyễn Đức Thắng vay tiền với lãi suất thỏa thuận miệng 3%/tháng (không ghi lãi suất trong giấy vay) để làm ăn và đáo hạn ngân hàng, cụ thể gồm các khoản: ngày 27/9/2017 vay 754.600.000 đồng (BL 42); ngày 13/11/2017 vay 1.000.000.000 đồng (BL 43); ngày 26/02/2018 vay 1.086.000.000 đồng (BL 44); ngày 08/3/2018 vay 400.000.000 đồng (BL 44 mặt sau); ngày 14/3/2018 vay 300.000.000 đồng (BL 44 mặt sau); ngày 05/4/2018 vay 500.000.000 đồng (BL 46); ngày 24/4/2018 vay 1.800.000.000 đồng (BL 45); ngày 05/5/2018 vay 2.786.000.000 đồng (BL 44 mặt sau); ngày 07/5/2018 vay 1.790.000.000 đồng và ngày 14/5/2018 vay thêm 1.000.000.000 đồng (BL 47); ngày 03/9/2018 vay 6.400.000.000 đồng (BL 48).",
+        "Nguyên đơn xác định tổng số tiền vợ chồng bà Hoa đã vay và chưa trả là 17.816.000.000 đồng, nên khởi kiện yêu cầu Tòa án buộc bà Hoa và ông Thắng liên đới trả 17.816.000.000 đồng nợ gốc, không yêu cầu tính lãi trong giai đoạn vay mà chỉ yêu cầu tính lãi chậm thi hành án; đồng thời nguyên đơn đồng ý trả lại các Giấy chứng nhận quyền sử dụng đất (GCNQSDĐ) và 01 xe ô tô Toyota Innova biển số 60A-411.27 đang giữ làm tin."
+      ]
+    },
+    {
+      "tieu_de": "2. Ý kiến và yêu cầu của bị đơn (bà Huỳnh Thị Hồng Hoa, ông Nguyễn Đức Thắng):",
+      "doan_van": [
+        "Bà Huỳnh Thị Hồng Hoa thừa nhận có vay tiền nhiều lần của bà Tú Anh với lãi suất 24%/tháng để giải chấp tài sản, nhưng khẳng định đã thanh toán xong toàn bộ nợ gốc và chỉ còn nợ lại 958.000.000 đồng tiền lãi theo xác nhận của bà Tú Anh ghi ở mặt sau Hợp đồng tín dụng ngày 03/9/2018 (bản 5.500.000.000 đồng). Bà Hoa cho rằng khoản 754.600.000 đồng ngày 27/9/2017 không nhận tiền thực tế; khoản 300.000.000 đồng ngày 14/3/2018 là tiền phí dịch vụ sang tên 04 GCNQSDĐ; dòng chữ \"TC - 2 tỷ 786.000.000đ\" ngày 05/5/2018 là tổng cộng các khoản vay trước đó gồm 1.086 + 400 + 300 + 500 + 500 triệu tiền lãi chứ không phải vay mới; khoản 1.800.000.000 đồng ngày 24/4/2018 đã nhờ ông Nguyễn Đức Huy trả trực tiếp cho bà Tú Anh tại Ngân hàng Sacombank Long Khánh ngày 26/4/2018; dòng chữ \"14/5 2018 lấy thêm 1 tỷ\" trên BL 47 không phải chữ viết của bà. Bà Hoa không có đơn phản tố nhưng yêu cầu bà Tú Anh trả lại GCNQSDĐ và xe ô tô Innova 60A-411.27.",
+        "Ông Nguyễn Đức Thắng trình bày ông và bà Hoa làm ăn độc lập, các khoản vay bà Hoa tự giao dịch ông không biết và không liên quan, đề nghị Tòa án giải quyết theo ý kiến của bà Hoa."
+      ]
+    },
+    {
+      "tieu_de": "3. Ý kiến của những người có quyền lợi, nghĩa vụ liên quan:",
+      "doan_van": [
+        "Ông Võ Long Triều, đại diện bà Chương A Bình và các chủ sử dụng đất khác trình bày không quen biết, không có giao dịch vay mượn hay thế chấp với bà Tú Anh, chỉ đề nghị bà Tú Anh trả lại các GCNQSDĐ đứng tên mình và không có yêu cầu khởi kiện độc lập trong vụ án."
+      ]
+    }
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tòa án cấp sơ thẩm tuyên xử:",
+    "so_tham_quyet_dinh": [
+      "Tại Bản án dân sự sơ thẩm số 66/2025/DS-ST ngày 26/9/2025, Tòa án nhân dân khu vực 6 – Đồng Nai quyết định:",
+      "- Chấp nhận yêu cầu khởi kiện của nguyên đơn bà Trương Tú Anh, buộc bà Huỳnh Thị Hồng Hoa và ông Nguyễn Đức Thắng phải trả cho bà Trương Tú Anh số tiền 17.816.000.000 đồng (Mười bảy tỷ tám trăm mười sáu triệu đồng) và chịu lãi chậm thi hành án theo khoản 2 Điều 468 BLDS 2015.",
+      "- Buộc bà Trương Tú Anh phải trả lại các GCNQSDĐ cho từng chủ sử dụng đất (bà Đặng Thị Khen, ông Võ Long Triều, ông Nguyễn Ngọc Bình, bà Chương A Bình, ông Nguyễn Nhật Toàn, bà Nguyễn Thị Cảnh, ông Ngô Văn Quý và bà Nguyễn Thị Lan, bà Lê Thị Phượng, ông Trần Long Tiên) và tạm giao 01 xe ô tô Toyota Innova biển số 60A-411.27 cho bà Huỳnh Thị Hồng Hoa.",
+      "- Miễn án phí dân sự sơ thẩm cho bà Hoa, ông Thắng (người cao tuổi)."
+    ],
+    "so_tham_ghi_chu": [
+      "Ngày 09/10/2025, bà Huỳnh Thị Hồng Hoa và ông Nguyễn Đức Thắng có đơn kháng cáo toàn bộ Bản án sơ thẩm."
+    ],
+    "phuc_tham_tieu_de": "2. Tòa án cấp phúc thẩm tuyên xử:",
+    "phuc_tham_quyet_dinh": [
+      "Tại Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026, Tòa án nhân dân thành phố Đồng Nai quyết định:",
+      "- Đình chỉ xét xử phúc thẩm đối với kháng cáo của ông Nguyễn Đức Thắng (do vắng mặt lần thứ hai không có lý do chính đáng theo khoản 3 Điều 296 BLTTDS 2015).",
+      "- Chấp nhận một phần kháng cáo của bà Huỳnh Thị Hồng Hoa, sửa Bản án dân sự sơ thẩm số 66/2025/DS-ST: Buộc bà Huỳnh Thị Hồng Hoa ông Nguyễn Đức Thắng phải thanh toán cho bà Trương Tú Anh số tiền 16.030.000.000 đồng (Mười sáu tỷ không trăm ba mươi triệu đồng) và lãi chậm thi hành án.",
+      "- Buộc bà Trương Tú Anh trả lại cho bà Huỳnh Thị Hồng Hoa và ông Nguyễn Đức Thắng 01 xe ô tô Toyota Innova biển số 60A-411.27 và \"11 (mười một)\" GCNQSDĐ (thực tế liệt kê 09 GCNQSDĐ).",
+      "- Bà Trương Tú Anh phải chịu 65.580.000 đồng án phí dân sự sơ thẩm (còn phải nộp 2.672.000 đồng); miễn án phí cho bà Hoa, ông Thắng."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Tháng 08/2026, bà Huỳnh Thị Hồng Hoa có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT và Bản án dân sự sơ thẩm số 66/2025/DS-ST, đồng thời đề nghị tạm đình chỉ thi hành án."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Trong đơn đề nghị giám đốc thẩm tháng 08/2026, bà Huỳnh Thị Hồng Hoa nêu 09 nhóm lý do khiếu nại và đề nghị tạm đình chỉ thi hành án, hủy hoặc sửa bản án theo hướng chỉ buộc bà trả 958.000.000 đồng tiền lãi với tư cách nghĩa vụ riêng:",
+    "cac_ly_do": [
+      "1. Hai cấp Tòa án bỏ qua chứng cứ chốt nợ ngày 23/9/2018 ở mặt sau Hợp đồng tín dụng ngày 03/9/2018 (bản 5.500.000.000 đồng) có bút tích của bà Tú Anh xác nhận chỉ còn nợ 958.000.000 đồng tiền lãi.",
+      "2. Không xử lý đúng Mục 4 Kết luận giám định số 264/KL-KTHS ngày 26/5/2025 đối với dòng chữ \"14/5 2018 lấy thêm 1 tỷ\" trên BL 47 không phải chữ viết của bà Hoa.",
+      "3. Bỏ qua Hợp đồng chuyển nhượng QSDĐ công chứng số 2011 ngày 27/4/2018 và lời khai ông Nguyễn Đức Huy chứng minh đã trả 1.800.000.000 đồng ngày 26/4/2018.",
+      "4. Không xem xét bản chất khoản 300.000.000 đồng ngày 14/3/2018 là giao dịch giả tạo che giấu quan hệ dịch vụ sang tên 04 GCNQSDĐ.",
+      "5. Không áp dụng trần lãi suất 20%/năm theo Điều 468 BLDS 2015 và NQ 01/2019/NQ-HĐTP để khấu trừ phần lãi vượt trần vào nợ gốc.",
+      "6. Đảo ngược nghĩa vụ chứng minh trái Điều 91 BLTTDS 2015 khi nguyên đơn đã hoàn trả nhiều GCNQSDĐ.",
+      "7. Bản án phúc thẩm không nêu rõ phép tính dẫn đến số tiền 16.030.000.000 đồng và tự mâu thuẫn khi vừa công nhận \"TC = Tổng cộng\" vừa cộng dồn.",
+      "8. Mâu thuẫn khi đình chỉ kháng cáo của ông Thắng (Đ.296 BLTTDS) nhưng lại sửa án giảm nợ cho cả ông Thắng và bỏ cụm từ \"liên đới\".",
+      "9. Buộc ông Thắng liên đới trả nợ trái Điều 27, 30, 37, 45 Luật HNGĐ 2014 vì khoản vay phục vụ kinh doanh, không phải nhu cầu thiết yếu gia đình."
+    ],
+    "vi_pham_to_tung": [
+      "Bỏ qua Mục 4 Kết luận giám định số 264/KL-KTHS ngày 26/5/2025 (BL 149-151) khi vẫn buộc bị đơn trả khoản 1.000.000.000 đồng ngày 14/5/2018 (BL 47), vi phạm Điều 102 và Điều 108 BLTTDS 2015.",
+      "Không giải trình phép tính ra số tiền 16.030.000.000 đồng trong phần Nhận định; chấp nhận giải thích của bị đơn về dòng chữ \"TC - 2 tỷ 786.000.000đ\" (BL 44) nhưng chỉ trừ 1.786.000.000 đồng, giữ lại khoản 500.000.000 đồng ngày 05/4/2018 (BL 46) dẫn đến tính trùng, vi phạm điểm b khoản 2 Điều 266 BLTTDS 2015.",
+      "Bỏ sót không đánh giá Hợp đồng chuyển nhượng QSDĐ công chứng số 2011 ngày 27/4/2018 và lời khai ông Nguyễn Đức Huy đối với khoản 1.800.000.000 đồng (BL 45), cũng như chưa làm rõ mâu thuẫn giữa 02 bản Hợp đồng tín dụng ngày 03/9/2018 (6,4 tỷ và 5,5 tỷ).",
+      "Mâu thuẫn trong xử lý hậu quả đình chỉ xét xử phúc thẩm đối với ông Nguyễn Đức Thắng (khoản 3 Điều 296 BLTTDS) nhưng vẫn sửa án giảm nghĩa vụ cho cả ông Thắng và lược bỏ nghĩa vụ \"liên đới\"; đồng thời tuyên trả \"11 (mười một)\" GCNQSDĐ nhưng chỉ liệt kê 09 GCNQSDĐ và giao tài sản của người thứ ba cho bị đơn."
+    ],
+    "vi_pham_noi_dung": [
+      "Chưa xác định đúng nghĩa vụ chung hay nghĩa vụ riêng của vợ chồng theo Điều 27, 30, 37, 45 Luật HNGĐ 2014 khi ông Thắng chỉ ký trên 02 giấy vay đầu (BL 42, 44), mục đích vay là đầu tư kinh doanh quy mô lớn, không chứng minh phục vụ nhu cầu thiết yếu gia đình.",
+      "Chưa làm rõ các khoản lãi vượt trần (24%–36%/năm) đã được nhập gốc hoặc thanh toán thực tế để xem xét khấu trừ theo Điều 468 BLDS 2015 và Nghị quyết số 01/2019/NQ-HĐTP."
+    ]
+  },
+  "muc_4_de_xuat": {
+    "nhan_dinh_chung": "Hồ sơ vụ án có nhiều vi phạm nghiêm trọng về đánh giá chứng cứ, tính toán nghĩa vụ trả nợ và áp dụng pháp luật tố tụng, nội dung.",
+    "noi_dung_phan_tich": [
+      "1) Về khoản vay 1.000.000.000 đồng ngày 14/5/2018 trên Hợp đồng vay tiền ngày 07/5/2018 (BL 47): Tại Mục 4 Kết luận giám định số 264/KL-KTHS ngày 26/5/2025 của Phòng Kỹ thuật hình sự Công an tỉnh Đồng Nai đã kết luận chữ viết ở phần đóng khung trên mẫu A2 (dòng chữ \"14/5 2018 lấy thêm 1 tỷ\") không phải do bà Huỳnh Thị Hồng Hoa viết ra. Tuy nhiên, Tòa án hai cấp không loại trừ khoản tiền này mà vẫn buộc bị đơn thanh toán 1.000.000.000 đồng là đánh giá chứng cứ không khách quan, trái quy định tại Điều 102, Điều 108 BLTTDS 2015.",
+      "2) Về phép tính số tiền 16.030.000.000 đồng tại cấp phúc thẩm: Tòa án cấp phúc thẩm chấp nhận lời giải thích của bị đơn rằng dòng chữ \"đến ngày 5/5-2018 TC - 2 tỷ 786.000.000đ\" (BL 44 mặt sau) là tổng cộng các khoản vay trước đó, nhưng khi sửa án lại chỉ trừ 1.786.000.000 đồng (gồm 1.086 + 400 + 300 triệu đồng) mà không nêu phép tính trong phần Nhận định, đồng thời vẫn giữ nguyên khoản 500.000.000 đồng ngày 05/4/2018 (BL 46) dù khoản này đã nằm trong phép cộng 2.786.000.000 đồng, dẫn đến tính trùng nghĩa vụ trả nợ.",
+      "3) Về chứng cứ thanh toán khoản 1.800.000.000 đồng (BL 45) và 02 bản Hợp đồng tín dụng ngày 03/9/2018: Tòa án cấp phúc thẩm không nhận định, đánh giá Hợp đồng chuyển nhượng quyền sử dụng đất số công chứng 2011 ngày 27/4/2018 kết hợp lời khai ông Nguyễn Đức Huy về việc đã trả thay bà Hoa 1.800.000.000 đồng tại Ngân hàng Sacombank Long Khánh ngày 26/4/2018 để lấy GCNQSDĐ đi công chứng; đồng thời chưa làm rõ mâu thuẫn giữa hai bản Hợp đồng tín dụng cùng ngày 03/9/2018 (bản 6.400.000.000 đồng do nguyên đơn giữ và bản 5.500.000.000 đồng có bút tích mặt sau ngày 23/9/2018 do chính nguyên đơn viết xác nhận tính lãi trên 5,5 tỷ và số tiền 958.000.000 đồng).",
+      "4) Về nghĩa vụ liên đới của ông Nguyễn Đức Thắng và xử lý hậu quả đình chỉ kháng cáo: Ông Thắng chỉ ký tên trên 02 giấy vay đầu (BL 42, 44), các giao dịch sau chỉ bà Hoa ký để đầu tư kinh doanh bất động sản, đáo hạn ngân hàng với số tiền rất lớn, không phục vụ nhu cầu thiết yếu của gia đình, nhưng hai cấp chưa làm rõ căn cứ buộc ông Thắng liên đới theo Điều 27, 30, 37, 45 Luật HNGĐ 2014. Ngoài ra, Bản án phúc thẩm đình chỉ xét xử phúc thẩm đối với kháng cáo của ông Thắng theo khoản 3 Điều 296 BLTTDS nhưng lại sửa án giảm nợ xuống 16.030.000.000 đồng cho cả ông Thắng và bỏ cụm từ \"liên đới\", đồng thời tuyên trả \"11 (mười một)\" GCNQSDĐ nhưng chỉ liệt kê 09 GCNQSDĐ và giao cho bị đơn thay vì chủ sử dụng đất."
+    ],
+    "de_xuat_chot": "Đề nghị Chánh án TANDTC ban hành Quyết định kháng nghị giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai theo hướng hủy Bản án phúc thẩm và Bản án dân sự sơ thẩm số 66/2025/DS-ST ngày 26/9/2025 của Tòa án nhân dân khu vực 6 – Đồng Nai, giao hồ sơ cho Tòa án nhân dân khu vực 6 – Đồng Nai xét xử sơ thẩm lại theo đúng quy định pháp luật.",
+    "_phan_tich_from_kn": false,
+    "du_thao_y_kien_tham_phan": [],
+    "cac_muc_phan_tich": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "loai": "khang_nghi",
+      "ten": "Khang_nghi_GDT",
+      "mo_ta": "Kháng nghị giám đốc thẩm hủy cả 02 bản án ST & PT, giao TAND khu vực 6 – Đồng Nai xét xử sơ thẩm lại",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Tại Mục 4 Kết luận giám định số 264/KL-KTHS ngày 26/5/2025 của Phòng Kỹ thuật hình sự Công an tỉnh Đồng Nai đã kết luận chữ viết ở phần đóng khung trên mẫu A2 (Hợp đồng vay tiền ngày 07/5/2018, BL 47 — dòng chữ \"14/5 2018 lấy thêm 1 tỷ\") không phải do bà Huỳnh Thị Hồng Hoa viết ra. Việc Tòa án hai cấp bỏ qua kết luận giám định này và vẫn buộc bị đơn trả 1.000.000.000 đồng ngày 14/5/2018 là vi phạm nghiêm trọng trong đánh giá chứng cứ theo Điều 102 và Điều 108 BLTTDS 2015.",
+          "2) Tòa án cấp phúc thẩm chấp nhận giải thích của bị đơn rằng dòng chữ \"đến ngày 5/5-2018 TC - 2 tỷ 786.000.000đ\" (BL 44 mặt sau) là tổng cộng các khoản vay trước đó, nhưng lại không nêu phép tính trong Nhận định mà chỉ trừ 1.786.000.000 đồng (1.086 + 400 + 300 triệu đồng) để ra con số 16.030.000.000 đồng, vẫn giữ lại khoản 500.000.000 đồng ngày 05/4/2018 (BL 46) dẫn đến tính trùng nghĩa vụ và vi phạm điểm b khoản 2 Điều 266 BLTTDS 2015.",
+          "3) Cấp phúc thẩm bỏ sót không đánh giá Hợp đồng chuyển nhượng QSDĐ số công chứng 2011 ngày 27/4/2018 (có giá trị chứng cứ theo Điều 5 Luật Công chứng 2014) cùng lời khai của ông Nguyễn Đức Huy về việc trả thay 1.800.000.000 đồng ngày 26/4/2018 cho khoản vay ngày 24/4/2018 (BL 45); đồng thời chưa làm rõ mâu thuẫn giữa 02 bản Hợp đồng tín dụng ngày 03/9/2018 (bản 6,4 tỷ và bản 5,5 tỷ có bút tích mặt sau ngày 23/9/2018 của chính nguyên đơn).",
+          "4) Hai cấp Tòa án chưa làm rõ căn cứ buộc ông Nguyễn Đức Thắng liên đới trả toàn bộ nợ theo Điều 27, 30, 37, 45 Luật HNGĐ 2014 trong khi ông Thắng chỉ ký 02 giấy vay đầu (BL 42, 44) và mục đích vay là đầu tư kinh doanh quy mô lớn. Ngoài ra, Bản án phúc thẩm đình chỉ xét xử phúc thẩm đối với kháng cáo của ông Thắng (khoản 3 Điều 296 BLTTDS) nhưng lại sửa án giảm nợ xuống 16.030.000.000 đồng cho cả ông Thắng và bỏ cụm từ \"liên đới\", đồng thời tuyên trả \"11 (mười một)\" GCNQSDĐ nhưng chỉ liệt kê 09 GCNQSDĐ và giao cho bị đơn thay vì chủ sử dụng đất."
+        ],
+        "de_xuat_chot": "Đề nghị Chánh án TANDTC kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai theo hướng đề nghị Hội đồng Thẩm phán TANDTC hủy Bản án phúc thẩm nêu trên và Bản án dân sự sơ thẩm số 66/2025/DS-ST ngày 26/9/2025 của Tòa án nhân dân khu vực 6 – Đồng Nai; giao hồ sơ vụ án cho Tòa án nhân dân khu vực 6 – Đồng Nai xét xử sơ thẩm lại theo đúng quy định của pháp luật."
+      },
+      "quyet_dinh": [
+        "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm hủy Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai và Bản án dân sự sơ thẩm số 66/2025/DS-ST ngày 26/9/2025 của Tòa án nhân dân khu vực 6 – Đồng Nai; giao hồ sơ vụ án cho Tòa án nhân dân khu vực 6 – Đồng Nai xét xử sơ thẩm lại theo đúng quy định của pháp luật.",
+        "3. Tạm đình chỉ thi hành Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai cho đến khi có quyết định giám đốc thẩm."
+      ]
+    },
+    {
+      "ma": "2",
+      "loai": "tra_loi_don",
+      "ten": "Tra_loi_don",
+      "mo_ta": "Không kháng nghị, ban hành Thông báo giải quyết đơn bà Huỳnh Thị Hồng Hoa (nêu thiếu sót kỹ thuật cần rút kinh nghiệm)",
+      "che_do_rut_gon": true,
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Qua tài liệu hồ sơ vụ án thể hiện bà Huỳnh Thị Hồng Hoa thừa nhận có xác lập các giấy vay tiền và hợp đồng vay với bà Trương Tú Anh tại các bút lục từ BL 42 đến BL 48, hiện nguyên đơn vẫn đang giữ bản chính các giấy nhận nợ này. Bà Hoa cho rằng đã trả hết nợ gốc và chỉ còn nợ 958.000.000 đồng tiền lãi, nhưng trong quá trình giải quyết vụ án tại hai cấp Tòa án, bà Hoa không xuất trình được biên nhận trả tiền hoặc văn bản xác nhận thanh toán nợ có chữ ký của bà Trương Tú Anh.",
+          "2) Đối với các trình bày về việc trả tiền qua ông Nguyễn Đức Huy (khoản 1.800.000.000 đồng) hay qua ông Đoàn Thanh Thơ (khoản 1.000.000.000 đồng), lời khai các nhân chứng chưa thống nhất về thời điểm, địa điểm giao nhận tiền và không có chứng từ chuyển khoản hoặc giấy biên nhận của nguyên đơn. Về dòng chữ \"TC - 2 tỷ 786.000.000đ\" ngày 05/5/2018 (BL 44), Tòa án cấp phúc thẩm đã xem xét chấp nhận giải thích của bị đơn để giảm trừ 1.786.000.000 đồng xuống còn 16.030.000.000 đồng, bảo vệ một phần quyền lợi cho bị đơn.",
+          "3) Về một số thiếu sót của Tòa án cấp phúc thẩm như chưa nêu rõ phép tính dẫn đến 16.030.000.000 đồng, chênh lệch 600.000 đồng tại BL 42, hay ghi nhầm số lượng 11 GCNQSDĐ trong khi liệt kê 09 GCNQSDĐ là thiếu sót kỹ thuật cần rút kinh nghiệm, chưa đủ căn cứ làm thay đổi bản chất nghĩa vụ trả nợ khi bị đơn không chứng minh được đã thanh toán các khoản vay gốc."
+        ],
+        "de_xuat_chot": "Không có căn cứ kháng nghị theo thủ tục giám đốc thẩm; đề nghị ban hành Thông báo giải quyết đơn trả lời cho bà Huỳnh Thị Hồng Hoa biết theo quy định."
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn của bà Huỳnh Thị Hồng Hoa đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai về vụ án \"Tranh chấp hợp đồng vay tài sản\" giữa nguyên đơn là bà Trương Tú Anh với bị đơn là bà Huỳnh Thị Hồng Hoa và ông Nguyễn Đức Thắng.",
+        "Qua xem xét đơn và nghiên cứu hồ sơ vụ án, căn cứ tài liệu, chứng cứ có trong hồ sơ thể hiện: Bà Huỳnh Thị Hồng Hoa thừa nhận có vay tiền nhiều lần của bà Trương Tú Anh theo các giấy mượn tiền, hợp đồng vay tiền (BL 42–48) do nguyên đơn cung cấp bản chính. Bà Hoa trình bày đã thanh toán hết nợ gốc và chỉ còn nợ 958.000.000 đồng tiền lãi, nhưng không cung cấp được biên nhận trả tiền hoặc văn bản xác nhận thanh toán có chữ ký của bà Trương Tú Anh; lời khai của những người làm chứng không đồng nhất và không có chứng từ giao nhận tiền trực tiếp để chứng minh việc tất toán các khoản vay.",
+        "Tại cấp phúc thẩm, Tòa án nhân dân thành phố Đồng Nai đã xem xét chấp nhận giải thích của bị đơn đối với dòng chữ ghi ngày 05/5/2018 tại Giấy mượn tiền ngày 26/02/2018 (BL 44), giảm nghĩa vụ trả nợ từ 17.816.000.000 đồng xuống còn 16.030.000.000 đồng và miễn án phí cho bà Hoa, ông Thắng theo quy định đối với người cao tuổi. Các lập luận trong đơn đề nghị giám đốc thẩm của bà Hoa chưa đủ cơ sở pháp lý để thay đổi bản chất nghĩa vụ trả nợ đã được Tòa án cấp phúc thẩm giải quyết.",
+        "Vì vậy, không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai. Tòa án nhân dân tối cao thông báo để bà Huỳnh Thị Hồng Hoa biết."
+      ]
+    },
+    {
+      "ma": "3",
+      "loai": "trung_gian",
+      "ten": "Rut_ho_so_Dinh_chinh",
+      "mo_ta": "Ban hành Công văn yêu cầu rút hồ sơ bản chính và đề nghị kiểm tra, giải trình số liệu theo Điều 268 BLTTDS",
+      "kem_to_trinh": true,
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Tập tài liệu kèm theo đơn của bà Huỳnh Thị Hồng Hoa tuy có bản sao các bút lục chính nhưng cần đối chiếu bản gốc các Giấy mượn tiền/Hợp đồng vay (BL 42–48) và 02 bản Hợp đồng tín dụng ngày 03/9/2018 (bản 6,4 tỷ của nguyên đơn và bản 5,5 tỷ có chữ viết mặt sau ngày 23/9/2018 do bị đơn cung cấp) để kiểm chứng tính xác thực của chứng cứ gốc.",
+          "2) Đồng thời, Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai có nhiều điểm bất nhất về số liệu cần kiểm tra, giải trình theo Điều 268 BLTTDS 2015: chưa nêu phép tính ra số tiền 16.030.000.000 đồng; tuyên trả \"11 (mười một)\" GCNQSDĐ nhưng chỉ liệt kê 09 GCNQSDĐ; và chưa làm rõ việc đình chỉ kháng cáo của ông Nguyễn Đức Thắng nhưng vẫn sửa án đối với nghĩa vụ của ông."
+        ],
+        "de_xuat_chot": "Đề nghị ban hành Công văn yêu cầu Tòa án nhân dân khu vực 6 – Đồng Nai chuyển hồ sơ vụ án bản chính để nghiên cứu theo thủ tục giám đốc thẩm, đồng thời yêu cầu Tòa án nhân dân thành phố Đồng Nai kiểm tra, giải trình các sai sót số liệu tại Bản án dân sự phúc thẩm số 389/2026/DS-PT."
+      },
+      "van_ban_trung_gian": {
+        "loai_van_ban": "cong_van_rut_ho_so",
+        "tieu_de": "CÔNG VĂN YÊU CẦU CHUYỂN HỒ SƠ VỤ ÁN VÀ KIỂM TRA SỐ LIỆU BẢN ÁN",
+        "trich_yeu": "V/v chuyển hồ sơ vụ án dân sự để xem xét theo thủ tục giám đốc thẩm",
+        "kinh_gui": [
+          "Tòa án nhân dân khu vực 6 – Đồng Nai;",
+          "Tòa án nhân dân thành phố Đồng Nai."
+        ],
+        "noi_dung": [
+          "Tòa án nhân dân tối cao đang xem xét đơn của bà Huỳnh Thị Hồng Hoa đề nghị giám đốc thẩm đối với Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 của Tòa án nhân dân thành phố Đồng Nai về vụ án \"Tranh chấp hợp đồng vay tài sản\" giữa nguyên đơn là bà Trương Tú Anh với bị đơn là bà Huỳnh Thị Hồng Hoa, ông Nguyễn Đức Thắng.",
+          "Để có cơ sở giải quyết đơn đúng quy định pháp luật, Tòa án nhân dân tối cao đề nghị:",
+          "1. Tòa án nhân dân khu vực 6 – Đồng Nai chuyển toàn bộ hồ sơ bản chính vụ án dân sự nêu trên (kèm theo bản chính các giấy mượn tiền, hợp đồng vay, 02 bản hợp đồng tín dụng ngày 03/9/2018 và Kết luận giám định số 264/KL-KTHS ngày 26/5/2025) về Tòa án nhân dân tối cao (qua Vụ Giám đốc kiểm tra II) trong thời hạn 15 ngày kể từ ngày nhận được công văn này.",
+          "2. Tòa án nhân dân thành phố Đồng Nai kiểm tra, báo cáo giải trình rõ phép tính dẫn đến số tiền 16.030.000.000 đồng, sự chênh lệch số lượng GCNQSDĐ (tuyên 11 nhưng liệt kê 09 GCNQSDĐ) và việc xử lý nghĩa vụ của ông Nguyễn Đức Thắng tại Bản án dân sự phúc thẩm số 389/2026/DS-PT ngày 02/6/2026 theo quy định tại Điều 268 Bộ luật Tố tụng dân sự năm 2015."
+        ]
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_phap_ly": [
+      "- **Khóa luật nội dung:** BLDS 2015 (hiệu lực 01/01/2017) + Luật HNGĐ 2014 + NQ 01/2019/NQ-HĐTP (giao dịch vay từ 27/9/2017 đến 03/9/2018).",
+      "- **Khóa luật tố tụng:** BLTTDS 2015 (sđbs 2025) + NQ 01/2025/NQ-HĐTP (ST 26/9/2025 và PT 02/6/2026 sau mốc 01/7/2025) + QC 75 / TB 383 / TB 679.",
+      "- **Văn bản bổ trợ:** Luật Công chứng 2014 (Đ.5); NQ 326/2016/UBTVQH14 (miễn án phí người cao tuổi)."
+    ],
+    "buoc_2_thu_ly": [
+      "- **Chủ thể & Thời hiệu:** Bà Huỳnh Thị Hồng Hoa (bị đơn) nộp đơn tháng 08/2026 đối với Bản án PT tuyên ngày 02/6/2026 — còn trong thời hạn 01 năm theo khoản 1 Điều 328 BLTTDS 2015.",
+      "- **Thẩm quyền:** Thuộc thẩm quyền xem xét kháng nghị GĐT của Chánh án TANDTC theo Điều 331 BLTTDS 2015 (sđbs 2025) và NQ 01/2025/NQ-HĐTP.",
+      "- **Chế độ hồ sơ:** Đã có bản sao đầy đủ tài liệu hồ sơ vụ án (đủ bút lục BL 37, 38, 42–48, 149–151...)."
+    ],
+    "buoc_2_tinh_trang_tha": [
+      "Chưa rõ tình trạng thi hành án (hồ sơ chưa có quyết định/biên bản THA). Người gửi đơn có đề nghị tạm đình chỉ thi hành Bản án DSPT số 389/2026/DS-PT theo Điều 332 BLTTDS 2015."
+    ],
+    "buoc_3_timeline": {
+      "headers": [
+        "Thời gian",
+        "Sự kiện pháp lý / Tố tụng",
+        "Bút lục / Tài liệu"
+      ],
+      "rows": [
+        [
+          "27/9/2017",
+          "Giấy mượn tiền 754.600.000đ (ông Thắng ký)",
+          "BL 42"
+        ],
+        [
+          "13/11/2017",
+          "Giấy mượn tiền 1.000.000.000đ (bà Hoa ký)",
+          "BL 43"
+        ],
+        [
+          "26/02/2018",
+          "Giấy mượn tiền 1.086.000.000đ (bà Hoa, ông Thắng ký)",
+          "BL 44 mặt trước"
+        ],
+        [
+          "08/3 & 14/3/2018",
+          "Ghi mượn thêm 400tr (xe BT50) và 300tr (04 sổ đỏ + HĐ ủy quyền)",
+          "BL 44 mặt sau"
+        ],
+        [
+          "05/4/2018",
+          "Giấy mượn tiền 500.000.000đ",
+          "BL 46"
+        ],
+        [
+          "24/4 & 27/4/2018",
+          "HĐ vay 1.800.000.000đ; HĐ chuyển nhượng công chứng số 2011 với ông Huy",
+          "BL 45; HĐCC 2011"
+        ],
+        [
+          "05/5/2018",
+          "Ghi cuối mặt sau BL 44: \"đến ngày 5/5-2018 TC - 2 tỷ 786.000.000đ\"",
+          "BL 44 mặt sau"
+        ],
+        [
+          "07/5 & 14/5/2018",
+          "HĐ vay 1.790.000.000đ; dòng chữ đóng khung \"14/5 2018 lấy thêm 1 tỷ\"",
+          "BL 47"
+        ],
+        [
+          "03/9 & 23/9/2018",
+          "02 bản HĐTD ngày 03/9/2018 (6,4 tỷ vs 5,5 tỷ có bút tích 23/9/2018)",
+          "BL 48; Bản 5,5 tỷ"
+        ],
+        [
+          "08/6/2020",
+          "TAND huyện Xuân Lộc thụ lý sơ thẩm vụ án số 102/2020/TLST-DS",
+          "TBTL"
+        ],
+        [
+          "26/5/2025",
+          "Kết luận giám định số 264/KL-KTHS của Phòng KTHS CA tỉnh Đồng Nai",
+          "Trang 149-151"
+        ],
+        [
+          "26/9/2025",
+          "Bản án DSST số 66/2025/DS-ST (TAND khu vực 6 – Đồng Nai) tuyên 17,816 tỷ",
+          "Trang 93-108"
+        ],
+        [
+          "02/6/2026",
+          "Bản án DSPT số 389/2026/DS-PT (TAND TP Đồng Nai) sửa còn 16,030 tỷ",
+          "Trang 29-45"
+        ]
+      ]
+    },
+    "buoc_3_van_de_cot_loi": [
+      "**Nhóm Khởi kiện:** Buộc vợ chồng bà Hoa, ông Thắng liên đới trả 17.816.000.000đ nợ gốc.",
+      "**Nhóm Phản tố:** Không có đơn phản tố; yêu cầu trả lại GCNQSDĐ và xe Innova 60A-411.27.",
+      "**Nhóm Độc lập:** Các chủ sử dụng đất không có yêu cầu khởi kiện độc lập, chỉ đề nghị nhận lại GCNQSDĐ."
+    ],
+    "buoc_4_danh_gia_toan_dien": {
+      "to_tung": [
+        "Thẩm quyền chuyển tiếp ST/PT theo NQ 01/2025 hợp pháp.",
+        "Vi phạm Đ.293 & k3 Đ.296 BLTTDS: đình chỉ kháng cáo ông Thắng nhưng lại sửa án giảm nợ xuống 16,030 tỷ cho cả ông Thắng và bỏ chữ \"liên đới\"."
+      ],
+      "chung_cu": [
+        "Bỏ qua Mục 4 Kết luận giám định số 264 (chữ viết \"14/5 2018 lấy thêm 1 tỷ\" trên BL 47 KHÔNG phải của bà Hoa).",
+        "Bỏ sót đánh giá HĐ công chứng số 2011 (27/4/2018) & lời khai ông Huy trả 1,8 tỷ (BL 45).",
+        "Chưa làm rõ mâu thuẫn 02 bản HĐTD ngày 03/9/2018 (6,4 tỷ vs 5,5 tỷ có bút tích 23/9/2018)."
+      ],
+      "noi_dung": [
+        "Chưa xác định nghĩa vụ chung/riêng của vợ chồng theo Đ.27, 30, 37, 45 Luật HNGĐ 2014 (ông Thắng chỉ ký 02 giấy đầu, mục đích vay đầu tư kinh doanh lớn).",
+        "Chưa xem xét khấu trừ lãi vượt trần (24%–36%/năm) vào gốc theo Đ.468 BLDS 2015 và NQ 01/2019."
+      ],
+      "quyet_dinh_tha": [
+        "Không nêu phép tính ra 16.030.000.000đ; tính trùng khoản 500tr (BL 46) đã nằm trong cụm TC 2,786 tỷ (BL 44).",
+        "Quyết định PT tuyên trả \"11 (mười một)\" GCNQSDĐ nhưng liệt kê 09 GCNQSDĐ và giao cho bị đơn thay vì chủ đất."
+      ]
+    },
+    "buoc_4_kiem_tra_so_hoc": {
+      "headers": [
+        "Khoản mục",
+        "Số liệu bản án ST/PT",
+        "Số liệu kiểm tra thực tế",
+        "Kết luận"
+      ],
+      "rows": [
+        [
+          "Tổng 7 giấy vay ST",
+          "17.816.000.000đ",
+          "17.816.600.000đ (lẻ 600.000đ ở BL 42)",
+          "Lệch 600.000đ"
+        ],
+        [
+          "Phép tính PT",
+          "16.030.000.000đ",
+          "17.816.000.000 - 1.786.000.000 = 16.030.000.000đ",
+          "Thiếu giải trình & trùng 500tr (BL 46)"
+        ],
+        [
+          "Khoản 14/5/2018 (BL 47)",
+          "Cộng 1.000.000.000đ",
+          "KLGĐ 264 loại trừ chữ viết bà Hoa",
+          "Cộng sai 1.000.000.000đ"
+        ],
+        [
+          "Án phí ST của nguyên đơn",
+          "65.580.000đ (nộp thêm 2.672.000đ)",
+          "36.000.000 + 3% x 986.000.000 = 65.580.000đ",
+          "Tính đúng (NQ 326/2016)"
+        ],
+        [
+          "Số lượng GCNQSDĐ PT",
+          "Tuyên \"11 (mười một)\" GCN",
+          "Thực tế liệt kê 09 GCN",
+          "Bất nhất 11 vs 09"
+        ]
+      ]
+    },
+    "buoc_4_ma_tran": {
+      "headers": [
+        "Lý do đơn",
+        "Phán quyết ST/PT",
+        "Chứng cứ / BL",
+        "Nhận xét"
+      ],
+      "rows": [
+        [
+          "1. Bút tích 23/9/2018 mặt sau HĐTD 5,5 tỷ",
+          "Bác trình bày bị đơn",
+          "02 bản HĐTD 03/9/2018 (BL 48)",
+          "Cần làm rõ mâu thuẫn"
+        ],
+        [
+          "2. KLGĐ 264 (khoản 1 tỷ 14/5/2018)",
+          "Vẫn buộc trả 1 tỷ",
+          "BL 47; KLGĐ 264 (Trang 151)",
+          "Vi phạm nghiêm trọng Đ.102, 108 BLTTDS"
+        ],
+        [
+          "3. HĐCC 2011 & lời khai ông Huy (1,8 tỷ)",
+          "ST bác; PT bỏ sót",
+          "BL 45; HĐCC 2011",
+          "PT bỏ sót đánh giá chứng cứ"
+        ],
+        [
+          "4. Khoản 300tr (14/3/2018) phí dịch vụ",
+          "PT đã trừ trong 1,786 tỷ",
+          "BL 44 mặt sau",
+          "Đã trừ nhưng chưa rõ bản chất"
+        ],
+        [
+          "5. Lãi suất vượt trần 24–36%/năm",
+          "Không xem xét khấu trừ",
+          "BL 44; lời khai 2 bên",
+          "Cần đối chiếu NQ 01/2019"
+        ],
+        [
+          "6. Đảo ngược nghĩa vụ chứng minh",
+          "Buộc bị đơn chứng minh trả nợ",
+          "BL 42–48",
+          "Cần đánh giá tổng thể chứng cứ trả nợ"
+        ],
+        [
+          "7. Phép tính 16,030 tỷ & TC 2,786 tỷ",
+          "Không nêu phép tính",
+          "BL 44, BL 46",
+          "Tính trùng 500tr; vi phạm Đ.266 BLTTDS"
+        ],
+        [
+          "8. Đình chỉ ông Thắng & bỏ chữ \"liên đới\"",
+          "Đình chỉ nhưng vẫn sửa án",
+          "Quyết định PT (Trang 43-44)",
+          "Vi phạm Đ.293, Đ.296 BLTTDS"
+        ],
+        [
+          "9. Nghĩa vụ liên đới vợ chồng",
+          "Buộc ông Thắng trả chung",
+          "BL 42–48; BL 38",
+          "Vi phạm Đ.27, 30, 37, 45 Luật HNGĐ"
+        ]
+      ]
+    },
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Mức độ vi phạm",
+        "Hướng xử lý"
+      ],
+      "rows": [
+        [
+          "KLGĐ 264 (BL 47 - 1 tỷ) & Tính trùng 500tr (BL 46)",
+          "Vi phạm nghiêm trọng",
+          "Kháng nghị GĐT hủy 02 bản án"
+        ],
+        [
+          "Bỏ sót HĐCC 2011 (1,8 tỷ) & 02 bản HĐTD 03/9/2018",
+          "Vi phạm nghiêm trọng",
+          "Kháng nghị GĐT hủy 02 bản án"
+        ],
+        [
+          "Nghĩa vụ liên đới ông Thắng & Đình chỉ Đ.296",
+          "Vi phạm nghiêm trọng",
+          "Kháng nghị GĐT hủy 02 bản án"
+        ],
+        [
+          "Bất nhất 11 vs 09 GCNQSDĐ & lệch 600.000đ",
+          "Sai sót kỹ thuật / THA",
+          "Khắc phục khi xét xử lại"
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": [
+      "**Phản biện ngược bảo vệ Bản án PT:** Bị đơn thừa nhận vay nhưng không có biên nhận trả nợ trực tiếp, bản gốc giấy vay vẫn do nguyên đơn giữ.",
+      "**Đánh giá độ bền trước Tổ 05 Thẩm phán:** Phản biện không đứng vững vì KLGĐ 264 là chứng cứ khoa học loại trừ khoản 1 tỷ đồng; chính Bản án PT công nhận TC 2,786 tỷ nhưng tính trùng 500 triệu và bỏ sót văn bản công chứng số 2011.",
+      "**Bộ lọc 3 câu hỏi:** (a) Thay đổi bản chất nhiều tỷ đồng của người khiếu nại → Có; (b) Lỗi kỹ thuật nhỏ → Không; (c) Chỉ đính chính Đ.268 → Không đủ."
+    ]
+  }
+}
