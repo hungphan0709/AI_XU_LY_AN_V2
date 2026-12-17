@@ -1,0 +1,474 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "tieu_de_vu_an": "Tranh chấp về thừa kế tài sản giữa nguyên đơn bà Tạ Thị Mười với bị đơn ông Tạ Văn Các",
+    "quan_he_tranh_chap": "Tranh chấp về thừa kế tài sản",
+    "loai_vu_an": "dân sự",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "so_ba_st": "47/2025/DS-ST",
+    "ngay_ba_st": "16/06/2025",
+    "toa_an_st": "Tòa án nhân dân thành phố Bắc Giang, tỉnh Bắc Giang (nay là Tòa án nhân dân khu vực 1 - Bắc Ninh)",
+    "loai_ban_an_st": "dân sự sơ thẩm",
+    "so_ba_pt": "166/2025/DS-PT",
+    "ngay_ba_pt": "22/09/2025",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Bắc Ninh",
+    "loai_ban_an_pt": "dân sự phúc thẩm",
+    "da_rut_ho_so": true,
+    "tinh_trang_tha": "Chưa rõ (chưa có tài liệu thi hành án trong hồ sơ)",
+    "luat_da_khoa": "Nội dung: BLDS 1995, BLDS 2005, BLDS 2015, LĐĐ 1993/2003, Luật HNGĐ 2014, NQ 02/2004/NQ-HĐTP | Tố tụng: BLTTDS 2015 (sđbs 2025), NQ 01/2025/NQ-HĐTP, NQ 326/2016/UBTVQH14, QC 75/TB 383/TB 679",
+    "chuc_danh_ky_tkv": "Thư ký viên",
+    "ho_ten_tkv": "Hà",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "ho_ten_tham_phan": "Thắng",
+    "dia_danh": "Hà Nội",
+    "ngay_trinh": "01",
+    "thang_trinh": "12",
+    "nam_trinh": "2026",
+    "ma_don": "4834 / (485) 22/1/26",
+    "ngay_ky": "01",
+    "thang_ky": "12",
+    "nam_ky": "2026",
+    "che_do_rut_gon": false
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Bà Tạ Thị Mười",
+        "nam_sinh": "1972",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh (trước là thôn Chùa, xã Đồng Sơn, thành phố Bắc Giang, tỉnh Bắc Giang)",
+        "mo_ta": "Bà Tạ Thị Mười, sinh năm 1972, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh (trước là thôn Chùa, xã Đồng Sơn, thành phố Bắc Giang, tỉnh Bắc Giang)",
+        "dai_dien": [
+          {
+            "vai_tro": "Người bảo vệ quyền và lợi ích hợp pháp",
+            "thong_tin": "Luật sư Đinh Trọng Khôi - Công ty Luật TNHH PROLAF, Đoàn luật sư tỉnh Bắc Ninh",
+            "dia_chi": "",
+            "mo_ta": "Luật sư Đinh Trọng Khôi - Công ty Luật TNHH PROLAF, Đoàn luật sư tỉnh Bắc Ninh"
+          }
+        ]
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Ông Tạ Văn Các",
+        "nam_sinh": "1957",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Ông Tạ Văn Các, sinh năm 1957, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": [
+          {
+            "vai_tro": "Người bảo vệ quyền và lợi ích hợp pháp",
+            "thong_tin": "Luật sư Hoàng Thế Sơn - Công ty Luật TNHH Hoàng Thế, Đoàn luật sư thành phố Hà Nội",
+            "dia_chi": "",
+            "mo_ta": "Luật sư Hoàng Thế Sơn - Công ty Luật TNHH Hoàng Thế, Đoàn luật sư thành phố Hà Nội"
+          }
+        ]
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Bà Tạ Thị Vững",
+        "nam_sinh": "1954",
+        "dia_chi": "Số nhà 32, đường Nguyễn Du, phường Bắc Giang, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Tạ Thị Vững, sinh năm 1954, địa chỉ: Số nhà 32, đường Nguyễn Du, phường Bắc Giang, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Tạ Văn Lối",
+        "nam_sinh": "1960",
+        "dia_chi": "Tổ 17, ấp Phước Hòa, xã Long Phước, tỉnh Đồng Nai",
+        "mo_ta": "Ông Tạ Văn Lối, sinh năm 1960, địa chỉ: Tổ 17, ấp Phước Hòa, xã Long Phước, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Tạ Thị Bền",
+        "nam_sinh": "1954",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Tạ Thị Bền, sinh năm 1954, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Tạ Thị Đãi",
+        "nam_sinh": "1965",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Tạ Thị Đãi, sinh năm 1965, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Tạ Thị Chín",
+        "nam_sinh": "1968",
+        "dia_chi": "Tổ 17, ấp Phước Hòa, xã Long Phước, tỉnh Đồng Nai",
+        "mo_ta": "Bà Tạ Thị Chín, sinh năm 1968, địa chỉ: Tổ 17, ấp Phước Hòa, xã Long Phước, tỉnh Đồng Nai",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ông Tạ Văn Tiếp",
+        "nam_sinh": "1962",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Ông Tạ Văn Tiếp, sinh năm 1962, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Nguyễn Thị Tư",
+        "nam_sinh": "1960",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Nguyễn Thị Tư, sinh năm 1960, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Tạ Văn Viên",
+        "nam_sinh": "1987",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Anh Tạ Văn Viên, sinh năm 1987, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Chị Tạ Thị Yến",
+        "nam_sinh": "1990",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Chị Tạ Thị Yến, sinh năm 1990, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Tạ Văn Tiến",
+        "nam_sinh": "1993",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Anh Tạ Văn Tiến, sinh năm 1993, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Trần Thị Chí",
+        "nam_sinh": "1964",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Trần Thị Chí, sinh năm 1964, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Tạ Thanh Sơn",
+        "nam_sinh": "1999",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Anh Tạ Thanh Sơn, sinh năm 1999, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Tạ Thị Quanh",
+        "nam_sinh": "1940",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Bà Tạ Thị Quanh, sinh năm 1940, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Anh Tạ Văn Nam",
+        "nam_sinh": "1982",
+        "dia_chi": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Anh Tạ Văn Nam, sinh năm 1982, địa chỉ: Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ủy ban nhân dân phường Tiền Phong, tỉnh Bắc Ninh (kế thừa quyền, nghĩa vụ tố tụng của UBND xã Đồng Sơn, thành phố Bắc Giang)",
+        "nam_sinh": "",
+        "dia_chi": "Phường Tiền Phong, tỉnh Bắc Ninh",
+        "mo_ta": "Ủy ban nhân dân phường Tiền Phong, tỉnh Bắc Ninh (kế thừa quyền, nghĩa vụ tố tụng của UBND xã Đồng Sơn, thành phố Bắc Giang), địa chỉ: Phường Tiền Phong, tỉnh Bắc Ninh",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Ủy ban nhân dân thành phố Bắc Giang (cũ), nay do UBND phường Tiền Phong kế thừa quyền, nghĩa vụ tố tụng",
+        "nam_sinh": "",
+        "dia_chi": "Tỉnh Bắc Ninh",
+        "mo_ta": "Ủy ban nhân dân thành phố Bắc Giang (cũ), nay do UBND phường Tiền Phong kế thừa quyền, nghĩa vụ tố tụng, địa chỉ: Tỉnh Bắc Ninh",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Ông Tạ Văn Các, bà Trần Thị Chí, anh Tạ Thanh Sơn và các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu",
+    "dia_chi_nguoi_gui": "Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh"
+  },
+  "muc_1_tom_tat": [
+    {
+      "tieu_de": "I. NỘI DUNG VỤ ÁN",
+      "doan_van": [
+        "Cụ Tạ Văn Quý (sinh năm 1913, chết ngày 05/02/2004) kết hôn với cụ Thân Thị Phèn (sinh năm 1918, chết năm 1955) có 02 con chung là ông Tạ Văn Điếm (sinh năm 1948, liệt sĩ hy sinh năm 1968, chưa có vợ con) và bà Tạ Thị Vững (sinh năm 1954), ngoài ra hai cụ còn có 01 con nuôi là bà Tạ Thị Quanh (sinh năm 1940). Sau khi cụ Phèn chết, cụ Quý kết hôn với cụ Lưu Thị Côn (sinh năm 1922, chết ngày 21/10/2011) và có 07 con chung gồm: bà Tạ Thị Bền (sinh năm 1954), ông Tạ Văn Các (sinh năm 1957), ông Tạ Văn Lối (sinh năm 1960), ông Tạ Văn Tiếp (sinh năm 1962), bà Tạ Thị Đãi (sinh năm 1965), bà Tạ Thị Chín (sinh năm 1968) và bà Tạ Thị Mười (sinh năm 1972).",
+        "Quá trình chung sống, cụ Quý và cụ Côn tạo lập được thửa đất ở số 406, tờ bản đồ số 39 tại thôn Chùa, xã Đồng Sơn, huyện Yên Dũng (nay là Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh), được UBND huyện Yên Dũng cấp Giấy chứng nhận quyền sử dụng đất số Q 805529 ngày 15/8/2000 cho hộ ông Tạ Văn Quý với diện tích 300m² (đo đạc thực tế là 292m²). Ngoài ra, vào năm 1988 và 1992, hộ cụ Quý, cụ Côn được giao đất nông nghiệp gồm thửa đất số 394 (diện tích 381m², trong đó có 72m² là định suất của bà Mười và 168m² tiêu chuẩn thờ cúng liệt sĩ Điếm), thửa số 84 (diện tích 166m²) và thửa số 1030 (diện tích 457m²). Năm 2016, ông Tạ Văn Các đi kê khai cấp giấy chứng nhận quyền sử dụng đất nông nghiệp gộp vào hộ gia đình ông Các (giấy chứng nhận số CG 736270 ngày 30/12/2016), trong đó thửa 394 cũ thành thửa 630 (355,5m²) và thửa 607 (37m²). Năm 2021, Nhà nước thu hồi thửa 630 và thửa 607, chi trả tiền bồi thường tổng cộng 101.853.750 đồng (ông Các đã trả cho bà Mười 18.684.000 đồng tiền 3 thước rau, số tiền còn lại làm tròn là 83.169.000 đồng).",
+        "Theo đơn khởi kiện ngày 29/01/2024 và đơn khởi kiện sửa đổi, bổ sung ngày 28/3/2024, nguyên đơn bà Tạ Thị Mười trình bày cụ Quý và cụ Côn chết đều không để lại di chúc; yêu cầu Tòa án chia di sản thừa kế của hai cụ theo pháp luật đối với thửa đất ở số 406 (292m²), tiền bồi thường đất nông nghiệp đã thu hồi (83.169.000 đồng) và 02 thửa đất nông nghiệp còn lại (thửa 187 và thửa 324). Tại phiên họp kiểm tra việc giao nộp, tiếp cận, công khai chứng cứ và hòa giải ngày 10/10/2024, bà Mười rút yêu cầu chia thừa kế đối với 02 thửa đất nông nghiệp còn lại (thửa 187 và thửa 324), chỉ giữ nguyên yêu cầu chia thừa kế đối với thửa đất ở số 406 và tiền bồi thường đất nông nghiệp 83.169.000 đồng.",
+        "Bị đơn ông Tạ Văn Các không có yêu cầu phản tố, không đồng ý với yêu cầu khởi kiện của nguyên đơn vì cho rằng thửa đất số 406 là tài sản chung của hộ gia đình gồm 10 nhân khẩu tại thời điểm cấp giấy chứng nhận ngày 15/8/2000; vợ chồng ông đã mua đất của ông Lối, đổi đất với ông Tiếp và đổi đất cho cụ Quý, cụ Côn từ năm 1999 để ở cùng phụng dưỡng hai cụ; mặt khác ngày 03/7/2011 cụ Lưu Thị Côn đã lập di chúc để lại toàn bộ thửa đất ở 300m² và 03 thửa đất nông nghiệp cho ông. Trường hợp phải chia di sản theo pháp luật, ông Các đề nghị trích chia công sức quản lý, tôn tạo và thanh toán giá trị các công trình xây dựng trên đất cho vợ chồng ông.",
+        "Những người có quyền lợi, nghĩa vụ liên quan không có yêu cầu độc lập. Các ông bà Tạ Thị Vững, Tạ Văn Lối, Tạ Thị Bền, Tạ Thị Đãi, Tạ Thị Chín, Tạ Văn Tiếp nhất trí với yêu cầu khởi kiện của bà Mười; riêng bà Tạ Thị Quanh tại biên bản làm việc ngày 08/10/2024 xác định bà là con nuôi của cụ Quý, cụ Phèn và đề nghị Tòa án chia thừa kế cho bà theo đúng quy định pháp luật. Bà Trần Thị Chí và anh Tạ Thanh Sơn nhất trí với quan điểm của ông Các."
+      ]
+    }
+  ],
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tại Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025, Tòa án nhân dân thành phố Bắc Giang, tỉnh Bắc Giang đã quyết định:",
+    "so_tham_quyet_dinh": [
+      "- Đình chỉ một phần yêu cầu khởi kiện của bà Tạ Thị Mười đối với yêu cầu chia thừa kế thửa đất nông nghiệp số 187 và thửa đất số 324.",
+      "- Chấp nhận yêu cầu khởi kiện của bà Tạ Thị Mười về chia di sản thừa kế theo pháp luật của cụ Tạ Văn Quý, cụ Lưu Thị Côn: Xác nhận thửa đất số 406, tờ bản đồ số 39, diện tích 292m² (trị giá 2.336.000.000 đồng) và số tiền 83.169.000 đồng ông Các đã nhận đền bù thửa đất nông nghiệp có tổng giá trị là 2.419.169.000 đồng là di sản thừa kế của cụ Quý và cụ Côn. Chia cho 09 người thuộc hàng thừa kế thứ nhất gồm: bà Quanh, bà Bền, bà Vững, ông Các, ông Lối, ông Tiếp, bà Đãi, bà Chín, bà Mười mỗi người được hưởng 241.916.900 đồng (trong đó ông Các được tính công sức quản lý, tôn tạo bằng 1/10 giá trị di sản nên tổng cộng được chia 483.833.800 đồng).",
+      "- Chia bằng hiện vật: Giao ông Tạ Văn Các được quyền sử dụng 117m² đất ở (trị giá 936.000.000 đồng); giao bà Tạ Thị Mười được quyền sử dụng 175m² đất ở (trị giá 1.400.000.000 đồng) và sở hữu các công trình sân, tường, cổng ông Các, bà Chí đã xây dựng trên đất với tổng giá trị 80.979.381 đồng.",
+      "- Về nghĩa vụ thanh toán: Bà Tạ Thị Mười phải trả cho bà Vững, bà Bền, ông Lối, bà Đãi, bà Chín mỗi người 233.600.000 đồng và trả cho ông Các, bà Chí giá trị tài sản trên đất là 80.979.381 đồng. Ông Tạ Văn Các phải trả cho bà Vững, bà Bền, ông Lối, bà Đãi mỗi người 8.316.900 đồng tiền bồi thường đất nông nghiệp (thiếu tên bà Chín trong mục 2.6 Quyết định); trả cho ông Tiếp 241.916.900 đồng; trả cho bà Quanh 241.916.900 đồng; trả cho bà Mười 9.916.900 đồng; buộc ông Các, bà Chí tháo dỡ, di dời 01 nhà tạm loại C (12,7m²) và các cây cối trên phần đất chia cho bà Mười.",
+      "- Ngoài ra, Bản án còn tuyên về chi phí thẩm định, định giá, án phí và quyền kháng cáo."
+    ],
+    "so_tham_ghi_chu": [],
+    "phuc_tham_tieu_de": "2. Sau khi xét xử sơ thẩm, ông Tạ Văn Các kháng cáo toàn bộ Bản án sơ thẩm. Tại Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025, Tòa án nhân dân tỉnh Bắc Ninh quyết định:",
+    "phuc_tham_quyet_dinh": [
+      "Không chấp nhận kháng cáo của ông Tạ Văn Các, giữ nguyên Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025 của Tòa án nhân dân thành phố Bắc Giang (nay là Tòa án nhân dân khu vực 1 - Bắc Ninh); miễn án phí dân sự phúc thẩm cho ông Tạ Văn Các."
+    ],
+    "tien_su_sau_phuc_tham": [
+      "Ngày 24/11/2025, ông Tạ Văn Các, bà Trần Thị Chí, anh Tạ Thanh Sơn và các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự sơ thẩm và Bản án dân sự phúc thẩm nêu trên."
+    ]
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Sau khi Bản án phúc thẩm có hiệu lực pháp luật, ông Tạ Văn Các, bà Trần Thị Chí, anh Tạ Thanh Sơn và các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu có đơn đề nghị xem xét theo thủ tục giám đốc thẩm với các lý do chính:",
+    "cac_ly_do": [
+      "1) Tòa án hai cấp không đưa đầy đủ các con của ông Các (các chị Quyên, Liên, Hiền, Hậu, Giang) có tên trong sổ hộ khẩu thời điểm cấp giấy chứng nhận ngày 15/8/2000 vào tham gia tố tụng với tư cách người có quyền lợi, nghĩa vụ liên quan.",
+      "2) Tòa án không triệu tập đầy đủ nhân chứng đến phiên tòa để lấy lời khai về việc đổi đất và lập di chúc.",
+      "3) Tòa án cố ý bỏ qua Đơn xin xác nhận nhân khẩu ngày 14/5/2025 chứng minh hộ gia đình ông Tạ Văn Quý tại thời điểm cấp giấy chứng nhận năm 2000 gồm 10 nhân khẩu, dẫn đến chia toàn bộ 292m² đất là di sản của hai cụ.",
+      "4) Tòa án chỉ dựa vào lời khai một phía của nguyên đơn, không xem xét quá trình gia đình ông Các mua đất của ông Lối, đổi đất với ông Tiếp và đổi đất cho cụ Quý, cụ Côn từ năm 1999.",
+      "5) Tòa án không công nhận tính hợp pháp của Bản di chúc ngày 03/7/2011 do cụ Lưu Thị Côn để lại.",
+      "6) Tòa án không xem xét đơn của bà Tạ Thị Quanh về việc bác yêu cầu khởi kiện của bà Mười và tặng cho kỷ phần của bà Quanh cho ông Các."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "muc_4_de_xuat": {
+    "noi_dung_phan_tich": [
+      "Thửa đất số 406, tờ bản đồ số 39 có nguồn gốc do cụ Tạ Văn Quý và cụ Lưu Thị Côn tạo lập. Theo hồ sơ cấp giấy chứng nhận quyền sử dụng đất năm 2000 (BL 213-215), cùng ngày 28/4/2000 cụ Quý kê khai thửa 406 (300m²), đồng thời chính ông Tạ Văn Các và bà Trần Thị Chí kê khai thửa 300 (312m²), ông Tạ Văn Tiếp kê khai thửa 301 (184m²) và cả ba hộ đều được UBND huyện Yên Dũng cấp giấy chứng nhận ngày 15/8/2000. Tại Đơn xác nhận ngày 18/6/2025 (BL 458-459) và Biên bản xác minh ngày 08/10/2024 (BL 190), Công an phường Đồng Sơn xác nhận trang 68 sổ hộ khẩu quyển số 01 là hộ ông Tạ Văn Các, còn cụ Quý và cụ Côn ban đầu ở trang 67 (hộ ông Tiếp) mới chuyển sang trang 68 nhưng không xác định được thời gian chuyển là trước hay sau ngày 15/8/2000. Do đó, Tòa án hai cấp xác định thửa đất số 406 là tài sản chung của cụ Quý, cụ Côn chứ không phải tài sản chung của 10 nhân khẩu hộ ông Các là có căn cứ.",
+      "Việc Tòa án hai cấp không đưa 05 người con của ông Các (các chị Quyên, Liên, Hiền, Hậu, Giang) vào tham gia tố tụng tuy có thiếu sót về thủ tục, nhưng xét họ không trực tiếp sinh sống trên thửa đất 406, không có quyền sử dụng đất chung và giá trị toàn bộ công trình xây dựng trên phần đất chia cho bà Mười (80.979.381 đồng) đã được Tòa án buộc bà Mười thanh toán cho vợ chồng ông Các nên thiếu sót này không làm thay đổi bản chất đường lối giải quyết vụ án, chỉ cần nêu rút kinh nghiệm.",
+      "Đối với Bản di chúc ngày 03/7/2011 (BL 456), cụ Côn không biết chữ, bản di chúc được đánh máy sẵn chỉ có dấu vân tay không rõ ngón, không có công chứng hoặc chứng thực của cơ quan có thẩm quyền; cả hai người được ghi là người làm chứng và chính quyền thôn (bà Đỗ Thị Ký tại BL 303 và ông Tạ Văn Chung tại BL 316) đều khai không được chứng kiến việc cụ Côn lập hay đọc di chúc mà bản di chúc đã đánh máy sẵn từ trước; mặt khác di chúc định đoạt cả phần di sản của cụ Quý (chết năm 2004 không có di chúc) và phần đất nông nghiệp có định suất của bà Mười. Tòa án hai cấp tuyên di chúc vô hiệu là đúng các Điều 650, 652, 656 Bộ luật Dân sự năm 2005.",
+      "Đối với lời khai của bà Tạ Thị Quanh, tại Biên bản làm việc ngày 08/10/2024 (BL 194), chính bà Quanh khai đề nghị Tòa án chia thừa kế cho bà theo đúng quy định của pháp luật, hoàn toàn không có việc bà Quanh đề nghị bác đơn khởi kiện của bà Mười hay tặng cho kỷ phần cho ông Các như đơn đề nghị nêu.",
+      "Ngoài ra, tại mục 2.6 phần Quyết định Bản án sơ thẩm (BL 419) ghi thiếu tên bà Tạ Thị Chín trong số những người được ông Các trả 8.316.900 đồng tiền bồi thường đất nông nghiệp so với mục [21] phần Nhận định (BL 421) là sai sót kỹ thuật cần rút kinh nghiệm hoặc đề nghị Tòa án cấp sơ thẩm đính chính theo Điều 268 Bộ luật Tố tụng dân sự, không cần thiết phải kháng nghị theo thủ tục giám đốc thẩm."
+    ],
+    "de_xuat_chot": "Không có căn cứ kháng nghị theo thủ tục giám đốc thẩm; ban hành Thông báo giải quyết đơn cho các đương sự.",
+    "_phan_tich_from_kn": false,
+    "du_thao_y_kien_tham_phan": [],
+    "cac_muc_phan_tich": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "1",
+      "ten": "Tra_loi_don",
+      "loai": "tra_loi_don",
+      "mo_ta": "Trả lời đơn (Không kháng nghị) — Giữ nguyên Bản án PT số 166/2025/DS-PT và Bản án ST số 47/2025/DS-ST",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Thửa đất số 406, tờ bản đồ số 39 có nguồn gốc do cụ Tạ Văn Quý và cụ Lưu Thị Côn tạo lập. Theo hồ sơ cấp giấy chứng nhận quyền sử dụng đất năm 2000 (BL 213-215), cùng ngày 28/4/2000 cụ Quý kê khai thửa 406 (300m²), đồng thời chính ông Tạ Văn Các và bà Trần Thị Chí kê khai thửa 300 (312m²), ông Tạ Văn Tiếp kê khai thửa 301 (184m²) và cả ba hộ đều được UBND huyện Yên Dũng cấp giấy chứng nhận ngày 15/8/2000. Tại Đơn xác nhận ngày 18/6/2025 (BL 458-459) và Biên bản xác minh ngày 08/10/2024 (BL 190), Công an phường Đồng Sơn xác nhận trang 68 sổ hộ khẩu quyển số 01 là hộ ông Tạ Văn Các, còn cụ Quý và cụ Côn ban đầu ở trang 67 (hộ ông Tiếp) mới chuyển sang trang 68 nhưng không xác định được thời gian chuyển là trước hay sau ngày 15/8/2000. Do đó, Tòa án hai cấp xác định thửa đất số 406 là tài sản chung của cụ Quý, cụ Côn chứ không phải tài sản chung của 10 nhân khẩu hộ ông Các là có căn cứ.",
+          "Việc Tòa án hai cấp không đưa 05 người con của ông Các (các chị Quyên, Liên, Hiền, Hậu, Giang) vào tham gia tố tụng tuy có thiếu sót về thủ tục, nhưng xét họ không trực tiếp sinh sống trên thửa đất 406, không có quyền sử dụng đất chung và giá trị toàn bộ công trình xây dựng trên phần đất chia cho bà Mười (80.979.381 đồng) đã được Tòa án buộc bà Mười thanh toán cho vợ chồng ông Các nên thiếu sót này không làm thay đổi bản chất đường lối giải quyết vụ án, chỉ cần nêu rút kinh nghiệm.",
+          "Đối với Bản di chúc ngày 03/7/2011 (BL 456), cụ Côn không biết chữ, bản di chúc được đánh máy sẵn chỉ có dấu vân tay không rõ ngón, không có công chứng hoặc chứng thực; cả hai người làm chứng và chính quyền thôn (bà Đỗ Thị Ký tại BL 303 và ông Tạ Văn Chung tại BL 316) đều khai không được chứng kiến việc cụ Côn lập hay đọc di chúc; mặt khác di chúc định đoạt cả phần di sản của cụ Quý (chết năm 2004 không di chúc) và phần đất nông nghiệp có định suất của bà Mười. Tòa án hai cấp tuyên di chúc vô hiệu là đúng các Điều 650, 652, 656 Bộ luật Dân sự năm 2005.",
+          "Đối với lời khai của bà Tạ Thị Quanh, tại Biên bản làm việc ngày 08/10/2024 (BL 194), chính bà Quanh đề nghị Tòa án chia thừa kế cho bà theo pháp luật, không có việc bà Quanh đề nghị bác đơn của bà Mười hay tặng cho kỷ phần cho ông Các như đơn đề nghị nêu.",
+          "Ngoài ra, tại mục 2.6 phần Quyết định Bản án sơ thẩm (BL 419) ghi thiếu tên bà Tạ Thị Chín được hưởng 8.316.900 đồng so với mục [21] phần Nhận định (BL 421) là sai sót kỹ thuật cần rút kinh nghiệm, không làm thay đổi đường lối giải quyết vụ án nên không cần thiết phải kháng nghị."
+        ],
+        "de_xuat_chot": "Không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh; ban hành Thông báo giải quyết đơn cho các đương sự."
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề nghị xem xét theo thủ tục giám đốc thẩm đề ngày 24/11/2025 của ông Tạ Văn Các, bà Trần Thị Chí, anh Tạ Thanh Sơn và các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh về vụ án \"Tranh chấp về thừa kế tài sản\" giữa nguyên đơn là bà Tạ Thị Mười với bị đơn là ông Tạ Văn Các.",
+        "Sau khi nghiên cứu hồ sơ vụ án, Tòa án nhân dân tối cao nhận thấy: Thửa đất số 406, tờ bản đồ số 39, diện tích đo thực tế 292m² tại Tổ dân phố Chùa, phường Tiền Phong, tỉnh Bắc Ninh có nguồn gốc do cụ Tạ Văn Quý và cụ Lưu Thị Côn tạo lập. Năm 2000, cụ Quý kê khai thửa 406, đồng thời ông Tạ Văn Các và bà Trần Thị Chí kê khai thửa 300 (312m²), ông Tạ Văn Tiếp kê khai thửa 301 (184m²) và cùng được UBND huyện Yên Dũng cấp giấy chứng nhận quyền sử dụng đất ngày 15/8/2000; xác nhận của Công an phường Đồng Sơn ngày 18/6/2025 cũng khẳng định không rõ thời điểm cụ Quý, cụ Côn chuyển sang trang 68 sổ hộ khẩu hộ ông Các. Vì vậy, Tòa án hai cấp xác định thửa đất số 406 và số tiền bồi thường đất nông nghiệp 83.169.000 đồng là di sản thừa kế của cụ Quý, cụ Côn, không phải tài sản chung của hộ gia đình 10 nhân khẩu là có căn cứ.",
+        "Đối với Bản di chúc ngày 03/7/2011, cụ Côn là người không biết chữ nhưng bản di chúc được đánh máy sẵn, chỉ có dấu vân tay không rõ ngón, không công chứng hoặc chứng thực, người làm chứng và chính quyền thôn đều xác nhận không chứng kiến việc cụ Côn lập di chúc, đồng thời di chúc định đoạt cả phần di sản của cụ Quý (chết năm 2004) nên Tòa án tuyên di chúc vô hiệu là đúng pháp luật. Tại Biên bản làm việc ngày 08/10/2024, bà Tạ Thị Quanh cũng đề nghị Tòa án chia thừa kế cho bà theo pháp luật, không có việc tặng cho kỷ phần cho ông Các. Tòa án hai cấp đã trích công sức cho ông Các bằng 1/10 giá trị di sản và buộc bà Mười thanh toán toàn bộ giá trị tài sản trên đất (80.979.381 đồng) cho vợ chồng ông Các là bảo đảm quyền lợi hợp pháp của gia đình ông Các.",
+        "Do đó, không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh theo quy định tại Điều 326 Bộ luật Tố tụng dân sự. Tòa án nhân dân tối cao thông báo để các ông, bà được biết."
+      ]
+    },
+    {
+      "ma": "2",
+      "ten": "Trung_gian_Dinh_chinh_D268",
+      "loai": "trung_gian",
+      "kem_to_trinh": true,
+      "mo_ta": "Văn bản trung gian — Yêu cầu TAND khu vực 1 - Bắc Ninh kiểm tra, đính chính theo Điều 268 BLTTDS trước khi trả lời đơn",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Về cơ bản nội dung giải quyết vụ án của Tòa án hai cấp là có căn cứ đối với nguồn gốc thửa đất số 406, tính vô hiệu của Bản di chúc ngày 03/7/2011 (BL 456), tư cách thừa kế của bà Tạ Thị Quanh (BL 194) và công sức quản lý, tôn tạo của ông Tạ Văn Các.",
+          "Tuy nhiên, qua đối chiếu giữa phần Nhận định và phần Quyết định của Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025 (được Bản án phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 giữ nguyên) phát hiện có sự thiếu sót kỹ thuật trong phần Quyết định: Tại mục [21] phần Nhận định (BL 421), Hội đồng xét xử xác định số tiền bồi thường đất nông nghiệp 83.169.000 đồng được chia làm 10 suất, trong đó ông Tạ Văn Các phải trả cho 08 đồng thừa kế còn lại (gồm bà Quanh, bà Vững, bà Bền, ông Tiếp, ông Lối, bà Đãi, bà Chín, bà Mười) mỗi người 8.316.900 đồng. Nhưng tại mục 2.6 phần Quyết định (BL 419), Tòa án sơ thẩm chỉ tuyên ông Các trả cho bà Vững, bà Bền, ông Lối, bà Đãi mỗi người 8.316.900 đồng, bỏ sót tên bà Tạ Thị Chín.",
+          "Sai sót này không làm thay đổi đường lối giải quyết vụ án và không ảnh hưởng đến quyền lợi của người gửi đơn, nhưng ảnh hưởng trực tiếp đến việc thi hành án đối với phần quyền lợi 8.316.900 đồng của bà Tạ Thị Chín. Cần ban hành văn bản yêu cầu Tòa án nhân dân khu vực 1 - Bắc Ninh (kế thừa Tòa án nhân dân thành phố Bắc Giang) kiểm tra, xem xét đính chính bản án theo quy định tại Điều 268 Bộ luật Tố tụng dân sự trước khi ban hành Thông báo giải quyết đơn cho đương sự."
+        ],
+        "de_xuat_chot": "Ban hành Công văn yêu cầu Tòa án nhân dân khu vực 1 - Bắc Ninh kiểm tra, xem xét đính chính sai sót kỹ thuật tại mục 2.6 phần Quyết định Bản án sơ thẩm số 47/2025/DS-ST theo Điều 268 Bộ luật Tố tụng dân sự trước khi trả lời đơn."
+      },
+      "van_ban_trung_gian": {
+        "loai_van_ban": "cong_van_dinh_chinh",
+        "tieu_de": "CÔNG VĂN",
+        "trich_yeu": "V/v kiểm tra, xem xét đính chính Bản án dân sự sơ thẩm số 47/2025/DS-ST",
+        "kinh_gui": [
+          "Tòa án nhân dân khu vực 1 - Bắc Ninh"
+        ],
+        "noi_dung": [
+          "Tòa án nhân dân tối cao đang xem xét đơn đề nghị giám đốc thẩm của ông Tạ Văn Các, bà Trần Thị Chí và các đồng thừa kế/người liên quan đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh (giữ nguyên Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025 của Tòa án nhân dân thành phố Bắc Giang, nay là Tòa án nhân dân khu vực 1 - Bắc Ninh) về vụ án \"Tranh chấp về thừa kế tài sản\" giữa nguyên đơn là bà Tạ Thị Mười với bị đơn là ông Tạ Văn Các.",
+          "Qua nghiên cứu hồ sơ vụ án, Tòa án nhân dân tối cao nhận thấy có sự không thống nhất giữa phần Nhận định và phần Quyết định của Bản án dân sự sơ thẩm số 47/2025/DS-ST nêu trên, cụ thể: Tại mục [21] phần Nhận định (BL 421), Tòa án cấp sơ thẩm xác định số tiền bồi thường đất nông nghiệp 83.169.000 đồng là di sản thừa kế, ông Tạ Văn Các có trách nhiệm trích chia trả cho các đồng thừa kế gồm bà Quanh, bà Vững, bà Bền, ông Tiếp, ông Lối, bà Đãi, bà Chín, bà Mười mỗi người 8.316.900 đồng. Tuy nhiên, tại mục 2.6 phần Quyết định (BL 419), Tòa án cấp sơ thẩm chỉ tuyên: \"Ông Tạ Văn Các phải trích chia trả cho bà Tạ Thị Vững, bà Tạ Thị Bền, ông Tạ Văn Lối, bà Tạ Thị Đãi số tiền bồi thường đất nông nghiệp mỗi người được hưởng là 8.316.900 đồng\", bỏ sót tên bà Tạ Thị Chín.",
+          "Để bảo đảm quyền và lợi ích hợp pháp của đương sự và thuận lợi cho công tác thi hành án, Tòa án nhân dân tối cao đề nghị Tòa án nhân dân khu vực 1 - Bắc Ninh kiểm tra lại hồ sơ vụ án, xem xét việc sửa chữa, bổ sung (đính chính) bản án theo quy định tại Điều 268 Bộ luật Tố tụng dân sự đối với sai sót nêu trên và thông báo kết quả về Tòa án nhân dân tối cao (qua Vụ Giám đốc kiểm tra II) để có căn cứ giải quyết đơn theo quy định."
+        ],
+        "noi_nhan": [
+          "- Như trên;",
+          "- TAND tỉnh Bắc Ninh (để biết);",
+          "- Lưu: HS, VP."
+        ]
+      }
+    },
+    {
+      "ma": "3",
+      "ten": "Khang_nghi_GDT",
+      "loai": "khang_nghi",
+      "mo_ta": "Kháng nghị Giám đốc thẩm — Hủy Bản án PT và Bản án ST để xét xử sơ thẩm lại (thiếu NCQLNVLQ)",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "1) Về việc xác định tư cách người tham gia tố tụng: Theo Giấy chứng nhận quyền sử dụng đất số Q 805529 ngày 15/8/2000 của UBND huyện Yên Dũng, thửa đất số 406, tờ bản đồ số 39, diện tích 300m² được cấp cho \"hộ ông Tạ Văn Quý\". Theo Sổ hộ khẩu quyển số 01 trang 68 (BL 183-185) và Đơn xin xác nhận nhân khẩu ngày 14/5/2025 (BL 339) có xác nhận của Công an phường Đồng Sơn, thành viên hộ gia đình gồm có 10 nhân khẩu, trong đó có 05 người con của ông Tạ Văn Các (các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu, Tạ Thị Giang). Tuy tại xác nhận ngày 18/6/2025 (BL 458-459), Công an phường Đồng Sơn cho rằng không rõ thời điểm cụ Quý, cụ Côn chuyển từ trang 67 sang trang 68, nhưng Tòa án hai cấp chưa làm rõ thời điểm hình thành hộ gia đình sử dụng đất và chưa đưa 05 người con của ông Các vào tham gia tố tụng với tư cách người có quyền lợi, nghĩa vụ liên quan theo Điều 68 Bộ luật Tố tụng dân sự để họ thực hiện quyền trình bày ý kiến, chứng minh công sức đóng góp vào việc tôn tạo, xây dựng nhà ở, công trình trên đất là vi phạm nghiêm trọng thủ tục tố tụng.",
+          "2) Về sai sót giữa Nhận định và Quyết định: Tại mục [21] phần Nhận định Bản án sơ thẩm (BL 421) xác định chia cho 09 đồng thừa kế (trong đó có bà Tạ Thị Chín) mỗi người 8.316.900 đồng tiền bồi thường đất nông nghiệp, nhưng tại mục 2.6 phần Quyết định (BL 419) lại bỏ sót tên bà Tạ Thị Chín, dẫn đến bản án không thể thi hành đầy đủ và thống nhất."
+        ],
+        "de_xuat_chot": "Kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh, đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm theo hướng hủy Bản án dân sự phúc thẩm nêu trên và Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025 của Tòa án nhân dân thành phố Bắc Giang, giao hồ sơ vụ án cho Tòa án nhân dân khu vực 1 - Bắc Ninh giải quyết sơ thẩm lại theo đúng quy định của pháp luật."
+      },
+      "xet_thay": [
+        "[1]. Về việc xác định người tham gia tố tụng: Giấy chứng nhận quyền sử dụng đất số Q 805529 ngày 15/8/2000 đối với thửa đất số 406, tờ bản đồ số 39, diện tích 300m² được UBND huyện Yên Dũng cấp cho \"hộ ông Tạ Văn Quý\". Theo Sổ hộ khẩu quyển số 01 trang 68 (BL 183-185) và Đơn xin xác nhận nhân khẩu ngày 14/5/2025 (BL 339) được Công an phường Đồng Sơn xác nhận, tại thời điểm cấp giấy chứng nhận, ngoài cụ Tạ Văn Quý và cụ Lưu Thị Côn còn có các thành viên khác trong đó có 05 người con của ông Tạ Văn Các (các chị Tạ Thị Quyên, Tạ Thị Liên, Tạ Thị Hiền, Tạ Thị Hậu, Tạ Thị Giang). Tòa án cấp sơ thẩm và Tòa án cấp phúc thẩm chưa xác minh làm rõ thời điểm nhập khẩu để xác định thành viên hộ gia đình có quyền sử dụng đất hợp pháp và không đưa 05 người con của ông Các vào tham gia tố tụng với tư cách người có quyền lợi, nghĩa vụ liên quan theo Điều 68 Bộ luật Tố tụng dân sự để làm rõ quyền lợi và công sức đóng góp tôn tạo tài sản của họ là vi phạm nghiêm trọng thủ tục tố tụng, ảnh hưởng đến quyền và lợi ích hợp pháp của đương sự.",
+        "[2]. Ngoài ra, tại mục [21] phần Nhận định của Bản án sơ thẩm (BL 421) xác định ông Tạ Văn Các phải trích chia cho 08 đồng thừa kế (trong đó có bà Tạ Thị Chín) mỗi người 8.316.900 đồng tiền bồi thường đất nông nghiệp, nhưng tại mục 2.6 phần Quyết định Bản án sơ thẩm (BL 419) lại bỏ sót tên bà Tạ Thị Chín, gây mâu thuẫn giữa Nhận định và Quyết định, ảnh hưởng đến việc thi hành án."
+      ],
+      "quyet_dinh": [
+        "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh về vụ án \"Tranh chấp về thừa kế tài sản\" giữa nguyên đơn là bà Tạ Thị Mười với bị đơn là ông Tạ Văn Các và những người có quyền lợi, nghĩa vụ liên quan khác.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm theo hướng hủy Bản án dân sự phúc thẩm số 166/2025/DS-PT ngày 22/9/2025 của Tòa án nhân dân tỉnh Bắc Ninh và Bản án dân sự sơ thẩm số 47/2025/DS-ST ngày 16/6/2025 của Tòa án nhân dân thành phố Bắc Giang; giao hồ sơ vụ án cho Tòa án nhân dân khu vực 1 - Bắc Ninh xét xử sơ thẩm lại theo đúng quy định của pháp luật."
+      ],
+      "ky_duyet": {
+        "ho_ten_nguoi_ky": "Chánh án Tòa án nhân dân tối cao"
+      }
+    }
+  ],
+  "bao_cao_6_buoc": {
+    "buoc_1_phap_ly": [
+      "- **Luật nội dung:** BLDS 1995 (Đ634–639, 678–682), LĐĐ 1993 (Đ73, 76) áp dụng thời điểm cấp GCN 2000 và mở thừa kế cụ Quý (2004); BLDS 2005 (Đ631–656, 675–685, 733–734), LĐĐ 2003 (Đ105, 106) áp dụng thời điểm lập di chúc và mở thừa kế cụ Côn (2011); BLDS 2015 (Đ212, Đ618, Đ623, Đ688), Luật HNGĐ 2014, NQ 02/2004/NQ-HĐTP, Án lệ 05/2016/AL.",
+      "- **Luật tố tụng:** BLTTDS 2015 (sđbs 2025), Nghị quyết số 01/2025/NQ-HĐTP (Auto-Trigger sau mốc 01/7/2025), NQ 326/2016/UBTVQH14, QC 75 / TB 383 / TB 679."
+    ],
+    "buoc_2_thu_ly": [
+      "- **Chủ thể & Thời hiệu:** Ông Tạ Văn Các (BĐ), bà Trần Thị Chí (NCQLNVLQ), anh Tạ Thanh Sơn (NCQLNVLQ) và các con ông Các có đơn đề ngày 24/11/2025 (còn thời hiệu 03 năm tính từ ngày tuyên án PT 22/9/2025 theo Đ334 BLTTDS).",
+      "- **Thẩm quyền:** Bản án PT số 166/2025/DS-PT ngày 22/9/2025 của TAND tỉnh Bắc Ninh thuộc thẩm quyền giải quyết theo thủ tục GĐT của Chánh án TAND tối cao theo Đ331 BLTTDS sđbs 2025 và NQ 01/2025/NQ-HĐTP.",
+      "- **Chế độ hồ sơ:** Đã rút hồ sơ gốc (376 trang, đủ bút lục ST & PT)."
+    ],
+    "buoc_2_tinh_trang_tha": "Chưa rõ (trong hồ sơ chưa có quyết định hoặc tài liệu thi hành án; gia đình ông Các vẫn đang trực tiếp sử dụng thửa đất số 406).",
+    "buoc_3_timeline": {
+      "headers": [
+        "Mốc thời gian",
+        "Sự kiện pháp lý chính",
+        "Bút lục / Nguồn"
+      ],
+      "rows": [
+        [
+          "15/8/2000",
+          "UBND huyện Yên Dũng cấp GCNQSDĐ số Q 805529 thửa 406 (300m²) cho hộ cụ Quý; đồng thời cấp GCN cho hộ ông Các (thửa 300, 312m²) và hộ ông Tiếp (thửa 301, 184m²).",
+          "BL 118, 213–215"
+        ],
+        [
+          "05/02/2004",
+          "Cụ Tạ Văn Quý chết (không để lại di chúc).",
+          "BL 425"
+        ],
+        [
+          "03/7/2011",
+          "Cụ Lưu Thị Côn điểm chỉ vào Bản di chúc đánh máy sẵn để lại toàn bộ đất ở và đất nông nghiệp cho ông Các.",
+          "BL 456, 303, 316"
+        ],
+        [
+          "21/10/2011",
+          "Cụ Lưu Thị Côn chết.",
+          "BL 425"
+        ],
+        [
+          "30/12/2016 – 2021",
+          "Ông Các kê khai gộp đất nông nghiệp vào GCN hộ ông Các; năm 2021 Nhà nước thu hồi thửa 630, 607 bồi thường 101.853.750đ.",
+          "BL 120, 205–209"
+        ],
+        [
+          "29/01/2024 – 09/4/2024",
+          "Bà Mười khởi kiện; TAND TP Bắc Giang thụ lý vụ án số 49/2024/TLST-DS.",
+          "BL 1–5, 33–37"
+        ],
+        [
+          "16/6/2025",
+          "TAND TP Bắc Giang tuyên Bản án ST số 47/2025/DS-ST.",
+          "BL 418–439"
+        ],
+        [
+          "22/9/2025",
+          "TAND tỉnh Bắc Ninh tuyên Bản án PT số 166/2025/DS-PT giữ nguyên Bản án ST.",
+          "BL 506–515"
+        ],
+        [
+          "24/11/2025",
+          "Ông Các, bà Chí và các con gửi Đơn đề nghị xem xét theo thủ tục GĐT.",
+          "Đơn GĐT"
+        ]
+      ]
+    },
+    "buoc_3_van_de_cot_loi": {
+      "headers": [
+        "Nhóm yêu cầu (Đ200/201 BLTTDS)",
+        "Nội dung cốt lõi",
+        "Trạng thái giải quyết"
+      ],
+      "rows": [
+        [
+          "1. Yêu cầu khởi kiện (Bà Mười)",
+          "Chia thừa kế theo pháp luật thửa 406 (292m²) và tiền bồi thường đất NN 83.169.000đ; rút yêu cầu đối với thửa 187, 324.",
+          "Đã giải quyết (Đình chỉ thửa 187, 324; chấp nhận chia thừa kế thửa 406 & 83.169.000đ)."
+        ],
+        [
+          "2. Yêu cầu phản tố (Ông Các)",
+          "Không có đơn phản tố; đề nghị bác đơn, công nhận di chúc 03/7/2011, tính công sức & tài sản trên đất.",
+          "Đã xem xét (Bác di chúc; trích 1/10 công sức và thanh toán 80.979.381đ tài sản trên đất)."
+        ],
+        [
+          "3. Yêu cầu độc lập (NCQLNVLQ)",
+          "Không có yêu cầu độc lập; bà Quanh khai đề nghị chia cho bà 1 kỷ phần theo pháp luật (BL 194).",
+          "Đã giải quyết (Chia 1 kỷ phần cho bà Quanh)."
+        ]
+      ]
+    },
+    "buoc_4_danh_gia_toan_dien": {
+      "headers": [
+        "Trụ cột nghiệp vụ",
+        "Đánh giá độc lập hồ sơ",
+        "Kết luận"
+      ],
+      "rows": [
+        [
+          "1. Tố tụng & Thẩm quyền",
+          "Thụ lý, ST, PT đúng thẩm quyền (chuyển tiếp hợp lệ theo NQ 01/2025). Chưa đưa 05 con ông Các tham gia tố tụng.",
+          "Thiếu sót nhỏ (chưa đưa 05 con ông Các), không làm thay đổi bản chất vụ án."
+        ],
+        [
+          "2. Chứng cứ",
+          "Đã thu thập đầy đủ hồ sơ cấp GCN 2000 (BL 213–215), xác minh CA 08/10/2024 (BL 190) và 18/6/2025 (BL 458–459), lời khai nhân chứng di chúc (BL 303, 316).",
+          "Đầy đủ, khách quan."
+        ],
+        [
+          "3. Pháp luật nội dung",
+          "Xác định thửa 406 là di sản của 2 cụ; tuyên di chúc 03/7/2011 vô hiệu (Đ650, 652, 656 BLDS 2005); chia công sức 1/10 (Án lệ 05/2016/AL) và trả giá trị công trình 80.979.381đ.",
+          "Đúng pháp luật."
+        ],
+        [
+          "4. Quyết định & Số học",
+          "Số liệu định giá, kỷ phần (241.916.900đ), tài sản trên đất (80.979.381đ), án phí (12.095.000đ) khớp 100%. Riêng mục 2.6 QĐ ST thiếu tên bà Tạ Thị Chín (8.316.900đ).",
+          "Sai sót kỹ thuật có thể đính chính theo Đ268 BLTTDS."
+        ]
+      ]
+    },
+    "buoc_5_danh_gia": {
+      "headers": [
+        "Vấn đề",
+        "Nhận xét",
+        "Mức độ"
+      ],
+      "rows": [
+        [
+          "Đ1: Thiếu 05 con ông Các",
+          "Các con không ở trên thửa 406, hộ ông Các đã có GCN riêng thửa 300 cùng ngày 15/8/2000; công trình đã thanh toán cho ông Các.",
+          "Sai sót nhỏ – Không kháng nghị (hoặc xem xét PA3 nếu đánh giá vi phạm nghiêm trọng)."
+        ],
+        [
+          "Đ2–Đ6: Nhân chứng, XN nhân khẩu, đổi đất, di chúc, bà Quanh",
+          "Tòa đã công bố lời khai nhân chứng; CA xác nhận 18/6/2025 không rõ ngày chuyển khẩu; di chúc vô hiệu; bà Quanh xin chia thừa kế (BL 194).",
+          "Không có căn cứ."
+        ],
+        [
+          "Mục 2.6 QĐ ST thiếu tên bà Chín",
+          "Mâu thuẫn kỹ thuật giữa Nhận định Mục [21] và Quyết định Mục 2.6.",
+          "Đính chính theo Đ268 BLTTDS (PA2)."
+        ]
+      ]
+    },
+    "buoc_5_phan_bien_nguoc": "Lập luận phản biện mạnh nhất bảo vệ hướng Kháng nghị: GCNQSDĐ thửa 406 cấp cho 'hộ ông Tạ Văn Quý' và Sổ hộ khẩu trang 68 có tên 05 con của ông Các nên việc không đưa họ vào tham gia tố tụng có thể bị coi là vi phạm Đ68 BLTTDS. Tuy nhiên, qua Bộ lọc 3 câu hỏi (Đ326 BLTTDS): cùng ngày 15/8/2000 hộ ông Các đã được cấp GCN riêng thửa 300 (312m²), CA xác nhận không rõ ngày cụ Quý chuyển sang trang 68, và toàn bộ tài sản trên đất đã thanh toán cho ông Các nên sai sót không làm thay đổi bản chất vụ án.",
+    "du_thao_y_kien_tham_phan": [
+      "Nhất trí với quan điểm của Thư ký viên đề xuất phương án Trả lời đơn (Không kháng nghị), đồng thời có thể cân nhắc ban hành văn bản đề nghị TAND khu vực 1 - Bắc Ninh kiểm tra đính chính thiếu sót kỹ thuật tên bà Tạ Thị Chín tại Mục 2.6 Quyết định Bản án sơ thẩm theo Điều 268 BLTTDS."
+    ]
+  }
+}
