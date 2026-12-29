@@ -30,7 +30,7 @@ Thư mục tổng hợp toàn bộ sản phẩm văn bản đầu ra của hệ 
 | 17 | 27/11/2026 | [`17_DONE_Vu_Ho_Van_Phon_Pham_Thi_Vong/`](17_DONE_Vu_Ho_Van_Phon_Pham_Thi_Vong/) | 2 |
 | 18 | 26/11/2026 | [`18_Vu_Tran_Thi_Lien_Nguyen_Thi_Huong/`](18_Vu_Tran_Thi_Lien_Nguyen_Thi_Huong/) | 7 |
 | 19 | 26/11/2026 | [`19_Vu_Vo_Van_Ut_Vo_Thi_Ut/`](19_Vu_Vo_Van_Ut_Vo_Thi_Ut/) | 5 |
-| 20 | 26/11/2026 | [`20_Vu_Bui_Van_Cuoc_Pham_Thi_Qui/`](20_Vu_Bui_Van_Cuoc_Pham_Thi_Qui/) | 7 |
+| 20 | 26/11/2026 | [`20_Vu_Bui_Van_Cuoc_Pham_Thi_Qui/`](20_Vu_Bui_Van_Cuoc_Pham_Thi_Qui/) | 13 |
 | 21 | 26/11/2026 | [`21_Vu_Le_Thi_Tuyet_Mai_Au_Thi_Kieu_Trang/`](21_Vu_Le_Thi_Tuyet_Mai_Au_Thi_Kieu_Trang/) | 5 |
 | 22 | 25/11/2026 | [`22_DONE_Vu_Phan_Van_Bay_Tran_Van_Mung/`](22_DONE_Vu_Phan_Van_Bay_Tran_Van_Mung/) | 2 |
 | 23 | 05/11/2026 | [`23_Vu_Nguyen_Ngoc_Hien_Nguyen_Kien_Thanh/`](23_Vu_Nguyen_Ngoc_Hien_Nguyen_Kien_Thanh/) | 4 |

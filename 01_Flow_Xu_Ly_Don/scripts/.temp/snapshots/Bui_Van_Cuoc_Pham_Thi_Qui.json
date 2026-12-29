@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "co_quan_cap_tren": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "don_vi_trinh": "VỤ GIÁM ĐỐC KIỂM TRA II",
+    "thu_tuc": "GIÁM ĐỐC THẨM",
+    "nguoi_nhan_trinh": "CHÁNH ÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "chuc_danh_tham_phan": "Thẩm phán TANDTC",
+    "che_do_rut_gon": false,
+    "loai_vu_an": "dân sự",
+    "quan_he_tranh_chap": "Tranh chấp hợp đồng thuê quyền sử dụng đất, tranh chấp hợp đồng chuyển nhượng quyền sử dụng đất",
+    "so_ba_st": "74/2024/DS-ST",
+    "ngay_ba_st": "15/5/2024",
+    "toa_an_st": "Tòa án nhân dân huyện Ba Tri, tỉnh Bến Tre",
+    "so_ba_pt": "576/2024/DS-PT",
+    "ngay_ba_pt": "14/11/2024",
+    "toa_an_pt": "Tòa án nhân dân tỉnh Bến Tre",
+    "ngay_don": "06/02/2025",
+    "dia_danh": "Hà Nội",
+    "nam_trinh": "2026",
+    "co_quan_ban_hanh": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "ngay_trinh": "",
+    "thang_trinh": "",
+    "ngay_ky": "",
+    "thang_ky": "",
+    "nam_ky": "2026"
+  },
+  "duong_su": {
+    "nguyen_don": [
+      {
+        "ho_ten": "Ông Bùi Văn Cược",
+        "nam_sinh": "1937 (chết)",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Ông Bùi Văn Cược, sinh năm 1937 (chết), địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": [
+          {
+            "vai_tro": "Người kế thừa quyền, nghĩa vụ tố tụng của ông Cược",
+            "thong_tin": "Bà Lê Thị Liên (sn 1950), bà Bùi Thị Kim Kiều (sn 1986), bà Bùi Thị Kim Truyền (sn 1971), bà Bùi Thị Kim Nguyên (sn 1969), bà Bùi Thị Kim Hằng (sn 1975), bà Bùi Thị Kim Tuyến (sn 1982), bà Bùi Thị Kim Oanh (sn 1984)",
+            "dia_chi": "",
+            "mo_ta": "Bà Lê Thị Liên (sn 1950), bà Bùi Thị Kim Kiều (sn 1986), bà Bùi Thị Kim Truyền (sn 1971), bà Bùi Thị Kim Nguyên (sn 1969), bà Bùi Thị Kim Hằng (sn 1975), bà Bùi Thị Kim Tuyến (sn 1982), bà Bùi Thị Kim Oanh (sn 1984)"
+          }
+        ]
+      },
+      {
+        "ho_ten": "Ông Phạm Văn Phúc",
+        "nam_sinh": "1968",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Ông Phạm Văn Phúc, sinh năm 1968, địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Bùi Thị Kim Truyền",
+        "nam_sinh": "1971",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Bà Bùi Thị Kim Truyền, sinh năm 1971, địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      }
+    ],
+    "bi_don": [
+      {
+        "ho_ten": "Bà Phạm Thị Quí",
+        "nam_sinh": "1964",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Bà Phạm Thị Quí, sinh năm 1964, địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      }
+    ],
+    "nguoi_lien_quan": [
+      {
+        "ho_ten": "Ông Võ Văn Dễ",
+        "nam_sinh": "1960",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Ông Võ Văn Dễ, sinh năm 1960, địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Bùi Thị Kim Tuyến",
+        "nam_sinh": "1982",
+        "dia_chi": "Số 175 ấp Giồng Trôm, xã An Ngãi Tây, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Bà Bùi Thị Kim Tuyến, sinh năm 1982, địa chỉ: Số 175 ấp Giồng Trôm, xã An Ngãi Tây, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Bùi Thị Kim Oanh",
+        "nam_sinh": "1984",
+        "dia_chi": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Bà Bùi Thị Kim Oanh, sinh năm 1984, địa chỉ: Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Bùi Thị Kim Nguyên",
+        "nam_sinh": "1969",
+        "dia_chi": "Ấp Vĩnh Đức Đông, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "mo_ta": "Bà Bùi Thị Kim Nguyên, sinh năm 1969, địa chỉ: Ấp Vĩnh Đức Đông, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre",
+        "dai_dien": []
+      },
+      {
+        "ho_ten": "Bà Bùi Thị Kim Hằng",
+        "nam_sinh": "1975",
+        "dia_chi": "Số 365/25 Hậu Giang, Phường 11, Quận 6, Thành phố Hồ Chí Minh",
+        "mo_ta": "Bà Bùi Thị Kim Hằng, sinh năm 1975, địa chỉ: Số 365/25 Hậu Giang, Phường 11, Quận 6, Thành phố Hồ Chí Minh",
+        "dai_dien": []
+      }
+    ],
+    "dai_dien_nguyen_don": [],
+    "dai_dien_bi_don": [],
+    "dai_dien_nguoi_lien_quan": [],
+    "nhan_nguoi_de_nghi": "Người đề nghị giám đốc thẩm",
+    "nguoi_de_nghi": "Bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc, bà Bùi Thị Kim Nguyên, bà Lê Thị Liên, bà Bùi Thị Kim Kiều",
+    "dia_chi_nguoi_gui": "Ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre"
+  },
+  "muc_1_noi_dung": {
+    "yeu_cau_khoi_kien": [
+      "Theo đơn khởi kiện đề ngày 10/12/2022 và quá trình giải quyết vụ án, nguyên đơn ông Bùi Văn Cược (chết năm 2023, có những người kế thừa quyền, nghĩa vụ tố tụng là bà Lê Thị Liên, bà Bùi Thị Kim Kiều, bà Bùi Thị Kim Truyền, bà Bùi Thị Kim Nguyên, bà Bùi Thị Kim Hằng, bà Bùi Thị Kim Tuyến, bà Bùi Thị Kim Oanh), ông Phạm Văn Phúc và bà Bùi Thị Kim Truyền trình bày: Thửa đất số 646 và thửa đất số 682, cùng tờ bản đồ số 05, tọa lạc tại ấp Bảo Hòa, xã Vĩnh Hòa, huyện Ba Tri, tỉnh Bến Tre (tổng diện tích đo đạc thực tế 1.741,6 m²) có nguồn gốc do tập đoàn sản xuất cấp cho hộ gia đình ông Cược khoảng năm 1986–1987 (gồm 06 nhân khẩu), được UBND huyện Ba Tri cấp Giấy chứng nhận quyền sử dụng đất cho hộ ông Cược ngày 14/12/1993.",
+      "Khoảng năm 2000–2003, bà Truyền và ông Phúc lập giấy viết tay không ghi ngày tháng cho vợ chồng bà Phạm Thị Quí, ông Võ Văn Dễ thục (cho mượn) hai thửa đất nêu trên với giá 13 chỉ vàng 24K, thỏa thuận khi nào có vàng thì chuộc lại đất; việc này ông Cược và các thành viên khác trong hộ gia đình không biết, không ký tên và không nhận vàng. Đến năm 2005, ông Cược làm thủ tục phân chia và bà Truyền được cấp Giấy chứng nhận quyền sử dụng đất ngày 15/8/2005 đối với thửa 682 (diện tích 1.310 m²), còn thửa 646 (diện tích 615 m²) vẫn do hộ ông Cược đứng tên. Nguyên đơn yêu cầu Tòa án tuyên vô hiệu hợp đồng thuê (cho mượn) đất không đề ngày tháng giữa vợ chồng bà Truyền với vợ chồng bà Quí; buộc bà Quí, ông Dễ trả lại toàn bộ diện tích đất đo đạc thực tế 1.741,6 m² (thửa 646: 599,8 m²; thửa 682: 1.141,8 m²) và nguyên đơn đồng ý trả lại 13 chỉ vàng 24K cho bà Quí, ông Dễ (không thay đổi, bổ sung hay rút yêu cầu khởi kiện)."
+    ],
+    "yeu_cau_phan_to": [
+      "Tại đơn yêu cầu phản tố ngày 25/8/2023 và quá trình giải quyết vụ án, bị đơn bà Phạm Thị Quí không đồng ý yêu cầu khởi kiện của nguyên đơn và trình bày: Vào năm 1999, vợ chồng bà đã mua đứt hai thửa đất số 646 và 682 từ bà Truyền, ông Phúc với giá 13 chỉ vàng 24K, hai bên viết giấy tay là 'cho mượn đất' theo tập quán để tránh tiếng bán đất, đã giao đủ 13 chỉ vàng và nhận đất quản lý, cải tạo, canh tác liên tục từ năm 1999 đến nay mà các thành viên gia đình ông Cược đều biết và không phản đối. Do đó, bà Quí có yêu cầu phản tố buộc bà Truyền, ông Phúc phải làm thủ tục chuyển nhượng quyền sử dụng đất diện tích đo đạc thực tế 1.141,8 m² thuộc thửa 682 và buộc bà Truyền cùng những người kế thừa quyền, nghĩa vụ tố tụng của ông Cược phải làm thủ tục chuyển nhượng quyền sử dụng đất diện tích đo đạc thực tế 599,8 m² thuộc thửa 646 cho bà Quí, ông Dễ đứng tên Giấy chứng nhận quyền sử dụng đất."
+    ],
+    "yeu_cau_nguoi_lien_quan": [
+      "Người có quyền lợi, nghĩa vụ liên quan ông Võ Văn Dễ (chồng bà Quí) thống nhất với lời trình bày và yêu cầu phản tố của bà Quí. Các thành viên hộ ông Cược và người kế thừa quyền, nghĩa vụ tố tụng của ông Cược gồm bà Lê Thị Liên, bà Bùi Thị Kim Kiều, bà Bùi Thị Kim Nguyên, bà Bùi Thị Kim Tuyến, bà Bùi Thị Kim Oanh, bà Bùi Thị Kim Hằng thống nhất với yêu cầu khởi kiện của nguyên đơn, không có yêu cầu độc lập."
+    ]
+  },
+  "muc_2_qua_trinh": {
+    "so_tham_tieu_de": "1. Tòa án cấp sơ thẩm tuyên xử:",
+    "so_tham_quyet_dinh": [
+      "Bác toàn bộ yêu cầu khởi kiện của nguyên đơn và những người kế thừa quyền, nghĩa vụ tố tụng của ông Bùi Văn Cược về việc yêu cầu hủy hợp đồng thuê quyền sử dụng đất và buộc bà Quí, ông Dễ trả lại 1.741,6 m² đất thuộc thửa 646, 682.",
+      "Chấp nhận toàn bộ yêu cầu phản tố của bà Phạm Thị Quí: buộc bà Truyền, ông Phúc chuyển nhượng diện tích 1.141,8 m² thuộc thửa 682; buộc bà Truyền và những người kế thừa của ông Cược chuyển nhượng diện tích 599,8 m² thuộc thửa 646 cho bà Quí, ông Dễ đứng tên Giấy chứng nhận quyền sử dụng đất.",
+      "Về chi phí tố tụng: buộc ông Phúc, bà Truyền chịu 3.932.000 đồng. Về án phí dân sự sơ thẩm không có giá ngạch: các nguyên đơn phải chịu 600.000 đồng."
+    ],
+    "so_tham_ghi_chu": [],
+    "phuc_tham_tieu_de": "2. Tòa án cấp phúc thẩm tuyên xử:",
+    "phuc_tham_quyet_dinh": [
+      "Sửa Bản án dân sự sơ thẩm số 74/2024/DS-ST ngày 15/5/2024 của Tòa án nhân dân huyện Ba Tri:",
+      "Chấp nhận một phần yêu cầu khởi kiện của nguyên đơn: buộc bà Phạm Thị Quí, ông Võ Văn Dễ trả lại diện tích 599,8 m² thuộc thửa 646, tờ bản đồ số 05, xã Vĩnh Hòa, huyện Ba Tri cho hộ ông Bùi Văn Cược; không chấp nhận yêu cầu khởi kiện đối với thửa 682 (1.141,8 m²).",
+      "Buộc bà Bùi Thị Kim Truyền và ông Phạm Văn Phúc liên đới trả cho bà Phạm Thị Quí, ông Võ Văn Dễ 4,47 chỉ vàng 24K và bồi thường khoản tiền chênh lệch giá trị quyền sử dụng đất là 110.926.900 đồng.",
+      "Chấp nhận một phần yêu cầu phản tố của bà Phạm Thị Quí: buộc bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc chuyển nhượng quyền sử dụng đất diện tích 1.141,8 m² thuộc thửa 682, tờ bản đồ số 05 cho bà Phạm Thị Quí, ông Võ Văn Dễ đứng tên Giấy chứng nhận quyền sử dụng đất; không chấp nhận yêu cầu phản tố đối với thửa 646.",
+      "Về chi phí tố tụng: tổng chi phí 3.932.000 đồng, mỗi bên chịu ½ (bà Quí phải trả lại nguyên đơn 1.966.000 đồng). Về án phí dân sự sơ thẩm: miễn án phí cho bà Lê Thị Liên và bà Phạm Thị Quí; buộc bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc, bà Bùi Thị Kim Nguyên, bà Bùi Thị Kim Tuyến, bà Bùi Thị Kim Oanh, bà Bùi Thị Kim Hằng, bà Bùi Thị Kim Kiều liên đới chịu án phí có giá ngạch 5.546.345 đồng; ông Võ Văn Dễ chịu 300.000 đồng. Hoàn trả tạm ứng án phí phúc thẩm 300.000 đồng/người cho các đương sự kháng cáo."
+    ],
+    "tien_su_sau_phuc_tham": []
+  },
+  "muc_3_de_nghi": {
+    "mo_dau": "Ngày 06/02/2025, bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc, bà Bùi Thị Kim Nguyên, bà Lê Thị Liên và bà Bùi Thị Kim Kiều có đơn đề nghị xem xét theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm nêu trên với các lý do:",
+    "cac_ly_do": [
+      "Giấy viết tay giữa vợ chồng bà Truyền với bà Quí, ông Dễ là giao dịch 'thục đất', cho mượn đất để bảo đảm khoản 13 chỉ vàng 24K, có thỏa thuận hoàn trả vàng để chuộc lại đất, không phải hợp đồng chuyển nhượng quyền sử dụng đất; giấy không ghi số thửa, tờ bản đồ, sai lệch diện tích và không được công chứng, chứng thực nên vô hiệu.",
+      "Thửa đất 646 và 682 có nguồn gốc cấp cho hộ ông Bùi Văn Cược gồm 06 nhân khẩu; tại thời điểm lập giấy, ông Cược đứng tên Giấy chứng nhận, bà Truyền chỉ canh tác, không có quyền định đoạt; ông Cược và các thành viên khác không biết, không ký tên, không nhận vàng; biên bản phân chia đất năm 2005 cũng không có sự đồng ý đầy đủ của các thành viên hộ nên việc Tòa án công nhận yêu cầu phản tố đối với thửa 682 là không có cơ sở.",
+      "Tòa án cấp phúc thẩm xác định lỗi thuộc về nguyên đơn và buộc nguyên đơn thanh toán 110.926.900 đồng chênh lệch giá là không phù hợp với thỏa thuận hoàn trả 13 chỉ vàng để nhận lại đất."
+    ],
+    "vi_pham_to_tung": [],
+    "vi_pham_noi_dung": []
+  },
+  "muc_4_de_xuat": {
+    "noi_dung_phan_tich": [
+      "Giấy viết tay không đề ngày tháng (bút lục 15) có nội dung thể hiện rõ: bà Bùi Thị Kim Truyền cho vợ chồng ông Võ Văn Dễ, bà Phạm Thị Quí mượn phần đất 19.200 m (hai bên thống nhất là 1.920 m²) và thỏa thuận sau này có gì trở ngại thì vợ chồng bà Truyền hoàn lại 13 chỉ vàng 24K cho vợ chồng ông Dễ. Câu chữ trong văn tự trực tiếp phản ánh giao dịch cố đất (cho mượn đất bảo đảm khoản vàng, có quyền hoàn vàng chuộc lại đất), không phải hợp đồng chuyển nhượng quyền sử dụng đất. Tòa án cấp phúc thẩm chỉ căn cứ lời khai người làm chứng về tập quán địa phương và thời gian sử dụng đất để xác định giao dịch là hợp đồng chuyển nhượng quyền sử dụng đất nhưng chưa đối chất, làm rõ mâu thuẫn với nội dung 'hoàn lại số vàng' ghi trong chính giấy tay.",
+      "Bên cạnh đó, trên cùng một giao dịch viết tay duy nhất và cùng một thời điểm xác lập (khi cả hai thửa đất số 646 và 682 đều đang đứng tên hộ ông Bùi Văn Cược theo Giấy chứng nhận cấp ngày 14/12/1993), Bản án phúc thẩm lại tách đôi đường lối giải quyết: tuyên vô hiệu hợp đồng đối với thửa 646 (buộc trả 4,47 chỉ vàng và bồi thường 110.926.900 đồng do lỗi hoàn toàn thuộc bên bán), nhưng lại công nhận hợp đồng chuyển nhượng đối với thửa 682 chỉ vì đến ngày 15/8/2005 bà Truyền được cấp Giấy chứng nhận trên cơ sở Biên bản phân chia đất ngày 05/4/2005 (chỉ có chữ ký của 03/06 thành viên hộ là ông Cược, bà Truyền, bà Hằng; thiếu bà Nguyên, bà Tuyến, bà Oanh).",
+      "Mặt khác, ngay cả trong trường hợp xác định giao dịch vô hiệu đối với thửa 646, cả bên giao đất và bên nhận đất đều có lỗi khi xác lập giao dịch không đúng quy định pháp luật về đất đai tại thời điểm đất còn đứng tên hộ gia đình, nhưng Tòa án cấp phúc thẩm lại quy toàn bộ lỗi cho bà Truyền, ông Phúc để buộc bồi thường 100% chênh lệch giá trị quyền sử dụng đất (110.926.900 đồng). Ngoài ra, tại mục 8.1 phần Quyết định, Bản án phúc thẩm buộc cả 05 người kế thừa quyền, nghĩa vụ tố tụng của ông Cược (bà Nguyên, Tuyến, Oanh, Hằng, Kiều) liên đới chịu 5.546.345 đồng án phí dân sự sơ thẩm có giá ngạch đối với khoản 110.926.900 đồng mà mục 4 chỉ tuyên buộc riêng bà Truyền, ông Phúc thực hiện, và chưa thu thập, định giá đầy đủ công sức cải tạo, san lấp đất của các bên."
+    ],
+    "de_xuat_chot": "Kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre theo hướng đề nghị hủy Bản án dân sự phúc thẩm (và Bản án dân sự sơ thẩm số 74/2024/DS-ST ngày 15/5/2024 của Tòa án nhân dân huyện Ba Tri) để xét xử lại theo đúng quy định pháp luật.",
+    "du_thao_y_kien_tham_phan": [
+      "Nhất trí với đề xuất của Thẩm tra viên tại Mục IV.1 về việc xem xét kháng nghị giám đốc thẩm do Bản án phúc thẩm có sai lầm nghiêm trọng trong đánh giá chứng cứ (giấy tay BL 15), tách đôi đường lối giải quyết trên cùng một giao dịch và tuyên sai chủ thể chịu án phí sơ thẩm có giá ngạch."
+    ],
+    "_phan_tich_from_kn": false,
+    "cac_muc_phan_tich": []
+  },
+  "phuong_an_list": [
+    {
+      "ma": "A",
+      "ten": "Khang_nghi_GDT",
+      "loai": "khang_nghi",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Giấy viết tay không đề ngày tháng (bút lục 15) thể hiện rõ bà Bùi Thị Kim Truyền cho vợ chồng ông Võ Văn Dễ, bà Phạm Thị Quí mượn phần đất và thỏa thuận sau này hoàn lại 13 chỉ vàng 24K cho vợ chồng ông Dễ. Nội dung này phản ánh giao dịch cố đất (cho mượn đất bảo đảm khoản vàng, có quyền hoàn vàng chuộc lại đất), không phải hợp đồng chuyển nhượng quyền sử dụng đất. Tòa án cấp phúc thẩm chỉ căn cứ lời khai người làm chứng về tập quán địa phương để xác định là hợp đồng chuyển nhượng mà chưa giải thích mâu thuẫn với câu chữ 'hoàn lại số vàng' trong văn tự gốc.",
+          "Trên cùng một giao dịch duy nhất xác lập khi cả hai thửa đất 646 và 682 đều đang đứng tên hộ ông Bùi Văn Cược (Giấy chứng nhận cấp ngày 14/12/1993), Bản án phúc thẩm lại tách đôi: tuyên vô hiệu đối với thửa 646 (buộc bà Truyền, ông Phúc trả 4,47 chỉ vàng và bồi thường 110.926.900 đồng chênh lệch giá do lỗi 100% thuộc nguyên đơn), nhưng lại công nhận hợp đồng đối với thửa 682 dựa vào việc năm 2005 bà Truyền được cấp Giấy chứng nhận theo Biên bản phân chia đất ngày 05/4/2005 (chỉ có 03/06 thành viên hộ ký, thiếu bà Nguyên, bà Tuyến, bà Oanh).",
+          "Đồng thời, việc quy toàn bộ lỗi cho bà Truyền, ông Phúc khi giao dịch vô hiệu đối với thửa 646 và việc buộc cả 05 người kế thừa của ông Cược liên đới chịu 5.546.345 đồng án phí sơ thẩm có giá ngạch (trong khi nghĩa vụ 110.926.900 đồng chỉ tuyên buộc riêng bà Truyền, ông Phúc) là không đúng quy định pháp luật, làm ảnh hưởng nghiêm trọng đến quyền và lợi ích hợp pháp của các đương sự."
+        ],
+        "de_xuat_chot": "Kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre, đề nghị hủy Bản án dân sự phúc thẩm (và Bản án dân sự sơ thẩm số 74/2024/DS-ST ngày 15/5/2024 của Tòa án nhân dân huyện Ba Tri) để xét xử lại theo đúng quy định của pháp luật.",
+        "du_thao_y_kien_tham_phan": []
+      },
+      "xet_thay": [
+        "Giấy viết tay không đề ngày tháng giữa bà Bùi Thị Kim Truyền và ông Võ Văn Dễ, bà Phạm Thị Quí (bút lục 15) có nội dung: bà Truyền cho vợ chồng ông Dễ mượn phần đất và thỏa thuận sau này có trở ngại sẽ hoàn lại 13 chỉ vàng 24K. Nội dung văn bản thể hiện thỏa thuận cho mượn đất bảo đảm khoản vàng để chuộc lại đất, không phải hợp đồng chuyển nhượng quyền sử dụng đất. Tòa án cấp phúc thẩm chỉ căn cứ lời khai người làm chứng để kết luận là hợp đồng chuyển nhượng quyền sử dụng đất nhưng không đối chất, giải thích mâu thuẫn với câu chữ trong văn tự gốc là đánh giá chứng cứ chưa toàn diện, khách quan.",
+        "Tại thời điểm xác lập giao dịch (khoảng năm 1999–2003), cả thửa đất số 646 và thửa đất số 682, tờ bản đồ số 05 đều đứng tên hộ ông Bùi Văn Cược (gồm 06 nhân khẩu) theo Giấy chứng nhận quyền sử dụng đất cấp ngày 14/12/1993. Bản án phúc thẩm tách cùng một giao dịch duy nhất thành vô hiệu đối với thửa 646 nhưng lại công nhận hợp đồng chuyển nhượng đối với thửa 682 chỉ vì năm 2005 bà Truyền được cấp Giấy chứng nhận thửa 682 theo Biên bản phân chia đất ngày 05/4/2005 (chỉ có 03/06 thành viên hộ ký) là có sự mâu thuẫn nội tại và chưa bảo đảm quyền định đoạt của các thành viên hộ gia đình.",
+        "Ngoài ra, nếu giao dịch vô hiệu thì cả hai bên đều có lỗi khi giao dịch không tuân thủ hình thức và điều kiện pháp luật đất đai, nên việc Tòa án cấp phúc thẩm xác định 100% lỗi thuộc về bà Truyền, ông Phúc để buộc bồi thường 110.926.900 đồng đối với thửa 646 là chưa phù hợp. Mặt khác, tại mục 8.1 phần Quyết định, Bản án phúc thẩm buộc cả 05 người kế thừa quyền, nghĩa vụ tố tụng của ông Cược liên đới chịu 5.546.345 đồng án phí sơ thẩm có giá ngạch cho khoản tiền bồi thường chỉ tuyên buộc riêng bà Truyền, ông Phúc là không đúng quy định của Nghị quyết số 326/2016/UBTVQH14."
+      ],
+      "quyet_dinh": [
+        "1. Kháng nghị đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre về vụ án 'Tranh chấp hợp đồng thuê quyền sử dụng đất, tranh chấp hợp đồng chuyển nhượng quyền sử dụng đất' giữa nguyên đơn ông Bùi Văn Cược (do những người kế thừa quyền, nghĩa vụ tố tụng tham gia), ông Phạm Văn Phúc, bà Bùi Thị Kim Truyền với bị đơn bà Phạm Thị Quí.",
+        "2. Đề nghị Hội đồng Thẩm phán Tòa án nhân dân tối cao xét xử giám đốc thẩm, hủy Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre và Bản án dân sự sơ thẩm số 74/2024/DS-ST ngày 15/5/2024 của Tòa án nhân dân huyện Ba Tri; giao hồ sơ vụ án cho Tòa án nhân dân khu vực có thẩm quyền xét xử sơ thẩm lại theo đúng quy định của pháp luật."
+      ],
+      "noi_nhan": [
+        "Chánh án TANDTC (để b/c);",
+        "Viện kiểm sát nhân dân tối cao;",
+        "TAND tỉnh có thẩm quyền; TAND khu vực có thẩm quyền;",
+        "Cơ quan Thi hành án dân sự có thẩm quyền;",
+        "Các đương sự;",
+        "Lưu: Hồ sơ vụ án, Vụ GĐKT II."
+      ]
+    },
+    {
+      "ma": "B",
+      "ten": "Xac_minh_THA",
+      "loai": "trung_gian",
+      "kem_to_trinh": true,
+      "van_ban_trung_gian": {
+        "loai_van_ban": "yeu_cau_xac_minh_tha",
+        "tieu_de": "CÔNG VĂN YÊU CẦU CUNG CẤP THÔNG TIN THI HÀNH ÁN",
+        "trich_yeu": "Về việc xác minh tình trạng thi hành Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre",
+        "kinh_gui": "Cơ quan Thi hành án dân sự có thẩm quyền",
+        "noi_dung": [
+          "Tòa án nhân dân tối cao đang xem xét đơn đề nghị giám đốc thẩm ngày 06/02/2025 của bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc, bà Bùi Thị Kim Nguyên, bà Lê Thị Liên, bà Bùi Thị Kim Kiều đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre.",
+          "Theo hồ sơ vụ án hiện có, chưa có thông tin về kết quả thi hành án đối với các nghĩa vụ giao trả thửa đất số 646 (599,8 m²), chuyển quyền sử dụng đất thửa số 682 (1.141,8 m²), thanh toán 4,47 chỉ vàng 24K và 110.926.900 đồng. Để có cơ sở báo cáo Chánh án Tòa án nhân dân tối cao xem xét việc tạm đình chỉ thi hành án (nếu cần thiết) và giải quyết đơn đúng quy định, đề nghị Quý cơ quan cung cấp bằng văn bản thông tin về tình trạng thụ lý, tổ chức thi hành bản án nêu trên (đặc biệt là việc đã sang tên thửa 682 cho bà Phạm Thị Quí, ông Võ Văn Dễ hay chưa) gửi về Tòa án nhân dân tối cao (qua Vụ Giám đốc kiểm tra II)."
+        ],
+        "noi_nhan": [
+          "Như trên;",
+          "Lưu: Vụ GĐKT II, HS."
+        ]
+      },
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 có hiệu lực thi hành ngay, trong đó buộc bà Truyền, ông Phúc chuyển quyền sử dụng đất thửa 682 (1.141,8 m²) cho bà Quí, ông Dễ và buộc trả vàng, tiền bồi thường 110.926.900 đồng. Hiện hồ sơ chưa có tài liệu thể hiện tình trạng thi hành án thực tế tại cơ quan thi hành án dân sự.",
+          "Để phòng ngừa rủi ro thửa 682 đã bị sang tên hoặc chuyển dịch cho người thứ ba ngay tình trong quá trình xem xét giám đốc thẩm, cần có văn bản yêu cầu cơ quan thi hành án dân sự có thẩm quyền cung cấp thông tin về việc thụ lý, kết quả thi hành bản án trước khi trình ký quyết định giải quyết đơn."
+        ],
+        "de_xuat_chot": "Ban hành công văn yêu cầu cơ quan Thi hành án dân sự có thẩm quyền cung cấp thông tin về tình trạng thi hành Bản án dân sự phúc thẩm số 576/2024/DS-PT để làm căn cứ xem xét tạm đình chỉ thi hành án và xử lý bước tiếp theo.",
+        "du_thao_y_kien_tham_phan": []
+      }
+    },
+    {
+      "ma": "C",
+      "ten": "Tra_loi_don",
+      "loai": "tra_loi_don",
+      "muc_4_de_xuat": {
+        "noi_dung_phan_tich": [
+          "Theo lời khai của những người làm chứng tại địa phương (ông Lê Văn Nghiệp tại bút lục 196, ông Bùi Văn Úc tại bút lục 195) và thực tế quá trình sử dụng đất, từ khoảng năm 1999–2003 sau khi nhận 13 chỉ vàng 24K và giao đất, vợ chồng bà Quí, ông Dễ đã trực tiếp quản lý, san lấp, cải tạo và sử dụng hai thửa đất liên tục hơn 20 năm mà ông Cược và các thành viên trong hộ không có ý kiến phản đối. Đối với thửa đất số 682 (1.141,8 m²), năm 2005 ông Cược đã lập biên bản phân chia để bà Truyền đứng tên Giấy chứng nhận quyền sử dụng đất ngày 15/8/2005 nên Tòa án cấp phúc thẩm chấp nhận một phần yêu cầu phản tố của bà Quí đối với thửa 682 là có cơ sở xem xét về tính ổn định của giao dịch.",
+          "Đối với thửa đất số 646 (599,8 m²) vẫn đứng tên hộ ông Cược, Bản án phúc thẩm đã tuyên hủy giao dịch, buộc bà Quí, ông Dễ trả lại đất cho hộ ông Cược và giải quyết hoàn trả 4,47 chỉ vàng 24K cùng khoản chênh lệch giá 110.926.900 đồng. Tuy nhiên, Bản án phúc thẩm có thiếu sót tại mục 8.1 phần Quyết định khi buộc cả 05 người kế thừa của ông Cược liên đới chịu 5.546.345 đồng án phí sơ thẩm có giá ngạch đối với khoản tiền chỉ tuyên buộc bà Truyền, ông Phúc bồi thường; thiếu sót này cần được nêu rõ để Tòa án cấp dưới rút kinh nghiệm."
+        ],
+        "de_xuat_chot": "Không kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre; ban hành Thông báo giải quyết đơn trả lời cho các đương sự đứng đơn.",
+        "du_thao_y_kien_tham_phan": []
+      },
+      "noi_dung_thong_bao": [
+        "Tòa án nhân dân tối cao nhận được đơn đề nghị giám đốc thẩm đề ngày 06/02/2025 của bà Bùi Thị Kim Truyền, ông Phạm Văn Phúc, bà Bùi Thị Kim Nguyên, bà Lê Thị Liên và bà Bùi Thị Kim Kiều đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre về vụ án 'Tranh chấp hợp đồng thuê quyền sử dụng đất, tranh chấp hợp đồng chuyển nhượng quyền sử dụng đất'.",
+        "Sau khi nghiên cứu hồ sơ vụ án, Tòa án nhân dân tối cao xét thấy: Trên cơ sở lời khai của những người làm chứng tại địa phương, thực tế vợ chồng bà Phạm Thị Quí, ông Võ Văn Dễ đã giao đủ 13 chỉ vàng 24K và trực tiếp quản lý, cải tạo, sử dụng đất ổn định lâu dài mà các thành viên hộ gia đình ông Bùi Văn Cược biết nhưng không phản đối; đồng thời thửa đất số 682 đã được bà Bùi Thị Kim Truyền đứng tên Giấy chứng nhận quyền sử dụng đất từ ngày 15/8/2005, Tòa án cấp phúc thẩm đã chấp nhận một phần yêu cầu khởi kiện để buộc trả lại thửa đất số 646 cho hộ ông Cược, giải quyết hậu quả hoàn trả vàng và chênh lệch giá, và công nhận phần giao dịch đối với thửa đất số 682.",
+        "Từ những căn cứ trên, Tòa án nhân dân tối cao không có căn cứ để kháng nghị theo thủ tục giám đốc thẩm đối với Bản án dân sự phúc thẩm số 576/2024/DS-PT ngày 14/11/2024 của Tòa án nhân dân tỉnh Bến Tre.",
+        "Tòa án nhân dân tối cao thông báo để các ông, bà được biết."
+      ]
+    }
+  ]
+}
